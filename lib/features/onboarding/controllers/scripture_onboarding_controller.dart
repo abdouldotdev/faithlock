@@ -9,6 +9,7 @@ import 'package:faithlock/services/storage/preferences_service.dart';
 import 'package:faithlock/services/storage/secure_storage_service.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+import 'package:purchases_flutter/purchases_flutter.dart';
 
 /// Controller for managing Scripture Lock onboarding flow and progress
 class ScriptureOnboardingController extends GetxController {
@@ -58,13 +59,59 @@ class ScriptureOnboardingController extends GetxController {
     Future.microtask(() async {
       await loadProgress();
       await _initializeDefaultSchedules();
-
-      // Track onboarding start
-      if (_analytics.isReady) {
-        await _analytics.onboarding.startOnboarding();
-        await _trackStepEntry();
-      }
+      // Onboarding start is no longer tracked here: this controller is also
+      // registered on relaunch, from the profile and from notification taps,
+      // which sent `onboarding_started` on every launch. The onboarding
+      // screens call [enterOnboardingFlow] instead.
     });
+  }
+
+  /// Resume point of the onboarding flow (V3 writes it on every step change)
+  /// and when the user last left the flow (epoch ms, written on app pause).
+  static const String keyResumeStep = 'onboarding_resume_step';
+  static const String keyResumeLeftAt = 'onboarding_resume_left_at';
+
+  /// Persisted once `onboarding_started` has been sent for this install.
+  static const String _keyOnboardingStartedTracked =
+      'onboarding_started_tracked';
+  bool _flowEntered = false;
+
+  /// Called by the onboarding flow screens when they open. Sends
+  /// `onboarding_started` once per install (first step, onboarding not
+  /// completed) and the step-1 `onboarding_step_entered`, as onInit used to.
+  /// Idempotent per controller instance.
+  Future<void> enterOnboardingFlow() async {
+    if (_flowEntered) return;
+    _flowEntered = true;
+
+    // Captured before any wait: the user may move past step 1 meanwhile.
+    final entryStep = currentStep.value;
+
+    if (await isOnboardingComplete()) return;
+
+    // PostHog starts in the background after launch; on a fresh install the
+    // flow can open before it is ready, and the old isReady check dropped it.
+    final deadline = DateTime.now().add(const Duration(seconds: 15));
+    while (!_analytics.isReady && DateTime.now().isBefore(deadline)) {
+      await Future.delayed(const Duration(milliseconds: 200));
+    }
+    if (!_analytics.isReady) return;
+
+    final alreadySent =
+        await _prefs.readBool(_keyOnboardingStartedTracked) ?? false;
+    if (!alreadySent && entryStep == 1) {
+      await _analytics.onboarding.startOnboarding();
+      await _prefs.writeBool(_keyOnboardingStartedTracked, true);
+    } else {
+      // Re-entry (relaunch mid-onboarding): no event, but restart the
+      // duration clock as startOnboarding() did on every entry before.
+      _analytics.onboarding.markSessionStart();
+    }
+    // Entry of the step the flow opened on, unless the user already left it
+    // (its entry would then be reported late and out of order).
+    if (currentStep.value == entryStep) {
+      await _trackStepEntry();
+    }
   }
 
   /// Initialize default schedules if none exist
@@ -131,6 +178,13 @@ class ScriptureOnboardingController extends GetxController {
     ageSkipped.value = skipped == 'true';
   }
 
+  /// Same check as [isOnboardingComplete], without a controller instance
+  /// (e.g. notification routing before any controller is registered).
+  static Future<bool> isOnboardingCompletedInStorage() async {
+    return await PreferencesService().readBool(_keyOnboardingComplete) ??
+        false;
+  }
+
   /// Check if onboarding has been completed
   Future<bool> isOnboardingComplete() async {
     final complete = await _prefs.readBool(_keyOnboardingComplete);
@@ -184,9 +238,32 @@ class ScriptureOnboardingController extends GetxController {
     await _storage.writeString(_keyAttribution, source);
 
     if (_analytics.isReady) {
+      // `self_reported_source` carries the same value as the RevenueCat
+      // attribute below, as a person property (so later events such as
+      // paywall_viewed / paywall_purchase_completed can be broken down by
+      // it) and on an event at the moment of the choice.
+      // `attribution_source` is kept for existing dashboards.
       await _analytics.onboarding.setUserProperties({
         'attribution_source': source,
+        'self_reported_source': source,
       });
+      await _analytics.events.trackCustom('onboarding_attribution_selected', {
+        'self_reported_source': source,
+      });
+    }
+
+    // Mirror the answer on the RevenueCat customer, so revenue can be split
+    // by channel (TikTok, Instagram…). Organic installs have no measured
+    // source, so the survey answer becomes `$mediaSource`; a paid source
+    // reported by AppsFlyer is kept and the answer only lands in the custom
+    // attribute.
+    try {
+      await Purchases.setAttributes({'self_reported_source': source});
+      if (!AppsFlyerService.instance.hasPaidAttribution) {
+        await Purchases.setMediaSource(source);
+      }
+    } catch (e) {
+      debugPrint('RevenueCat attribution survey sync failed: $e');
     }
   }
 
@@ -411,10 +488,19 @@ class ScriptureOnboardingController extends GetxController {
     // so Meta receives them with the correct authorization status. The prompt
     // is shown only on iOS 14.5+ and only the first time. On Android / older
     // iOS this is a no-op.
+    final attTimer = Stopwatch()..start();
+    bool attGranted = false;
     try {
-      await MetaService.instance.requestTracking();
+      attGranted = await MetaService.instance.requestTracking();
     } catch (e) {
       debugPrint('ATT request failed: $e');
+    }
+    if (_analytics.isReady) {
+      await _analytics.onboarding.trackTrackingAuthorization(
+        status: await MetaService.instance.trackingAuthorizationStatus(),
+        granted: attGranted,
+        durationMs: attTimer.elapsedMilliseconds,
+      );
     }
     // Releases AppsFlyer's first session if it is still waiting on ATT.
     await AppsFlyerService.instance.onTrackingAuthorizationResolved();
@@ -469,6 +555,8 @@ class ScriptureOnboardingController extends GetxController {
     await _prefs.writeBool(_keyOnboardingComplete, false);
     await _prefs.writeBool(_keySummaryComplete, false);
     await _prefs.writeBool(_keyHasAccessedFeatures, false);
+    await _prefs.deleteData(keyResumeStep);
+    await _prefs.deleteData(keyResumeLeftAt);
     currentStep.value = 1;
     hoursPerDay.value = 0.0;
     ageSkipped.value = false;
@@ -573,12 +661,18 @@ class ScriptureOnboardingController extends GetxController {
     }
   }
 
+  /// Step name used by the base step tracking. Flows with their own name
+  /// table override it (V3: [getV3StepName]), so the first step entry sent
+  /// by [enterOnboardingFlow] reads like the flow's other steps.
+  @protected
+  String flowStepName(int step) => _getStepName(step);
+
   /// Track step entry
   Future<void> _trackStepEntry() async {
     try {
       await _analytics.onboarding.trackStepEntry(
         stepNumber: currentStep.value,
-        stepName: _getStepName(currentStep.value),
+        stepName: flowStepName(currentStep.value),
       );
     } catch (e) {
       debugPrint('Failed to track step entry: $e');
@@ -593,7 +687,7 @@ class ScriptureOnboardingController extends GetxController {
 
       await _analytics.onboarding.trackStepExit(
         stepNumber: currentStep.value,
-        stepName: _getStepName(currentStep.value),
+        stepName: flowStepName(currentStep.value),
         metadata: metadata,
       );
     } catch (e) {

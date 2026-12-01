@@ -31,6 +31,8 @@ class ScriptureOnboardingScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final controller = Get.put(ScriptureOnboardingController());
+    // Guarded per instance, so rebuilds do not re-send anything.
+    controller.enterOnboardingFlow();
 
     return CupertinoPageScaffold(
       child: Stack(

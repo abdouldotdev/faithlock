@@ -1,4 +1,5 @@
 import 'package:faithlock/features/onboarding/controllers/scripture_onboarding_controller.dart';
+import 'package:faithlock/features/onboarding/screens/onboarding_summary_screen.dart';
 import 'package:faithlock/features/onboarding/utils/animation_utils.dart';
 import 'package:faithlock/features/paywall/screens/paywall_screen_v2.dart';
 import 'package:faithlock/shared/widgets/cozy/cozy.dart';
@@ -58,7 +59,10 @@ class _V2FreeForYouState extends State<V2FreeForYou> {
   Future<void> _onStartFreeTrial() async {
     await AnimationUtils.heavyHaptic();
     await controller.completeOnboarding();
-    Get.off(() => const PaywallScreenV2(showCloseButton: false));
+    Get.off(() => const PaywallScreenV2(
+          showCloseButton: false,
+          placementId: OnboardingSummaryScreen.placementOnboarding,
+        ));
   }
 
   @override

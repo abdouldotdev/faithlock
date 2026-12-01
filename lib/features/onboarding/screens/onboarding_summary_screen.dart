@@ -16,7 +16,20 @@ import 'package:hugeicons/hugeicons.dart';
 /// cards with hard offset shadows, terracotta accents. Shows setup completion
 /// and the screen-time projection, then navigates to the paywall.
 class OnboardingSummaryScreen extends StatefulWidget {
-  const OnboardingSummaryScreen({super.key});
+  /// Why the user is here; forwarded to the paywall as its placement.
+  /// `onboarding` right after the flow, `relaunch_unpaid` for a returning
+  /// user who never paid, etc.
+  final String placement;
+
+  const OnboardingSummaryScreen({
+    super.key,
+    this.placement = placementOnboarding,
+  });
+
+  static const String placementOnboarding = 'onboarding';
+  static const String placementRelaunchUnpaid = 'relaunch_unpaid';
+  static const String placementDailyVerseNotification =
+      'notification_daily_verse';
 
   @override
   State<OnboardingSummaryScreen> createState() =>
@@ -56,9 +69,13 @@ class _OnboardingSummaryScreenState extends State<OnboardingSummaryScreen>
   int _testimonialIndex = 0;
   Timer? _testimonialTimer;
 
+  // Measures time-to-CTA for `summary_cta_shown`.
+  final Stopwatch _sinceOpen = Stopwatch();
+
   @override
   void initState() {
     super.initState();
+    _sinceOpen.start();
     _loadingController = AnimationController(
       duration: const Duration(milliseconds: 1500),
       vsync: this,
@@ -87,6 +104,7 @@ class _OnboardingSummaryScreenState extends State<OnboardingSummaryScreen>
         {
           'screen_name': 'onboarding_summary',
           'screen_class': 'OnboardingSummaryScreen',
+          'placement': widget.placement,
           'initial_hours': controller.hoursPerDay.value,
           'projected_hours': controller.hoursPerDay.value * 0.3,
           'time_to_reclaim': controller.hoursPerDay.value * 0.7,
@@ -103,39 +121,49 @@ class _OnboardingSummaryScreenState extends State<OnboardingSummaryScreen>
   }
 
   Future<void> _startAnimation() async {
-    await Future.delayed(const Duration(milliseconds: 500));
+    // Phase 1: a short beat on the shield spinner. This screen follows the
+    // building-plan loader and the ATT prompt, so a second long loader only
+    // delays the CTA; 600 ms keeps the hand-off from feeling abrupt.
+    await Future.delayed(const Duration(milliseconds: 600));
+    if (!mounted) return;
 
-    // Phase 1: Loading (2 seconds)
-    await Future.delayed(const Duration(milliseconds: 2000));
-
-    // Phase 2: Show summary
+    // Phase 2: summary and CTA together. The staggered items and the graph
+    // below are decoration and no longer gate the button.
     setState(() {
       _showLoading = false;
       _showSummary = true;
+      _showButton = true;
     });
+    _trackCtaShownAfterFrame();
 
     await AnimationUtils.mediumHaptic();
 
     // Animate items one by one
     for (int i = 0; i < _visibleItems.length; i++) {
       await Future.delayed(const Duration(milliseconds: 400));
+      if (!mounted) return;
       setState(() => _visibleItems[i] = true);
       await AnimationUtils.lightHaptic();
     }
 
     // Wait a bit
     await Future.delayed(const Duration(milliseconds: 800));
+    if (!mounted) return;
 
     // Show graph
     setState(() => _showGraph = true);
     await AnimationUtils.mediumHaptic();
+  }
 
-    // Wait a bit to let user see the graph
-    await Future.delayed(const Duration(milliseconds: 1200));
-
-    // Show button
-    setState(() => _showButton = true);
-    await AnimationUtils.mediumHaptic();
+  /// `summary_cta_shown` once the frame with the button has been drawn.
+  void _trackCtaShownAfterFrame() {
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted || !_analytics.isReady) return;
+      _analytics.onboarding.trackSummaryCtaShown(
+        msSinceOpen: _sinceOpen.elapsedMilliseconds,
+        placement: widget.placement,
+      );
+    });
   }
 
   Future<void> _onStartJourney() async {
@@ -150,6 +178,8 @@ class _OnboardingSummaryScreenState extends State<OnboardingSummaryScreen>
           'destination': 'paywall',
           'initial_hours': controller.hoursPerDay.value,
           'time_to_reclaim': controller.hoursPerDay.value * 0.7,
+          'placement': widget.placement,
+          'ms_since_open': _sinceOpen.elapsedMilliseconds,
         },
       );
     }
@@ -158,7 +188,10 @@ class _OnboardingSummaryScreenState extends State<OnboardingSummaryScreen>
 
     // Self-contained navigation to the paywall — this screen is shown on
     // relaunch for unpaid users, outside the onboarding step machine.
-    Get.off(() => const PaywallScreenV2(showCloseButton: false));
+    Get.off(() => PaywallScreenV2(
+          showCloseButton: false,
+          placementId: widget.placement,
+        ));
   }
 
   @override
@@ -421,9 +454,13 @@ class _OnboardingSummaryScreenState extends State<OnboardingSummaryScreen>
           ),
         ),
         padding: const EdgeInsets.fromLTRB(28, 28, 28, 44),
-        child: AnimatedOpacity(
-          opacity: _showButton ? 1.0 : 0.0,
+        // Fades in on first build (the bar is only built once _showButton is
+        // true, so an AnimatedOpacity keyed on it never animated).
+        child: TweenAnimationBuilder<double>(
+          tween: Tween(begin: 0.0, end: 1.0),
           duration: const Duration(milliseconds: 400),
+          builder: (context, opacity, child) =>
+              Opacity(opacity: opacity, child: child),
           child: Column(
             mainAxisSize: MainAxisSize.min,
             children: [

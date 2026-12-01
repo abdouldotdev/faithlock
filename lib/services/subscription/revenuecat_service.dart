@@ -40,6 +40,17 @@ class RevenueCatService extends GetxService {
 
       await Purchases.configure(configuration);
 
+      // Apple Search Ads attribution (campaign, ad group, keyword) on the
+      // RevenueCat customer. Needs the Apple Search Ads integration switched
+      // on in the RevenueCat dashboard.
+      if (defaultTargetPlatform == TargetPlatform.iOS) {
+        try {
+          await Purchases.enableAdServicesAttributionTokenCollection();
+        } catch (e) {
+          debugPrint('RevenueCat AdServices token collection failed: $e');
+        }
+      }
+
       // Enable debug logs in development
       if (enableDebugLogs && kDebugMode) {
         await Purchases.setLogLevel(LogLevel.debug);
@@ -122,10 +133,21 @@ class RevenueCatService extends GetxService {
       }
 
       lastError.value = errorMessage;
-      return PurchaseResult(success: false, error: errorMessage);
+      return PurchaseResult(
+        success: false,
+        error: errorMessage,
+        errorCode: errorCode.name,
+        errorMessage: _rawPurchaseErrorMessage(e),
+        userCancelled: errorCode == PurchasesErrorCode.purchaseCancelledError,
+      );
     } catch (e) {
       lastError.value = 'Unexpected error: $e';
-      return PurchaseResult(success: false, error: e.toString());
+      return PurchaseResult(
+        success: false,
+        error: e.toString(),
+        errorCode: 'unexpected',
+        errorMessage: e.toString(),
+      );
     } finally {
       isLoading.value = false;
     }
@@ -183,11 +205,22 @@ class RevenueCatService extends GetxService {
       }
 
       if (errorCode == PurchasesErrorCode.purchaseCancelledError) {
-        return PurchaseResult(success: false, error: 'Purchase was cancelled');
+        return PurchaseResult(
+          success: false,
+          error: 'Purchase was cancelled',
+          errorCode: errorCode.name,
+          errorMessage: _rawPurchaseErrorMessage(e),
+          userCancelled: true,
+        );
       }
 
       lastError.value = 'Purchase failed: ${e.message}';
-      return PurchaseResult(success: false, error: e.message);
+      return PurchaseResult(
+        success: false,
+        error: e.message,
+        errorCode: errorCode.name,
+        errorMessage: _rawPurchaseErrorMessage(e),
+      );
     } catch (e) {
       debugPrint('⚠️ [RevenueCat] Promo purchase error — falling back: $e');
       // Fallback to normal purchase on any error
@@ -195,6 +228,19 @@ class RevenueCatService extends GetxService {
     } finally {
       isLoading.value = false;
     }
+  }
+
+  /// Store-level detail of a purchase error for analytics. RevenueCat puts
+  /// the StoreKit / Play Billing message in `details.underlyingErrorMessage`;
+  /// `message` alone is often a generic "There was a problem with the store".
+  String? _rawPurchaseErrorMessage(PlatformException e) {
+    final details = e.details;
+    final underlying =
+        details is Map ? details['underlyingErrorMessage']?.toString() : null;
+    if (underlying != null && underlying.isNotEmpty) {
+      return e.message == null ? underlying : '${e.message} | $underlying';
+    }
+    return e.message;
   }
 
   /// Restore purchases
@@ -433,11 +479,25 @@ class PurchaseResult {
   final CustomerInfo? customerInfo;
   final StoreTransaction? transaction;
 
+  /// [PurchasesErrorCode] name (e.g. `storeProblemError`), or `unexpected`
+  /// for a non-platform exception. Null on success.
+  final String? errorCode;
+
+  /// Raw message from the store / SDK, before the friendly rewrite in [error].
+  final String? errorMessage;
+
+  /// True when the user closed the App Store sheet
+  /// ([PurchasesErrorCode.purchaseCancelledError]).
+  final bool userCancelled;
+
   PurchaseResult({
     required this.success,
     this.error,
     this.customerInfo,
     this.transaction,
+    this.errorCode,
+    this.errorMessage,
+    this.userCancelled = false,
   });
 }
 

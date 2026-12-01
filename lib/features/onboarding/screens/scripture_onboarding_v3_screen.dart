@@ -53,7 +53,7 @@ class ScriptureOnboardingV3Screen extends StatefulWidget {
 }
 
 class _ScriptureOnboardingV3ScreenState
-    extends State<ScriptureOnboardingV3Screen> {
+    extends State<ScriptureOnboardingV3Screen> with WidgetsBindingObserver {
   late final ScriptureOnboardingV3Controller v3Controller;
 
   @override
@@ -67,6 +67,25 @@ class _ScriptureOnboardingV3ScreenState
     Get.put<ScriptureOnboardingController>(v3Controller, permanent: true);
     Get.put<ScriptureOnboardingV2Controller>(v3Controller, permanent: true);
     Get.put<ScriptureOnboardingV3Controller>(v3Controller, permanent: true);
+    // Reopen on the saved step first, then report the flow entry for the
+    // step actually shown (`onboarding_started` stays once per install and
+    // is never sent on a resumed step).
+    v3Controller.resumeSavedStep().whenComplete(v3Controller.enterOnboardingFlow);
+    WidgetsBinding.instance.addObserver(this);
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    // Leave time for `onboarding_resumed.seconds_since_left`.
+    if (state == AppLifecycleState.paused) {
+      v3Controller.markLeftFlow();
+    }
+  }
+
+  @override
+  void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
+    super.dispose();
   }
 
   @override
@@ -75,6 +94,8 @@ class _ScriptureOnboardingV3ScreenState
       body: Stack(
         children: [
           Obx(() {
+        // Saved step not decided yet: show nothing rather than step 1.
+        if (v3Controller.isRestoring.value) return const SizedBox.shrink();
         final next = v3Controller.nextStep;
         switch (v3Controller.currentStep.value) {
           case 1:
@@ -238,6 +259,9 @@ class _ScriptureOnboardingV3ScreenState
           // ===== Attribution + paywall =====
           case 22:
             return V3Attribution(onComplete: () {
+              // This step leaves with Get.off, not nextStep(), so report its
+              // exit here. Not awaited: navigation stays immediate.
+              v3Controller.trackCurrentStepExit();
               // After attribution: theatrical "Building plan" loader, then mark
               // complete and route to the personalized summary (transformation
               // graph) which self-navigates to the paywall. (The lighter

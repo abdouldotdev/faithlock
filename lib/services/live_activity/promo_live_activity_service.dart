@@ -61,6 +61,19 @@ class PromoOfferCopy {
     priceShort: '\$1',
   );
 
+  /// Exit offer (weekly package of `promo_dollar_week`). Placeholder text
+  /// only: once the product loads, the page shows the store's intro price,
+  /// intro period and renewal price instead — no amount is written here.
+  static const exitWeekly = PromoOfferCopy(
+    variant: 'exit_weekly',
+    headline: 'Give FaithLock one more week',
+    subhead: 'A lighter first week, then the regular weekly price',
+    ctaLabel: 'Start my first week',
+    ctaShort: 'Start',
+    priceLabel: '',
+    priceShort: '',
+  );
+
   static const variants = <String, PromoOfferCopy>{
     'gift': gift,
     'value': value,

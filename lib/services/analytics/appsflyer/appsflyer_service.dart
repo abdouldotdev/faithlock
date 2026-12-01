@@ -38,8 +38,14 @@ class AppsFlyerService {
   final Completer<void> _attResolved = Completer<void>();
   bool _initialized = false;
   bool _firstSessionSent = false;
+  bool _hasPaidAttribution = false;
 
   bool get isInitialized => _initialized;
+
+  /// True once AppsFlyer reported a non-organic install (a real ad network).
+  /// The onboarding survey then must not overwrite RevenueCat's
+  /// `$mediaSource`: measured attribution beats self-reported.
+  bool get hasPaidAttribution => _hasPaidAttribution;
 
   /// Initialize the SDK and start reporting sessions.
   ///
@@ -176,6 +182,12 @@ class AppsFlyerService {
     } catch (e) {
       debugPrint('PostHog attribution sync failed: $e');
     }
+
+    // Organic installs (TikTok bio link, word of mouth…) leave `$mediaSource`
+    // empty here: the onboarding survey fills it with the self-reported
+    // channel (see ScriptureOnboardingController.saveAttribution).
+    if (mediaSource == 'organic' || mediaSource == 'unknown') return;
+    _hasPaidAttribution = true;
 
     try {
       await Purchases.setMediaSource(mediaSource);

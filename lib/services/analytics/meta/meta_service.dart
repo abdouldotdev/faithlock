@@ -54,6 +54,20 @@ class MetaService {
     }
   }
 
+  /// Current ATT authorization status name (granted, denied, restricted,
+  /// permanentlyDenied, limited…), or `error` if it cannot be read. Read-only:
+  /// never shows the prompt. Used for analytics after [requestTracking], whose
+  /// bool return folds every non-granted case (and errors) into `false`.
+  Future<String> trackingAuthorizationStatus() async {
+    try {
+      final status = await Permission.appTrackingTransparency.status;
+      return status.name;
+    } catch (e) {
+      debugPrint('Meta ATT status read failed: $e');
+      return 'error';
+    }
+  }
+
   /// Request iOS App Tracking Transparency consent and update Meta's
   /// advertiser tracking flag accordingly. Returns `true` if granted.
   ///

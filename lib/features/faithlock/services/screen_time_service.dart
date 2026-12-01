@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:faithlock/features/faithlock/models/export.dart';
+import 'package:faithlock/services/storage/preferences_service.dart';
 
 /// Screen Time Service
 /// Manages iOS Screen Time API integration for app blocking
@@ -12,6 +13,22 @@ class ScreenTimeService {
   static final ScreenTimeService _instance = ScreenTimeService._internal();
   factory ScreenTimeService() => _instance;
   ScreenTimeService._internal();
+
+  /// Set by ShieldExpiryService when access has ended (trial or subscription
+  /// lapsed, confirmed by RevenueCat). While set, nothing re-applies shields
+  /// or re-arms schedules; cleared when access is active again.
+  static const String keyShieldsSuspendedForExpiry =
+      'shields_suspended_for_expiry';
+
+  Future<bool> _suspendedForExpiry() async {
+    try {
+      return await PreferencesService()
+              .readBool(keyShieldsSuspendedForExpiry) ??
+          false;
+    } catch (_) {
+      return false;
+    }
+  }
 
   /// Check if Family Controls authorization is granted
   Future<bool> isAuthorized() async {
@@ -177,6 +194,10 @@ class ScreenTimeService {
   /// Setup DeviceActivity schedules from onboarding data
   /// Schedules should be in format: [{name, startHour, startMinute, endHour, endMinute, enabled}]
   Future<void> setupSchedules(List<Map<String, dynamic>> schedules) async {
+    if (await _suspendedForExpiry()) {
+      debugPrint('⏸️ setupSchedules skipped: access ended, shields suspended');
+      return;
+    }
     try {
       final isAuth = await isAuthorized();
       if (!isAuth) {
@@ -205,6 +226,10 @@ class ScreenTimeService {
   /// Apply blocking immediately (used when apps selected during active schedule)
   /// This is a workaround while waiting for DeviceActivityMonitor to activate
   Future<void> applyBlockingNow() async {
+    if (await _suspendedForExpiry()) {
+      debugPrint('⏸️ applyBlockingNow skipped: access ended, shields suspended');
+      return;
+    }
     try {
       await _channel.invokeMethod('applyBlockingNow');
       debugPrint('✅ Applied blocking immediately');
@@ -320,6 +345,10 @@ class ScreenTimeService {
   /// Apply shields to block apps based on saved selection
   /// Call this when a schedule becomes active
   Future<void> applyShields() async {
+    if (await _suspendedForExpiry()) {
+      debugPrint('⏸️ applyShields skipped: access ended, shields suspended');
+      return;
+    }
     try {
       await _channel.invokeMethod('applyShields');
       debugPrint('✅ Shields applied - apps are blocked');

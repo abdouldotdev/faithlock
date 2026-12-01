@@ -1,5 +1,7 @@
+import 'package:faithlock/features/faithlock/services/shield_expiry_service.dart';
 import 'package:faithlock/features/onboarding/screens/onboarding_summary_screen.dart';
 import 'package:faithlock/features/paywall/screens/subscription_expired_screen.dart';
+import 'package:faithlock/services/subscription/exit_offer_service.dart';
 import 'package:faithlock/services/subscription/revenuecat_service.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
@@ -45,6 +47,9 @@ class PaywallGuardService {
         if (expiredInfo.hadSubscription) {
           debugPrint(
               '🔄 [PaywallGuard] Expired subscription detected - showing expired screen');
+          // Access has ended: lift the Screen Time shields (only on a fresh
+          // RevenueCat answer; see ShieldExpiryService).
+          ShieldExpiryService.instance.liftIfAccessEnded(reason: 'paywall_guard');
           Get.offAll(
             () => SubscriptionExpiredScreen(
               wasTrialUser: expiredInfo.wasTrialUser,
@@ -53,7 +58,18 @@ class PaywallGuardService {
           );
         } else {
           debugPrint('🚪 [PaywallGuard] Never subscribed - showing paywall...');
-          Get.offAll(() => const OnboardingSummaryScreen());
+          // Exit offer first when its rules pass (never-subscribed user who
+          // already refused the paywall); otherwise the normal path below.
+          if (await ExitOfferService.instance
+              .maybeShow(trigger: placementId ?? 'guard')) {
+            return false;
+          }
+          // e.g. `relaunch_unpaid_app_launch`, `relaunch_unpaid_main_screen_guard`
+          // — same prefix as InitialRoute's `relaunch_unpaid`, plus the caller.
+          final placement = placementId == null
+              ? OnboardingSummaryScreen.placementRelaunchUnpaid
+              : '${OnboardingSummaryScreen.placementRelaunchUnpaid}_$placementId';
+          Get.offAll(() => OnboardingSummaryScreen(placement: placement));
         }
       }
 
@@ -63,6 +79,10 @@ class PaywallGuardService {
       return false;
     }
   }
+
+  /// Public entry for other callers (e.g. notification routing) that must
+  /// read entitlements on a cold start without misreading a subscriber.
+  Future<void> waitForRevenueCat() => _waitForRevenueCat();
 
   Future<void> _waitForRevenueCat() async {
     final deadline = DateTime.now().add(_initTimeout);

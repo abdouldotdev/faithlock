@@ -84,6 +84,14 @@ class OnboardingAnalyticsModule {
     }
   }
 
+  /// Restart the in-memory duration clock without sending
+  /// `onboarding_started` (it is sent once per install). Keeps
+  /// `onboarding_completed.total_duration_seconds` per session, as before.
+  void markSessionStart() {
+    _onboardingStartTime = DateTime.now();
+    _stepDurations.clear();
+  }
+
   /// Track when user enters a step
   Future<void> trackStepEntry({
     required int stepNumber,
@@ -291,6 +299,88 @@ class OnboardingAnalyticsModule {
       if (kDebugMode) {
         debugPrint(
             'OnboardingAnalyticsModule: Failed to track feature adoption - $e');
+      }
+    }
+  }
+
+  /// Building-plan loader shown between the last step (Attribution) and the
+  /// summary screen. Started without finished = app killed / crashed there.
+  Future<void> trackPlanLoaderStarted() async {
+    await _capture('onboarding_plan_loader_started', const {});
+  }
+
+  Future<void> trackPlanLoaderFinished({required int durationMs}) async {
+    await _capture('onboarding_plan_loader_finished', {
+      'duration_ms': durationMs,
+    });
+  }
+
+  /// Result of the iOS App Tracking Transparency prompt shown in
+  /// completeOnboarding(). [status] is the permission_handler status name
+  /// (granted, denied, restricted, permanentlyDenied, limited…); [durationMs]
+  /// is how long the system prompt held the user.
+  Future<void> trackTrackingAuthorization({
+    required String status,
+    required bool granted,
+    required int durationMs,
+  }) async {
+    await _capture('onboarding_att_prompt_result', {
+      'att_status': status,
+      'granted': granted,
+      'duration_ms': durationMs,
+      'platform': defaultTargetPlatform.name,
+    });
+  }
+
+  /// The onboarding flow reopened on a saved step after a restart.
+  /// [secondsSinceLeft] is null when the leave time is unknown.
+  Future<void> trackResumed({
+    required int stepNumber,
+    required String stepName,
+    int? secondsSinceLeft,
+  }) async {
+    await _capture('onboarding_resumed', {
+      'step_number': stepNumber,
+      'step_name': stepName,
+      if (secondsSinceLeft != null) 'seconds_since_left': secondsSinceLeft,
+    });
+  }
+
+  /// The summary screen's call-to-action became visible.
+  Future<void> trackSummaryCtaShown({
+    required int msSinceOpen,
+    required String placement,
+  }) async {
+    await _capture('summary_cta_shown', {
+      'ms_since_open': msSinceOpen,
+      'placement': placement,
+    });
+  }
+
+  Future<void> _capture(String eventName, Map<String, Object> props) async {
+    if (!_isInitialized) {
+      if (kDebugMode) {
+        debugPrint(
+            'OnboardingAnalyticsModule: Cannot track $eventName - module not initialized');
+      }
+      return;
+    }
+
+    try {
+      await Posthog().capture(
+        eventName: eventName,
+        properties: <String, Object>{
+          ...props,
+          'timestamp': DateTime.now().toIso8601String(),
+        },
+      );
+
+      if (kDebugMode) {
+        debugPrint('OnboardingAnalyticsModule: $eventName $props');
+      }
+    } catch (e) {
+      if (kDebugMode) {
+        debugPrint('OnboardingAnalyticsModule: Failed to track $eventName - $e');
       }
     }
   }

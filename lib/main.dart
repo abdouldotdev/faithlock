@@ -24,6 +24,9 @@ import 'package:faithlock/services/subscription/revenuecat_service.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'package:faithlock/features/faithlock/services/shield_expiry_service.dart';
+import 'package:faithlock/services/notifications/trial_expiry_notification_service.dart';
+import 'package:faithlock/services/subscription/exit_offer_service.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:get/get.dart';
@@ -138,6 +141,14 @@ void _initializeNonCriticalServices() {
         enableDebugLogs: kDebugMode,
       );
       debugPrint('✅ RevenueCat initialized');
+
+      // Both need a configured RevenueCat: trial-expiry reminders read the
+      // entitlement, the exit offer re-checks it on every app return.
+      // Not awaited: its first customer-info fetch must not delay startup.
+      TrialExpiryNotificationService.instance.start();
+      // Re-arms schedules suspended at expiry once access is active again.
+      ShieldExpiryService.instance.start();
+      ExitOfferService.instance.start();
     } catch (e) {
       debugPrint('⚠️ RevenueCat initialization failed: $e');
     }
@@ -282,8 +293,13 @@ void _initializeNonCriticalServices() {
     try {
       // App Launch Service - set as natural launch by default
       final AppLaunchService launchService = AppLaunchService();
-      await launchService.setLaunchSource(AppLaunchService.sourceNatural);
-      debugPrint('✅ AppLaunchService initialized (natural launch)');
+      // A notification tap that launched the app (e.g. relock) has already
+      // written its own source; `natural` would overwrite it and re-enable
+      // the startup prompts on that launch.
+      if (!LocalNotificationService().launchSourceSetByColdStartTap) {
+        await launchService.setLaunchSource(AppLaunchService.sourceNatural);
+        debugPrint('✅ AppLaunchService initialized (natural launch)');
+      }
     } catch (e) {
       debugPrint('⚠️ AppLaunchService initialization failed: $e');
     }

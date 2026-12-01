@@ -48,6 +48,8 @@ class _ScriptureOnboardingV2ScreenState
     v2Controller = ScriptureOnboardingV2Controller();
     Get.put<ScriptureOnboardingController>(v2Controller);
     Get.put<ScriptureOnboardingV2Controller>(v2Controller);
+    // `onboarding_started` (once per install) + step-1 entry.
+    v2Controller.enterOnboardingFlow();
   }
 
   @override

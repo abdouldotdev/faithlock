@@ -1,4 +1,6 @@
+import 'package:faithlock/app_routes.dart';
 import 'package:faithlock/features/paywall/controllers/promo_offer_controller.dart';
+import 'package:faithlock/services/subscription/exit_offer_service.dart';
 import 'package:faithlock/shared/widgets/cozy/cozy.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
@@ -93,6 +95,8 @@ class _CozyPromoOfferScreenState extends State<CozyPromoOfferScreen>
   @override
   Widget build(BuildContext context) {
     return PopScope(
+      // Exit offer: no route underneath, the close button leads on instead.
+      canPop: !controller.isExitOffer,
       onPopInvokedWithResult: (didPop, _) {
         if (didPop) controller.dismiss();
       },
@@ -154,6 +158,17 @@ class _CozyPromoOfferScreenState extends State<CozyPromoOfferScreen>
 
 // -----------------------------------------------------------------------------
 
+/// Leaving the page. The exit offer is opened with `Get.offAll` (it is the
+/// only route), so it continues to the normal path (summary → paywall)
+/// instead of popping into nothing.
+void _leave(PromoOfferController controller, {bool? result}) {
+  if (controller.isExitOffer) {
+    ExitOfferService.instance.continueNormalPath();
+  } else {
+    Get.back<void>(result: result);
+  }
+}
+
 class _TopBar extends StatelessWidget {
   const _TopBar({required this.controller});
 
@@ -173,7 +188,7 @@ class _TopBar extends StatelessWidget {
             size: 44,
             onTap: () {
               controller.dismiss();
-              Get.back<void>();
+              _leave(controller);
             },
           ),
         ],
@@ -400,11 +415,12 @@ class _BottomBar extends StatelessWidget {
             isDisabled: controller.isLoading.value,
             onTap: () async {
               if (expired) {
-                Get.back<void>();
+                _leave(controller);
                 return;
               }
               final ok = await controller.purchase();
-              if (ok) Get.back<void>(result: true);
+              // Exit offer: the shared post-purchase flow navigates.
+              if (ok && !controller.isExitOffer) Get.back<void>(result: true);
             },
           ),
           const SizedBox(height: 10),
@@ -421,7 +437,12 @@ class _BottomBar extends StatelessWidget {
                 ? null
                 : () async {
                     final ok = await controller.restore();
-                    if (ok) Get.back<void>(result: true);
+                    if (!ok) return;
+                    if (controller.isExitOffer) {
+                      Get.offAllNamed(AppRoutes.main);
+                    } else {
+                      Get.back<void>(result: true);
+                    }
                   },
             child: Text('Restore purchase', style: CozyText.label),
           ),

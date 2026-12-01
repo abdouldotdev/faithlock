@@ -1,9 +1,17 @@
+import 'dart:async';
+
 import 'package:faithlock/app_routes.dart';
+import 'package:faithlock/features/onboarding/controllers/scripture_onboarding_controller.dart';
+import 'package:faithlock/features/onboarding/screens/initial_route_screen.dart';
+import 'package:faithlock/features/paywall/screens/subscription_expired_screen.dart';
+import 'package:faithlock/services/subscription/paywall_guard_service.dart';
+import 'package:faithlock/services/subscription/revenuecat_service.dart';
 import 'package:faithlock/services/analytics/posthog/export.dart';
 import 'package:faithlock/services/app_group_storage.dart';
 import 'package:faithlock/services/app_launch_service.dart';
 import 'package:faithlock/services/export.dart';
 import 'package:faithlock/services/notifications/daily_verse_notification_service.dart';
+import 'package:faithlock/services/notifications/trial_expiry_notification_service.dart';
 import 'package:faithlock/services/notifications/winback_notification_service.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
@@ -68,6 +76,239 @@ class LocalNotificationService {
 
     _isInitialized = true;
     debugPrint('✅ LocalNotificationService initialized successfully');
+
+    await _handleColdStartLaunch();
+  }
+
+  /// flutter_local_notifications (v17) does not call
+  /// [_onDidReceiveNotificationResponse] when a tap launches the app from a
+  /// killed state; the tap is only exposed through
+  /// getNotificationAppLaunchDetails(). The launch tap goes through the same
+  /// [_handleTap] as a warm tap, with `coldStart: true`.
+  Future<void> _handleColdStartLaunch() async {
+    try {
+      final details =
+          await _flutterLocalNotificationsPlugin.getNotificationAppLaunchDetails();
+      if (details == null || !details.didNotificationLaunchApp) return;
+      final payload = details.notificationResponse?.payload;
+      if (payload == null) return;
+
+      final tap = _NotificationTap.parse(payload);
+      if (tap == null) return;
+      debugPrint('📲 App launched from ${tap.type.name} notification: $payload');
+
+      // Side effects that must land before main.dart and the first screens
+      // read them run inside _handleTap before its first long wait; routing
+      // itself is deferred, so do not await the whole handler here.
+      _handleTap(tap, coldStart: true);
+    } catch (e) {
+      debugPrint('⚠️ Notification launch details unavailable: $e');
+    }
+  }
+
+  // ── Cold-start sequencing ──────────────────────────────────────────────────
+
+  /// Completed by InitialRouteScreen once it has navigated. A cold-start tap
+  /// routes only after that, so it never races the launch routing.
+  static final Completer<void> _initialRouteResolved = Completer<void>();
+
+  static void markInitialRouteResolved() {
+    if (!_initialRouteResolved.isCompleted) _initialRouteResolved.complete();
+  }
+
+  Future<void> _waitForInitialRoute() => _initialRouteResolved.future
+      .timeout(const Duration(seconds: 20), onTimeout: () {});
+
+  /// True when a cold-start tap wrote its own launch source, so main.dart
+  /// must not overwrite it with `natural` (it does so later in the same
+  /// startup sequence).
+  bool _launchSourceSetByColdStartTap = false;
+  bool get launchSourceSetByColdStartTap => _launchSourceSetByColdStartTap;
+
+  // ── Single tap handler (warm and cold start) ───────────────────────────────
+
+  /// One path for relock, win-back and daily-verse taps.
+  ///
+  /// Warm taps keep their previous destinations. Cold-start taps are tracked
+  /// with `cold_start: true`, run their side effects right away, then wait for
+  /// InitialRouteScreen and RevenueCat before any navigation, so a subscriber
+  /// is never routed to a paywall and an unpaid user never skips one.
+  Future<void> _handleTap(_NotificationTap tap,
+      {required bool coldStart}) async {
+    switch (tap.type) {
+      case _NotificationTapType.relock:
+        _trackNotificationTapped({
+          'type': 'relock',
+          'payload': tap.payload,
+          'cold_start': coldStart,
+        });
+        // Flag first (synchronously), so main.dart sees it whatever the
+        // storage write timing.
+        if (coldStart) _launchSourceSetByColdStartTap = true;
+        await AppLaunchService()
+            .setLaunchSource(AppLaunchService.sourceRelockNotification);
+
+        // Cold start: InitialRouteScreen routes first, then this tap.
+        if (coldStart) await _waitForInitialRoute();
+
+        // Same rule warm or cold: only a subscriber (or active trial) is
+        // moved to the relock screen.
+        await PaywallGuardService().waitForRevenueCat();
+        if (RevenueCatService.instance.hasAnyActiveSubscription) {
+          Get.offAllNamed(AppRoutes.relockInProgress);
+          debugPrint('✅ Relock tap (cold_start: $coldStart): subscriber → relock screen');
+          return;
+        }
+
+        if (coldStart) {
+          // InitialRouteScreen already ran the guard (summary / paywall /
+          // expired screen); running it again would replay that route.
+          debugPrint('ℹ️ Cold-start relock tap: no subscription, kept launch route');
+          return;
+        }
+
+        // Warm tap, unpaid: the normal guard path (expired screen or
+        // summary → paywall), never the relock screen.
+        debugPrint('ℹ️ Relock tap: no subscription → paywall guard');
+        await PaywallGuardService()
+            .checkSubscriptionAccess(placementId: 'relock_notification');
+        return;
+
+      case _NotificationTapType.winback:
+        final index = tap.winbackIndex;
+        if (index != null) {
+          WinBackNotificationService().trackNotificationTapped(index);
+        }
+        _trackNotificationTapped({
+          'type': 'winback',
+          if (index != null) 'notification_index': index,
+          'payload': tap.payload,
+          'cold_start': coldStart,
+        });
+
+        // Offer notification or its +24h reminder: the paywall picks the
+        // promo up from this flag when it opens.
+        final isOffer = index != null &&
+            (index == WinBackNotificationService.offerNotificationIndex ||
+                index ==
+                    WinBackNotificationService.offerReminderNotificationIndex);
+        if (isOffer) {
+          await WinBackNotificationService().markPromoEligible();
+          debugPrint('🎁 Win-back promo notification tapped — promo flag set');
+        }
+
+        if (coldStart) {
+          // The warm destination is `main`, whose MainScreen runs the same
+          // subscription guard InitialRouteScreen just ran on launch (paid →
+          // main, unpaid → summary → paywall, expired → expired screen).
+          // The launch route already is that destination; navigating again
+          // would only replay the guard.
+          debugPrint('ℹ️ Cold-start win-back tap: launch route kept');
+          return;
+        }
+        Get.offAllNamed(AppRoutes.main);
+        debugPrint('✅ Navigated to main from win-back notification');
+        return;
+
+      case _NotificationTapType.trialExpiry:
+        _trackNotificationTapped({
+          'type': 'trial_expiry',
+          'payload': tap.payload,
+          'cold_start': coldStart,
+        });
+        if (coldStart) await _waitForInitialRoute();
+        await PaywallGuardService().waitForRevenueCat();
+        if (RevenueCatService.instance.hasAnyActiveSubscription) {
+          // Renewed or paid since: the launch route (or current screen) is
+          // right; a warm tap goes to the app.
+          if (!coldStart) Get.offAllNamed(AppRoutes.main);
+          return;
+        }
+        if (Get.currentRoute.contains('SubscriptionExpiredScreen')) return;
+        Get.offAll(() => const SubscriptionExpiredScreen(wasTrialUser: true));
+        debugPrint('✅ Trial expiry tap → expired screen');
+        return;
+
+      case _NotificationTapType.dailyVerse:
+        final onboardingIncomplete =
+            !await ScriptureOnboardingController.isOnboardingCompletedInStorage();
+        _trackNotificationTapped({
+          'type': 'daily_verse',
+          'payload': tap.payload,
+          'cold_start': coldStart,
+          'onboarding_incomplete': onboardingIncomplete,
+        });
+
+        // Cold start: InitialRouteScreen routes by state (onboarding not
+        // done → onboarding, paid → main, unpaid → summary → paywall), which
+        // is the intended destination; navigating here too would race it.
+        if (coldStart) return;
+
+        await _routeDailyVerseTap(onboardingIncomplete: onboardingIncomplete);
+        return;
+    }
+  }
+
+  /// Daily verse tap while the app is running.
+  /// - Onboarding not completed: resume the normal entry path instead of
+  ///   jumping to summary → paywall (see below).
+  /// - Paying users (subscription or trial): main screen — there is no
+  ///   verse-of-the-day screen to deep-link to.
+  /// - Unpaid users: summary → paywall.
+  Future<void> _routeDailyVerseTap({required bool onboardingIncomplete}) async {
+    if (onboardingIncomplete) {
+      // InitialRouteScreen would send this user to the onboarding flow. If
+      // the flow is already open (its controller is registered only by the
+      // onboarding screens for a user who has not completed it), stay put.
+      // Otherwise run the launch routing again: the V3 screen it opens
+      // reopens on the saved step (resumeSavedStep), not step 1.
+      if (Get.isRegistered<ScriptureOnboardingController>()) {
+        debugPrint('ℹ️ Daily verse tap: onboarding in progress, staying');
+        return;
+      }
+      Get.offAll(() => const InitialRouteScreen());
+      debugPrint('✅ Daily verse tap: onboarding incomplete → initial route');
+      return;
+    }
+
+    // Same wait as PaywallGuardService, so a subscriber is not read as unpaid
+    // while RevenueCat is still configuring.
+    await PaywallGuardService().waitForRevenueCat();
+    final isPaying = RevenueCatService.instance.hasAnyActiveSubscription;
+
+    if (isPaying) {
+      Get.offAllNamed(AppRoutes.main);
+      debugPrint('✅ Daily verse tap: subscriber → main');
+      return;
+    }
+
+    // The summary screen does Get.find<ScriptureOnboardingController>() and
+    // crashes if nothing registered it (e.g. the app was opened straight
+    // into MainScreen). Same registration as InitialRouteScreen; it does not
+    // send `onboarding_started` (only the onboarding screens do).
+    if (!Get.isRegistered<ScriptureOnboardingController>()) {
+      Get.put(ScriptureOnboardingController(), permanent: true);
+    }
+    Get.offAllNamed(AppRoutes.onboardingSummary);
+    debugPrint('✅ Daily verse tap: unpaid → summary');
+  }
+
+  /// `notification_tapped`, sent once PostHog is ready. Notification taps can
+  /// arrive before PostHog finishes starting (it initializes after this
+  /// service in main.dart), and the old `if (isReady)` guard dropped them.
+  void _trackNotificationTapped(Map<String, dynamic> properties) {
+    Future(() async {
+      final analytics = PostHogService.instance;
+      final deadline = DateTime.now().add(const Duration(seconds: 15));
+      while (!analytics.isReady && DateTime.now().isBefore(deadline)) {
+        await Future.delayed(const Duration(milliseconds: 200));
+      }
+      if (!analytics.isReady) {
+        debugPrint('⚠️ notification_tapped dropped: PostHog not ready');
+        return;
+      }
+      await analytics.events.trackCustom('notification_tapped', properties);
+    });
   }
 
   // Handle user tapping on a notification
@@ -98,74 +339,9 @@ class LocalNotificationService {
       if (payload != null) {
         debugPrint('Notification payload: $payload');
 
-        // Handle relock notifications
-        if (payload == 'relock_required' || payload == 'relock_reminder') {
-          debugPrint('🔒 Relock notification tapped - navigating to relock screen');
-
-          // Set launch source to relock notification
-          await AppLaunchService().setLaunchSource(AppLaunchService.sourceRelockNotification);
-
-          // Navigate to relock screen
-          Get.offAllNamed(AppRoutes.relockInProgress);
-
-          debugPrint('✅ Navigated to relock screen');
-        }
-
-        // Handle win-back notifications (winback_0, winback_1, ..., winback_4)
-        if (payload.startsWith(WinBackNotificationService.payloadPrefix)) {
-          debugPrint('💰 Win-back notification tapped: $payload');
-
-          // Extract notification index for tracking
-          final parts = payload.split('_');
-          if (parts.length == 2) {
-            final index = int.tryParse(parts[1]);
-            if (index != null) {
-              WinBackNotificationService().trackNotificationTapped(index);
-
-              // Track in PostHog
-              final analytics = PostHogService.instance;
-              if (analytics.isReady) {
-                analytics.events.trackCustom('notification_tapped', {
-                  'type': 'winback',
-                  'notification_index': index,
-                  'payload': payload,
-                });
-              }
-
-              // If this is the offer notification or its +24h reminder,
-              // mark promo eligible and go directly to paywall
-              if (index == WinBackNotificationService.offerNotificationIndex ||
-                  index == WinBackNotificationService.offerReminderNotificationIndex) {
-                await WinBackNotificationService().markPromoEligible();
-                debugPrint('🎁 Win-back promo notification tapped — navigating to paywall with promo');
-                // Navigate to main — PaywallController will detect promo flag
-                Get.offAllNamed(AppRoutes.main);
-                return;
-              }
-            }
-          }
-
-          // For other win-back notifications, navigate to main
-          Get.offAllNamed(AppRoutes.main);
-          debugPrint('✅ Navigated to main from win-back notification');
-        }
-
-        // Handle daily verse notifications (daily_verse_{verseId})
-        if (payload.startsWith(DailyVerseNotificationService.payloadPrefix)) {
-          debugPrint('📖 Daily verse notification tapped: $payload');
-
-          // Track in PostHog
-          final analytics = PostHogService.instance;
-          if (analytics.isReady) {
-            analytics.events.trackCustom('notification_tapped', {
-              'type': 'daily_verse',
-              'payload': payload,
-            });
-          }
-
-          // Navigate to summary screen to show the verse
-          Get.offAllNamed(AppRoutes.onboardingSummary);
-          debugPrint('✅ Navigated to summary from daily verse notification');
+        final tap = _NotificationTap.parse(payload);
+        if (tap != null) {
+          await _handleTap(tap, coldStart: false);
         }
       }
     }
@@ -426,4 +602,36 @@ class LocalNotificationService {
 
 class Services {
   LocalDatabaseService service = LocalDatabaseService();
+}
+
+enum _NotificationTapType { relock, winback, dailyVerse, trialExpiry }
+
+/// A tapped notification this service routes, parsed from its payload.
+class _NotificationTap {
+  final _NotificationTapType type;
+  final String payload;
+
+  /// Win-back sequence index (`winback_{index}`), null otherwise.
+  final int? winbackIndex;
+
+  const _NotificationTap(this.type, this.payload, {this.winbackIndex});
+
+  static _NotificationTap? parse(String payload) {
+    if (payload == 'relock_required' || payload == 'relock_reminder') {
+      return _NotificationTap(_NotificationTapType.relock, payload);
+    }
+    if (payload.startsWith(WinBackNotificationService.payloadPrefix)) {
+      final parts = payload.split('_');
+      final index = parts.length == 2 ? int.tryParse(parts[1]) : null;
+      return _NotificationTap(_NotificationTapType.winback, payload,
+          winbackIndex: index);
+    }
+    if (payload.startsWith(DailyVerseNotificationService.payloadPrefix)) {
+      return _NotificationTap(_NotificationTapType.dailyVerse, payload);
+    }
+    if (payload.startsWith(TrialExpiryNotificationService.payloadPrefix)) {
+      return _NotificationTap(_NotificationTapType.trialExpiry, payload);
+    }
+    return null;
+  }
 }

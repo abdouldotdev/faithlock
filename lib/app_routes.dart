@@ -76,7 +76,10 @@ class AppRoutes {
       ),
       GetPage<dynamic>(
         name: onboardingSummary,
-        page: () => const OnboardingSummaryScreen(),
+        // Only reached from the daily-verse notification tap.
+        page: () => const OnboardingSummaryScreen(
+          placement: OnboardingSummaryScreen.placementDailyVerseNotification,
+        ),
       ),
       GetPage<dynamic>(
         name: prayerLearning,

@@ -84,9 +84,19 @@ class _PaywallScreenV2State extends State<PaywallScreenV2> {
                       const SizedBox(height: 28),
                       _benefits(),
                       const SizedBox(height: 28),
-                      Obx(() => _buildPlans()),
-                      const SizedBox(height: 24),
+                      // Offerings failed / empty: message + retry in place of
+                      // plans and CTA. Restore stays reachable in the footer;
+                      // no close button is added (hard paywall stays hard).
+                      Obx(() => controller.hasNoOfferings
+                          ? _offeringsEmptyState()
+                          : _buildPlans()),
+                      Obx(() => controller.hasNoOfferings
+                          ? const SizedBox.shrink()
+                          : const SizedBox(height: 24)),
                       Obx(() {
+                        if (controller.hasNoOfferings) {
+                          return const SizedBox.shrink();
+                        }
                         if (AppConfigService.instance.simplePaywall.value) {
                           // Simplified variant: trust badge above the CTA, no
                           // price-anchor ("cheaper than gum") line.
@@ -341,6 +351,52 @@ class _PaywallScreenV2State extends State<PaywallScreenV2> {
   }
 
   // ── Plans ──────────────────────────────────────────────────────────────────
+
+  /// Shown when the offerings load finished with nothing to buy. Text is
+  /// read with `.tr` here in build, so it follows a live language switch.
+  Widget _offeringsEmptyState() {
+    final message = controller.offeringsError.value == 'error'
+        ? 'paywall_failedLoad'.tr
+        : 'paywall_noOptions'.tr;
+    return Container(
+      width: double.infinity,
+      padding: const EdgeInsets.fromLTRB(20, 22, 20, 20),
+      decoration: ShapeDecoration(
+        color: CozyColors.surface,
+        shape: CozyTokens.smooth(
+          CozyTokens.radiusLg,
+          side: const BorderSide(
+            color: CozyColors.outline,
+            width: CozyTokens.borderWidth,
+          ),
+        ),
+        shadows: CozyTokens.shadowHard,
+      ),
+      child: Column(
+        children: [
+          const HugeIcon(
+            icon: HugeIcons.strokeRoundedAlert02,
+            size: 32,
+            color: CozyColors.inkMuted,
+          ),
+          const SizedBox(height: 12),
+          Text(
+            message,
+            style: CozyText.body.copyWith(fontWeight: FontWeight.w700),
+            textAlign: TextAlign.center,
+          ),
+          const SizedBox(height: 16),
+          CozyButton(
+            text: 'retry'.tr,
+            height: 52,
+            borderRadius: CozyTokens.radiusPill,
+            isLoading: controller.isLoadingOfferings.value,
+            onTap: controller.retryLoadOfferings,
+          ),
+        ],
+      ),
+    );
+  }
 
   Widget _buildPlans() {
     if (controller.packages.isEmpty) {

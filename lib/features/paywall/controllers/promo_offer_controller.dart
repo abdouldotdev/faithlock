@@ -1,7 +1,9 @@
 import 'dart:async';
 
+import 'package:faithlock/features/paywall/services/post_purchase_flow.dart';
 import 'package:faithlock/services/analytics/posthog/export.dart';
 import 'package:faithlock/services/live_activity/promo_live_activity_service.dart';
+import 'package:faithlock/services/subscription/exit_offer_service.dart';
 import 'package:faithlock/services/subscription/revenuecat_service.dart';
 import 'package:flutter/foundation.dart';
 import 'package:get/get.dart';
@@ -22,6 +24,14 @@ class PromoOfferController extends GetxController {
   final String source;
 
   PromoOfferController({this.source = 'unknown'});
+
+  /// Exit offer for never-subscribed users (weekly package of
+  /// `promo_dollar_week`, deadline from [ExitOfferService]). Otherwise the
+  /// dormant Live Activity welcome offer.
+  bool get isExitOffer => source == ExitOfferService.source;
+
+  /// Analytics `offer` property, telling the offers apart.
+  String get offerId => isExitOffer ? 'exit_weekly' : 'live_activity_annual';
 
   final RxBool isLoading = true.obs;
   final RxBool isPurchasing = false.obs;
@@ -72,7 +82,8 @@ class PromoOfferController extends GetxController {
       PeriodUnit.year => 'year',
       _ => 'day',
     };
-    return '$count ${count == 1 ? unit : '${unit}s'}';
+    // "for your first week", not "for your first 1 week".
+    return count == 1 ? unit : '$count ${unit}s';
   }
 
   /// One-line summary of what the user is actually about to get.
@@ -155,18 +166,32 @@ class PromoOfferController extends GetxController {
   }
 
   Future<void> _bootstrap() async {
-    copy.value = await _liveActivity.currentCopy();
+    if (isExitOffer) {
+      // Real deadline: 48h from the first display, persisted.
+      copy.value = PromoOfferCopy.exitWeekly;
+      _expiresAt = await ExitOfferService.instance.deadline();
+    } else {
+      copy.value = await _liveActivity.currentCopy();
 
-    // Arriving straight from a deep link on a fresh install: no reservation
-    // yet, so create one now (the tap on the Live Activity *is* the intent).
-    _expiresAt = await _liveActivity.reservedExpiry() ??
-        await _liveActivity.reserveOffer();
+      // Arriving straight from a deep link on a fresh install: no reservation
+      // yet, so create one now (the tap on the Live Activity *is* the intent).
+      _expiresAt = await _liveActivity.reservedExpiry() ??
+          await _liveActivity.reserveOffer();
+    }
 
     _startTicker();
     await _loadPackage();
 
+    if (isExitOffer && _package == null) {
+      // Checked before navigating, so this is a late loss of the offering:
+      // continue the normal path silently (already tracked as unavailable).
+      ExitOfferService.instance.continueNormalPath();
+      return;
+    }
+
     _track('promo_offer_viewed', {
       'source': source,
+      'offer': offerId,
       'variant': copy.value.variant,
       'expired': hasExpired.value,
       'seconds_left': remaining.value.inSeconds,
@@ -198,7 +223,7 @@ class PromoOfferController extends GetxController {
       hasExpired.value = true;
       _ticker?.cancel();
       _liveActivity.end();
-      _track('promo_offer_expired', {'source': source});
+      _track('promo_offer_expired', {'source': source, 'offer': offerId});
     }
   }
 
@@ -227,6 +252,17 @@ class PromoOfferController extends GetxController {
 
       if (!await _waitForRevenueCat()) {
         errorMessage.value = 'This offer is not available right now.';
+        return;
+      }
+
+      // Exit offer: the weekly promo package only, never the default
+      // offering (its prices are not the ones this page describes).
+      if (isExitOffer) {
+        _package =
+            await ExitOfferService.instance.loadPackage(trigger: 'screen');
+        if (_package == null) {
+          errorMessage.value = 'This offer is not available right now.';
+        }
         return;
       }
 
@@ -294,6 +330,7 @@ class PromoOfferController extends GetxController {
 
     _track('promo_offer_cta_tapped', {
       'source': source,
+      'offer': offerId,
       'variant': copy.value.variant,
       'product_id': pkg.storeProduct.identifier,
     });
@@ -305,10 +342,21 @@ class PromoOfferController extends GetxController {
         await _liveActivity.end();
         _track('promo_offer_purchased', {
           'source': source,
+          'offer': offerId,
           'variant': copy.value.variant,
           'product_id': pkg.storeProduct.identifier,
           'price': pkg.storeProduct.price,
         });
+        if (isExitOffer) {
+          // Same success path as the paywall: access first, follow-up work
+          // never blocks. The flow navigates into the app itself.
+          await PostPurchaseFlow.run(
+            package: pkg,
+            planType: 'weekly',
+            placementId: source,
+            customerInfo: result.customerInfo,
+          );
+        }
         return true;
       }
 
@@ -319,8 +367,12 @@ class PromoOfferController extends GetxController {
       }
       _track('promo_offer_purchase_failed', {
         'source': source,
+        'offer': offerId,
         'variant': copy.value.variant,
         'error': error,
+        'error_code': result.errorCode ?? 'unknown',
+        'cancelled': result.userCancelled ||
+            error.toLowerCase().contains('cancel'),
       });
       return false;
     } finally {
@@ -352,6 +404,7 @@ class PromoOfferController extends GetxController {
   Future<void> dismiss() async {
     _track('promo_offer_dismissed', {
       'source': source,
+      'offer': offerId,
       'variant': copy.value.variant,
       'seconds_left': remaining.value.inSeconds,
     });

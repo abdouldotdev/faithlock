@@ -1,8 +1,8 @@
 import 'package:faithlock/app_routes.dart';
-import 'package:faithlock/services/analytics/meta/export.dart';
+import 'package:faithlock/features/paywall/services/post_purchase_flow.dart';
 import 'package:faithlock/services/analytics/posthog/export.dart';
-import 'package:faithlock/services/analytics/tiktok/export.dart';
 import 'package:faithlock/services/notifications/winback_notification_service.dart';
+import 'package:faithlock/services/subscription/exit_offer_service.dart';
 import 'package:faithlock/services/subscription/revenuecat_service.dart';
 import 'package:faithlock/shared/widgets/notifications/fast_toast.dart';
 import 'package:flutter/material.dart';
@@ -14,7 +14,7 @@ import 'package:url_launcher/url_launcher.dart';
 
 /// Paywall controller managing subscription flow and business logic
 class PaywallController extends GetxController
-    with GetTickerProviderStateMixin {
+    with GetTickerProviderStateMixin, WidgetsBindingObserver {
   static const String _keyTrialReminderEnabled = 'trial_reminder_enabled';
   static const String _keyPromoCodeApplied = 'promo_code_applied';
 
@@ -36,6 +36,16 @@ class PaywallController extends GetxController
 
   // Win-back promo state
   final RxBool isWinBackPromo = false.obs;
+
+  // Offerings load state, kept apart from [isLoading] / [lastError], which
+  // restore and purchase flows also write. [offeringsError] is '' while
+  // loading or after success, `no_offering`, or `error` (exception).
+  final RxBool isLoadingOfferings = true.obs;
+  final RxString offeringsError = ''.obs;
+  int _offeringsRetryCount = 0;
+
+  /// True when loading finished with nothing to buy: show the empty state.
+  bool get hasNoOfferings => !isLoadingOfferings.value && packages.isEmpty;
 
   // RevenueCat data
   final RxList<Package> packages = <Package>[].obs;
@@ -62,11 +72,27 @@ class PaywallController extends GetxController
   @override
   void onInit() {
     super.onInit();
+    WidgetsBinding.instance.addObserver(this);
     _initializeAnimations();
     _loadSettings();
     _bindPromoCodeController();
     _checkWinBackPromo();
+    _trackPaywallViewedOnce();
     _loadOfferings();
+  }
+
+  // `paywall_viewed` fires when the paywall opens, whatever the offerings
+  // result, so a paywall with nothing to buy still shows up in the funnel.
+  // Guarded because the legacy screen's Retry button calls onInit() again.
+  bool _didTrackView = false;
+
+  void _trackPaywallViewedOnce() {
+    if (_didTrackView || !_analytics.isReady) return;
+    _didTrackView = true;
+    _analytics.paywall.trackPaywallViewed(
+      source: placementId ?? 'unknown',
+      placementId: placementId,
+    );
   }
 
   /// Check if user is eligible for win-back promo (48h window)
@@ -117,14 +143,25 @@ class PaywallController extends GetxController
   }
 
   Future<void> _loadOfferings() async {
+    final loadTimer = Stopwatch()..start();
     try {
       isLoading.value = true;
+      isLoadingOfferings.value = true;
+      offeringsError.value = '';
       lastError.value = '';
 
       final offering = await _revenueCat.getCurrentOffering();
 
       if (offering == null) {
+        offeringsError.value = 'no_offering';
         lastError.value = 'paywall_noOptions'.tr;
+        if (_analytics.isReady) {
+          _analytics.paywall.trackOfferingsFailed(
+            reason: 'no_offering',
+            durationMs: loadTimer.elapsedMilliseconds,
+            placementId: placementId,
+          );
+        }
         return;
       }
 
@@ -175,19 +212,52 @@ class PaywallController extends GetxController
       //       isYearlyPackage(availablePackages[selectedPlanIndex.value]);
       // }
 
-      // Track paywall viewed
+      // `paywall_viewed` now fires on open (see _trackPaywallViewedOnce).
       if (_analytics.isReady) {
-        await _analytics.paywall.trackPaywallViewed(
-          source: placementId ?? 'unknown',
+        final defaultIndex = selectedPlanIndex.value;
+        final defaultHasTrial = defaultIndex >= 0 &&
+            defaultIndex < availablePackages.length &&
+            availablePackages[defaultIndex].storeProduct.introductoryPrice !=
+                null;
+        _analytics.paywall.trackOfferingsLoaded(
+          packageCount: availablePackages.length,
+          defaultPackageHasTrial: defaultHasTrial,
+          durationMs: loadTimer.elapsedMilliseconds,
           placementId: placementId,
         );
       }
     } catch (e) {
+      offeringsError.value = 'error';
       lastError.value = '${'paywall_failedLoad'.tr}: $e';
       debugPrint('❌ Error loading offerings: $e');
+      if (_analytics.isReady) {
+        _analytics.paywall.trackOfferingsFailed(
+          reason: e.toString(),
+          durationMs: loadTimer.elapsedMilliseconds,
+          placementId: placementId,
+        );
+      }
     } finally {
       isLoading.value = false;
+      isLoadingOfferings.value = false;
     }
+  }
+
+  /// Retry button of the empty state: re-runs the offerings load only (not
+  /// onInit, which would rebuild animation controllers and re-track the view).
+  Future<void> retryLoadOfferings() async {
+    if (isLoadingOfferings.value) return;
+    _offeringsRetryCount++;
+    if (_analytics.isReady) {
+      _analytics.paywall.trackRetryTapped(
+        attempt: _offeringsRetryCount,
+        previousError: offeringsError.value.isEmpty
+            ? 'no_packages'
+            : offeringsError.value,
+        placementId: placementId,
+      );
+    }
+    await _loadOfferings();
   }
 
   bool isYearlyPackage(Package package) {
@@ -431,8 +501,26 @@ class PaywallController extends GetxController
   // Track whether closePaywall() was already called (to avoid double trigger)
   bool _didTriggerWinBack = false;
 
+  /// The onboarding paywall has no close button: leaving it means sending
+  /// the app to background (or the paywall being closed some other way).
+  /// That first refusal is what makes the exit offer possible on a later
+  /// return, and it schedules the win-back sequence (`paywall_left_unpaid`).
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state == AppLifecycleState.paused) _markLeftUnpaid();
+  }
+
+  void _markLeftUnpaid() {
+    if (_didPurchase || !ExitOfferService.isOnboardingPaywall(placementId)) {
+      return;
+    }
+    ExitOfferService.instance.markPaywallLeftUnpaid();
+  }
+
   @override
   void onClose() {
+    WidgetsBinding.instance.removeObserver(this);
+    _markLeftUnpaid();
     // If the controller is disposed without a purchase and closePaywall() was
     // never called (e.g. swipe back, system pop), trigger win-back here.
     if (!_didPurchase && !_didTriggerWinBack) {
@@ -447,17 +535,22 @@ class PaywallController extends GetxController
 
   /// Start subscription with selected plan
   Future<void> startSubscription() async {
+    _trackCtaTapped();
+
     if (selectedPlanIndex.value >= packages.length) {
       lastError.value = 'paywall_selectPlan'.tr;
       return;
     }
+
+    // Kept outside the try so the catch can report the store's error code
+    // and raw message, not only the rethrown Exception text.
+    PurchaseResult? failedResult;
 
     try {
       isPurchasing.value = true;
       lastError.value = '';
 
       final selectedPackage = packages[selectedPlanIndex.value];
-      final product = selectedPackage.storeProduct;
 
       // ❌ trackPurchaseStarted désactivé - événement redondant
       // Métrique équivalente: total_attempts = completed + failed
@@ -473,95 +566,25 @@ class PaywallController extends GetxController
       }
 
       if (result.success) {
-        _didPurchase = true;
-        debugPrint('✅ [Paywall] Purchase successful!');
-        debugPrint(
-            '📦 [Paywall] Customer Info: ${result.customerInfo?.entitlements.active}');
-
-        // Clear win-back promo eligibility after successful purchase
-        if (isWinBackPromo.value) {
-          await WinBackNotificationService().clearPromoEligible();
-
-          // Track promo conversion
-          if (_analytics.isReady) {
-            _analytics.events.trackCustom('winback_promo_converted', {
-              'plan_type': getPlanTitle(selectedPackage).toLowerCase(),
-              'plan_id': selectedPackage.identifier,
-              'revenue': product.price,
-              'currency': product.currencyCode,
-              'timestamp': DateTime.now().toIso8601String(),
-            });
-          }
-        }
-
-        // Track purchase completed
-        if (_analytics.isReady) {
-          await _analytics.paywall.trackPurchaseCompleted(
-            planType: getPlanTitle(selectedPackage).toLowerCase(),
-            planId: selectedPackage.identifier,
-            revenue: product.price,
-            currency: product.currencyCode,
-            isTrialStart: product.introductoryPrice != null,
-            isRestore: false,
-          );
-        }
-
-        // Track TikTok purchase/trial events
-        try {
-          if (product.introductoryPrice != null) {
-            TikTokService.instance.trackStartTrial();
-          }
-          TikTokService.instance.trackPurchase(
-            value: product.price,
-            currency: product.currencyCode,
-          );
-        } catch (e) {
-          debugPrint('TikTok purchase tracking failed: $e');
-        }
-
-        // Track Meta purchase/trial events. We pass the RevenueCat
-        // transaction id (or a stable fallback) as eventId so the same event
-        // can be deduplicated against the server-side Conversions API.
-        try {
-          final String orderId =
-              result.customerInfo?.originalPurchaseDate.toString() ??
-                  '${selectedPackage.identifier}_${DateTime.now().millisecondsSinceEpoch}';
-          if (product.introductoryPrice != null) {
-            await MetaService.instance.trackStartTrial(
-              orderId: orderId,
-              price: product.price,
-              currency: product.currencyCode,
-            );
-          }
-          await MetaService.instance.trackPurchase(
-            amount: product.price,
-            currency: product.currencyCode,
-            eventId: orderId,
-            parameters: {
-              'plan_id': selectedPackage.identifier,
-              'is_trial': product.introductoryPrice != null,
-            },
-          );
-        } catch (e) {
-          debugPrint('Meta purchase tracking failed: $e');
-        }
-
-        // Schedule trial reminder if enabled
-        if (trialReminderEnabled.value) {
-          await _scheduleTrialReminder();
-        }
-
-        // Show success feedback
-        HapticFeedback.mediumImpact();
-
-        // Navigate to main app or close paywall
-        // Note: Don't show toast before navigation as it causes overlay errors
-        await _handleSuccessfulSubscription();
+        // Everything from here on runs after RevenueCat confirmed the
+        // purchase and never throws: a failure must not end up in the catch
+        // below (purchase_failed + error toast + no navigation).
+        await _onPurchaseSucceeded(selectedPackage, result);
       } else {
         // Purchase cancelled or failed
-        if (result.error?.contains('cancelled') ?? false) {
+        if (result.userCancelled ||
+            (result.error?.contains('cancelled') ?? false)) {
           debugPrint('Purchase cancelled by user');
+          if (_analytics.isReady) {
+            await _analytics.paywall.trackPurchaseCancelled(
+              planType: getPlanTitle(selectedPackage).toLowerCase(),
+              planId: selectedPackage.identifier,
+              errorCode: result.errorCode,
+              placementId: placementId,
+            );
+          }
         } else {
+          failedResult = result;
           throw Exception(result.error ?? 'Purchase failed');
         }
       }
@@ -575,7 +598,10 @@ class PaywallController extends GetxController
               getPlanTitle(packages[selectedPlanIndex.value]).toLowerCase(),
           planId: packages[selectedPlanIndex.value].identifier,
           reason: e.toString(),
-          errorCode: e is PlatformException ? e.code : null,
+          errorCode: failedResult?.errorCode ??
+              (e is PlatformException ? e.code : 'exception'),
+          errorMessage: failedResult?.errorMessage ?? e.toString(),
+          metadata: {'placement_id': placementId ?? 'unknown'},
         );
       }
 
@@ -588,6 +614,81 @@ class PaywallController extends GetxController
     } finally {
       isPurchasing.value = false;
     }
+  }
+
+  /// Post-purchase path, shared with the exit and comeback offers through
+  /// [PostPurchaseFlow]: `paywall_purchase_completed` first, follow-up work
+  /// without awaiting it, then navigation. No step can throw out of here,
+  /// block access, or be reported as a purchase failure.
+  Future<void> _onPurchaseSucceeded(
+      Package selectedPackage, PurchaseResult result) async {
+    _didPurchase = true;
+    debugPrint('✅ [Paywall] Purchase successful!');
+    debugPrint(
+        '📦 [Paywall] Customer Info: ${result.customerInfo?.entitlements.active}');
+
+    final product = selectedPackage.storeProduct;
+    final planType = getPlanTitle(selectedPackage).toLowerCase();
+    final wasWinBackPromo = isWinBackPromo.value;
+
+    await PostPurchaseFlow.run(
+      package: selectedPackage,
+      planType: planType,
+      placementId: placementId ?? 'unknown',
+      customerInfo: result.customerInfo,
+      extraFollowUps: [
+        // Clear win-back promo eligibility after successful purchase
+        if (wasWinBackPromo) ...[
+          PostPurchaseStep('winback_cleanup', () async {
+            await WinBackNotificationService().clearPromoEligible();
+          }),
+          PostPurchaseStep('winback_tracking', () async {
+            if (_analytics.isReady) {
+              await _analytics.events.trackCustom('winback_promo_converted', {
+                'plan_type': planType,
+                'plan_id': selectedPackage.identifier,
+                'revenue': product.price,
+                'currency': product.currencyCode,
+                'timestamp': DateTime.now().toIso8601String(),
+              });
+            }
+          }),
+        ],
+        // Schedule trial reminder if enabled
+        if (trialReminderEnabled.value)
+          PostPurchaseStep('trial_reminder', _scheduleTrialReminder),
+      ],
+      // Note: Don't show toast before navigation as it causes overlay errors
+      navigate: _handleSuccessfulSubscription,
+    );
+  }
+
+  /// `paywall_cta_tapped` — fired on every purchase-button press, including
+  /// when no package is loaded (the tap then does nothing for the user).
+  void _trackCtaTapped() {
+    if (!_analytics.isReady) return;
+    final index = selectedPlanIndex.value;
+    final hasPackage = index >= 0 && index < packages.length;
+    if (!hasPackage) {
+      _analytics.paywall.trackCtaTapped(
+        planType: 'none',
+        hasTrial: false,
+        packagesAvailable: false,
+        placementId: placementId,
+      );
+      return;
+    }
+    final package = packages[index];
+    final product = package.storeProduct;
+    _analytics.paywall.trackCtaTapped(
+      planType: getPlanTitle(package).toLowerCase(),
+      planId: package.identifier,
+      price: product.price,
+      currency: product.currencyCode,
+      hasTrial: product.introductoryPrice != null,
+      packagesAvailable: true,
+      placementId: placementId,
+    );
   }
 
   /// Restore previous purchases
@@ -648,6 +749,8 @@ class PaywallController extends GetxController
       );
     } finally {
       isPurchasing.value = false;
+      // Was never reset here: after a restore, isLoading stayed true.
+      isLoading.value = false;
     }
   }
 

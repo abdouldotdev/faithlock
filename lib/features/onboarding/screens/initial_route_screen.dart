@@ -4,7 +4,9 @@ import 'package:faithlock/features/onboarding/screens/scripture_onboarding_scree
 import 'package:faithlock/features/onboarding/screens/scripture_onboarding_v3_screen.dart';
 import 'package:faithlock/features/onboarding/screens/onboarding_summary_screen.dart';
 import 'package:faithlock/navigation/screens/main_screen.dart';
+import 'package:faithlock/services/notifications/local_notification_service.dart';
 import 'package:faithlock/services/storage/preferences_service.dart';
+import 'package:faithlock/services/subscription/exit_offer_service.dart';
 import 'package:faithlock/services/subscription/paywall_guard_service.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:get/get.dart';
@@ -65,7 +67,14 @@ class _InitialRouteScreenState extends State<InitialRouteScreen> {
       if (!hasAccessedFeatures) {
         debugPrint('🎯 [InitialRoute] Returning unpaid user → summary → paywall');
         Get.put(ScriptureOnboardingController(), permanent: true);
-        Get.off(() => const OnboardingSummaryScreen());
+        // Never-subscribed user back after refusing the paywall: exit offer
+        // first, if every rule passes (otherwise skipped silently).
+        if (await ExitOfferService.instance.maybeShow(trigger: 'cold_start')) {
+          return;
+        }
+        Get.off(() => const OnboardingSummaryScreen(
+              placement: OnboardingSummaryScreen.placementRelaunchUnpaid,
+            ));
         return;
       }
 
@@ -93,6 +102,10 @@ class _InitialRouteScreenState extends State<InitialRouteScreen> {
       } else {
         Get.off(() => const ScriptureOnboardingScreen());
       }
+    } finally {
+      // Lets a notification tap that launched the app route after this
+      // decision instead of racing it.
+      LocalNotificationService.markInitialRouteResolved();
     }
   }
 

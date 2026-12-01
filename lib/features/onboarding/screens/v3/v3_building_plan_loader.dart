@@ -1,6 +1,7 @@
 import 'package:faithlock/features/onboarding/controllers/scripture_onboarding_v3_controller.dart';
 import 'package:faithlock/features/onboarding/utils/animation_utils.dart';
 import 'package:faithlock/features/onboarding/widgets/onboarding_wrapper.dart';
+import 'package:faithlock/services/analytics/posthog/posthog_service.dart';
 import 'package:faithlock/shared/widgets/cozy/cozy.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
@@ -29,6 +30,9 @@ class _V3BuildingPlanLoaderState extends State<V3BuildingPlanLoader>
     'onbV3BuildingPlanLoader_stepSealing'.tr,
   ];
 
+  final PostHogService _analytics = PostHogService.instance;
+  final Stopwatch _loaderTimer = Stopwatch();
+
   @override
   void initState() {
     super.initState();
@@ -36,6 +40,10 @@ class _V3BuildingPlanLoaderState extends State<V3BuildingPlanLoader>
       vsync: this,
       duration: const Duration(milliseconds: 5000),
     )..forward();
+    _loaderTimer.start();
+    if (_analytics.isReady) {
+      _analytics.onboarding.trackPlanLoaderStarted();
+    }
     _runSequence();
   }
 
@@ -49,6 +57,11 @@ class _V3BuildingPlanLoaderState extends State<V3BuildingPlanLoader>
     await Future.delayed(const Duration(milliseconds: 700));
     if (!mounted) return;
     await AnimationUtils.heavyHaptic();
+    if (_analytics.isReady) {
+      _analytics.onboarding.trackPlanLoaderFinished(
+        durationMs: _loaderTimer.elapsedMilliseconds,
+      );
+    }
     widget.onComplete();
   }
 

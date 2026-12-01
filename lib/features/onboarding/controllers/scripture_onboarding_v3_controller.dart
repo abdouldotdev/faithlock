@@ -1,5 +1,7 @@
 import 'package:faithlock/features/onboarding/controllers/scripture_onboarding_v2_controller.dart';
+import 'package:faithlock/features/onboarding/controllers/scripture_onboarding_controller.dart';
 import 'package:faithlock/services/analytics/posthog/export.dart';
+import 'package:faithlock/services/storage/preferences_service.dart';
 import 'package:faithlock/services/storage/secure_storage_service.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
@@ -110,6 +112,9 @@ class ScriptureOnboardingV3Controller extends ScriptureOnboardingV2Controller {
   }
 
   @override
+  String flowStepName(int step) => getV3StepName(step);
+
+  @override
   void nextStep() async {
     if (_v3Analytics.isReady) {
       try {
@@ -124,6 +129,7 @@ class ScriptureOnboardingV3Controller extends ScriptureOnboardingV2Controller {
 
     if (currentStep.value < totalSteps) {
       currentStep.value++;
+      _persistStep();
 
       if (_v3Analytics.isReady) {
         try {
@@ -138,9 +144,117 @@ class ScriptureOnboardingV3Controller extends ScriptureOnboardingV2Controller {
     }
   }
 
+  // ==================== RESUME AFTER RESTART ====================
+
+  final PreferencesService _resumePrefs = PreferencesService();
+
+  /// True until [resumeSavedStep] has decided the opening step; the screen
+  /// renders nothing meanwhile, so step 1 never flashes before the jump.
+  final RxBool isRestoring = true.obs;
+
+  void _persistStep() {
+    _resumePrefs
+        .writeInt(ScriptureOnboardingController.keyResumeStep, currentStep.value)
+        .catchError((Object e) => debugPrint('Failed to save V3 step: $e'));
+  }
+
+  /// Called by the screen when the app goes to background.
+  Future<void> markLeftFlow() async {
+    try {
+      await _resumePrefs.writeInt(ScriptureOnboardingController.keyResumeLeftAt,
+          DateTime.now().millisecondsSinceEpoch);
+    } catch (e) {
+      debugPrint('Failed to save V3 leave time: $e');
+    }
+  }
+
+  /// Reopens the flow on the step saved by [nextStep].
+  ///
+  /// What a later step reads after a restart:
+  /// - userName, hoursPerDay, userAge: persisted and restored by
+  ///   [loadProgress] (awaited here, it otherwise runs in onInit's
+  ///   microtask and could land after the reveal reads it).
+  /// - diagnosticAnswers (steps 2–10): persisted, but only rebuilt in memory
+  ///   here; without it the next answer would overwrite the earlier ones.
+  /// - godName, prayer frequency: read only as prefill.
+  /// - Screen Time / notification permissions (20, 21): system state.
+  /// So every step is safe to reopen, with one guard: past step 4 the reveal
+  /// (12) and summary need hoursPerDay; if it is missing, reopen at step 4.
+  Future<void> resumeSavedStep() async {
+    try {
+      if (await isOnboardingComplete()) return;
+      final saved =
+          await _resumePrefs.readInt(ScriptureOnboardingController.keyResumeStep);
+      if (saved == null || saved <= 1) return;
+
+      await loadProgress();
+      await _restoreDiagnosticAnswers();
+
+      var step = saved.clamp(1, totalSteps);
+      if (step > 4 && hoursPerDay.value <= 0) step = 4;
+      if (step <= 1) return;
+
+      currentStep.value = step;
+      final leftAtMs = await _resumePrefs
+          .readInt(ScriptureOnboardingController.keyResumeLeftAt);
+      _trackResumed(step, leftAtMs);
+    } catch (e) {
+      debugPrint('V3 resume failed, starting at step 1: $e');
+    } finally {
+      isRestoring.value = false;
+    }
+  }
+
+  Future<void> _restoreDiagnosticAnswers() async {
+    final stored = await _v3Storage.readString(_keyDiagnosticAnswers);
+    if (stored == null || stored.isEmpty) return;
+    diagnosticAnswers.value =
+        stored.split('|').where((a) => a.isNotEmpty).toList();
+  }
+
+  /// `onboarding_resumed`, sent once PostHog is ready (it starts in the
+  /// background and may not be up when the flow reopens).
+  void _trackResumed(int step, int? leftAtMs) {
+    final secondsSinceLeft = leftAtMs == null
+        ? null
+        : DateTime.now()
+            .difference(DateTime.fromMillisecondsSinceEpoch(leftAtMs))
+            .inSeconds;
+    Future(() async {
+      final deadline = DateTime.now().add(const Duration(seconds: 15));
+      while (!_v3Analytics.isReady && DateTime.now().isBefore(deadline)) {
+        await Future.delayed(const Duration(milliseconds: 200));
+      }
+      if (!_v3Analytics.isReady) return;
+      await _v3Analytics.onboarding.trackResumed(
+        stepNumber: step,
+        stepName: getV3StepName(step),
+        secondsSinceLeft: secondsSinceLeft,
+      );
+    });
+  }
+
+  /// Emits `onboarding_step_completed` for the current step without moving
+  /// forward. The last step (22, Attribution) leaves the flow with `Get.off`
+  /// instead of [nextStep], so it never reported its exit.
+  Future<void> trackCurrentStepExit() async {
+    if (!_v3Analytics.isReady) return;
+    try {
+      await _v3Analytics.onboarding.trackStepExit(
+        stepNumber: currentStep.value,
+        stepName: getV3StepName(currentStep.value),
+      );
+    } catch (e) {
+      debugPrint('Failed to track V3 step exit: $e');
+    }
+  }
+
   // ==================== V3 SAVE METHODS ====================
 
   Future<void> saveDiagnosticAnswer(String questionKey, String answer) async {
+    // A step can be answered twice if the app stopped between the answer and
+    // the step save; keep the latest answer only.
+    diagnosticAnswers.removeWhere((a) => a.startsWith('$questionKey:'));
     diagnosticAnswers.add('$questionKey:$answer');
     await _v3Storage.writeString(
       _keyDiagnosticAnswers,

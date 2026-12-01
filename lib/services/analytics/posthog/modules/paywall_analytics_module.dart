@@ -10,6 +10,9 @@ import '../posthog_service.dart';
 /// - paywall_plan_selected: Préférence de plan (optionnel)
 /// - paywall_purchase_completed: REVENUE et conversions
 /// - paywall_purchase_failed: Identification des blocages
+/// - paywall_offerings_loaded / paywall_offerings_failed: paywall sans offre
+/// - paywall_cta_tapped: tap sur le bouton d'achat (étape de funnel)
+/// - paywall_purchase_cancelled: feuille App Store fermée sans achat
 ///
 /// ❌ ÉVÉNEMENTS DÉSACTIVÉS (Redondants):
 /// - paywall_purchase_started: Calculable via completed + failed
@@ -225,12 +228,145 @@ class PaywallAnalyticsModule {
     }
   }
 
+  /// Track the result of loading RevenueCat offerings for an open paywall.
+  /// Pairs with [trackOfferingsFailed]: every `paywall_viewed` should be
+  /// followed by exactly one of the two.
+  Future<void> trackOfferingsLoaded({
+    required int packageCount,
+    required bool defaultPackageHasTrial,
+    required int durationMs,
+    String? placementId,
+  }) async {
+    await _capture('paywall_offerings_loaded', {
+      'package_count': packageCount,
+      'default_package_has_trial': defaultPackageHasTrial,
+      'duration_ms': durationMs,
+      'placement_id': placementId ?? 'unknown',
+    });
+  }
+
+  /// Track a paywall that opened with nothing to buy.
+  /// [reason] is `no_offering` or the error string.
+  Future<void> trackOfferingsFailed({
+    required String reason,
+    required int durationMs,
+    String? placementId,
+  }) async {
+    await _capture('paywall_offerings_failed', {
+      'reason': reason,
+      'duration_ms': durationMs,
+      'placement_id': placementId ?? 'unknown',
+    });
+  }
+
+  /// Track a tap on the purchase button, before the App Store sheet opens.
+  /// The yearly plan is pre-selected, so `paywall_plan_selected` is not a
+  /// funnel step; this event is.
+  Future<void> trackCtaTapped({
+    required String planType,
+    String? planId,
+    double? price,
+    String? currency,
+    required bool hasTrial,
+    required bool packagesAvailable,
+    String? placementId,
+  }) async {
+    await _capture('paywall_cta_tapped', {
+      'plan_type': planType,
+      if (planId != null) 'plan_id': planId,
+      if (price != null) 'price': price,
+      if (currency != null) 'currency': currency,
+      'has_trial': hasTrial,
+      'packages_available': packagesAvailable,
+      'placement_id': placementId ?? 'unknown',
+    });
+  }
+
+  /// Track the user closing the App Store purchase sheet without buying.
+  /// Kept apart from `paywall_purchase_failed` so real failures stay visible.
+  Future<void> trackPurchaseCancelled({
+    required String planType,
+    required String planId,
+    String? errorCode,
+    String? placementId,
+  }) async {
+    await _capture('paywall_purchase_cancelled', {
+      'plan_type': planType,
+      'plan_id': planId,
+      if (errorCode != null) 'error_code': errorCode,
+      'placement_id': placementId ?? 'unknown',
+    });
+  }
+
+  /// Retry button of the paywall's empty state (offerings failed to load).
+  /// [previousError] is `no_offering`, `error`, or `no_packages` (offering
+  /// loaded but held no subscription package).
+  Future<void> trackRetryTapped({
+    required int attempt,
+    required String previousError,
+    String? placementId,
+  }) async {
+    await _capture('paywall_retry_tapped', {
+      'attempt': attempt,
+      'previous_error': previousError,
+      'placement_id': placementId ?? 'unknown',
+    });
+  }
+
+  /// Something failed after RevenueCat confirmed a purchase (cleanup,
+  /// attribution, reminders). Access is never blocked by it; this event
+  /// exists so those failures are not reported as purchase failures.
+  Future<void> trackPostPurchaseError({
+    required String step,
+    required String error,
+    String? planId,
+    String? placementId,
+  }) async {
+    await _capture('paywall_post_purchase_error', {
+      'step': step,
+      'error': error,
+      if (planId != null) 'plan_id': planId,
+      'placement_id': placementId ?? 'unknown',
+    });
+  }
+
+  /// Shared capture for the funnel events above: same guard, timestamp and
+  /// source enrichment as the older events in this module.
+  Future<void> _capture(String eventName, Map<String, Object> props) async {
+    if (!_isInitialized) {
+      if (kDebugMode) {
+        debugPrint(
+            'PaywallAnalyticsModule: Cannot track $eventName - module not initialized');
+      }
+      return;
+    }
+
+    try {
+      final properties = <String, Object>{
+        ...props,
+        'timestamp': DateTime.now().toIso8601String(),
+      };
+      if (_currentSource != null) properties['source'] = _currentSource!;
+
+      await Posthog().capture(eventName: eventName, properties: properties);
+
+      if (kDebugMode) {
+        debugPrint('PaywallAnalyticsModule: $eventName $props');
+      }
+    } catch (e) {
+      if (kDebugMode) {
+        debugPrint('PaywallAnalyticsModule: Failed to track $eventName - $e');
+      }
+    }
+  }
+
   /// Track purchase failure
   Future<void> trackPurchaseFailed({
     required String planType,
     required String planId,
     required String reason,
     String? errorCode,
+    String? errorMessage,
     Map<String, dynamic>? metadata,
   }) async {
     if (!_isInitialized) {
@@ -250,6 +386,7 @@ class PaywallAnalyticsModule {
       };
 
       if (errorCode != null) properties['error_code'] = errorCode;
+      if (errorMessage != null) properties['error_message'] = errorMessage;
       if (_currentSource != null) properties['source'] = _currentSource!;
       if (metadata != null) {
         properties.addAll(metadata.map((k, v) => MapEntry(k, v as Object)));
