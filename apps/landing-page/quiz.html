@@ -42,7 +42,7 @@
 
   /* Questions: where you are, without words */
   .progress { display: flex; gap: 6px; }
-  .progress span { flex: 1; height: 8px; border-radius: 99px; border: 2px solid var(--ink); background: var(--surface); transition: background .3s; }
+  .progress span { flex: 1; height: 8px; border-radius: 99px; border: 2px solid var(--ink); background: var(--surface); transition: background .15s; }
   .progress span.now { background: var(--primary-light); }
   .progress span.done { background: var(--primary); }
 
@@ -56,7 +56,7 @@
   @keyframes fill { from { width: 0; } to { width: 100%; } }
 
   main { flex: 1; display: flex; flex-direction: column; padding: 32px 0 40px; }
-  .enter { animation: enter .25s cubic-bezier(.16, 1, .3, 1) both; }
+  .enter { animation: enter .16s cubic-bezier(.16, 1, .3, 1) both; }
   @keyframes enter { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
 
   h1 { margin: 0; font-size: 28px; line-height: 1.15; font-weight: 800; letter-spacing: -.02em; }
@@ -77,20 +77,20 @@
 
   .adding { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding-bottom: 96px; text-align: center; }
   .bars { display: flex; align-items: flex-end; gap: 8px; }
-  .bars i { width: 16px; border: 2px solid var(--ink); border-radius: 6px 6px 0 0; background: var(--primary); transform-origin: bottom; animation: pulse 1s ease-in-out infinite; }
+  .bars i { width: 16px; border: 2px solid var(--ink); border-radius: 6px 6px 0 0; background: var(--primary); transform-origin: bottom; animation: pulse .7s ease-in-out infinite; }
   @keyframes pulse { 0%, 100% { opacity: .35; transform: scaleY(.7); } 50% { opacity: 1; transform: scaleY(1); } }
   .adding p { margin: 24px 0 0; font-size: 20px; font-weight: 800; }
 
   /* One idea per screen, one screen at a time */
-  .slides { flex: 1; justify-content: center; align-items: center; text-align: center; padding: 24px 0 140px; cursor: pointer; user-select: none; -webkit-user-select: none; animation: in-next .25s cubic-bezier(.16, 1, .3, 1) both; }
+  .slides { flex: 1; justify-content: center; align-items: center; text-align: center; padding: 24px 0 140px; cursor: pointer; user-select: none; -webkit-user-select: none; animation: in-next .16s cubic-bezier(.16, 1, .3, 1) both; }
   .slides.back { animation-name: in-prev; }
   .slides.last { cursor: default; }
   @keyframes in-next { from { opacity: 0; transform: translateX(36px); } to { opacity: 1; transform: none; } }
   @keyframes in-prev { from { opacity: 0; transform: translateX(-36px); } to { opacity: 1; transform: none; } }
-  .slides .st { animation: rise .3s cubic-bezier(.16, 1, .3, 1) both; }
-  .slides .st:nth-child(2) { animation-delay: .06s; }
-  .slides .st:nth-child(3) { animation-delay: .12s; }
-  .slides .st:nth-child(4) { animation-delay: .18s; }
+  .slides .st { animation: rise .2s cubic-bezier(.16, 1, .3, 1) both; }
+  .slides .st:nth-child(2) { animation-delay: .04s; }
+  .slides .st:nth-child(3) { animation-delay: .08s; }
+  .slides .st:nth-child(4) { animation-delay: .12s; }
   @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
 
   .meter { margin-top: 28px; width: 100%; text-align: left; }
@@ -99,8 +99,8 @@
   .meter .value { font-size: 40px; line-height: 1; font-weight: 800; font-variant-numeric: tabular-nums; }
   .meter .value small { margin-left: 4px; font-size: 20px; }
   .track { margin-top: 10px; height: 30px; border-radius: 99px; border: 2.5px solid var(--ink); background: var(--surface); overflow: hidden; }
-  .track b { display: block; height: 100%; width: 0; border-radius: 99px; background: var(--primary); transition: width .5s ease-out; }
-  .track b.god { background: var(--gold); transition-delay: .15s; }
+  .track b { display: block; height: 100%; width: 0; border-radius: 99px; background: var(--primary); transition: width .35s ease-out; }
+  .track b.god { background: var(--gold); transition-delay: .1s; }
 
   .huge { margin: 0; font-size: 120px; line-height: .9; font-weight: 900; letter-spacing: -.05em; color: var(--primary-dark); font-variant-numeric: tabular-nums; }
   .huge-label { margin: 12px 0 0; font-size: 28px; line-height: 1.15; font-weight: 800; letter-spacing: -.02em; }
@@ -408,7 +408,7 @@
   function renderQuestion() {
     var q = QUESTIONS[step];
     // The way to the App Store is there from the first question: nobody has to finish the quiz.
-    if (android) hideCta(); else renderCta(true, 'Get FaithLock on the App Store', 'quiz_question');
+    if (android) hideCta(); else renderCta(true, 'Download now', 'quiz_question');
     renderProgress();
     screen.className = 'enter';
     screen.innerHTML =
@@ -435,7 +435,7 @@
           delete screen.dataset.locked;
           step += 1;
           if (step < QUESTIONS.length) renderQuestion(); else renderAdding();
-        }, 120);
+        }, 70);
       });
     });
     var back = $('back');
@@ -447,15 +447,15 @@
     renderProgress();
     screen.className = 'adding enter';
     screen.innerHTML = '<div class="bars" aria-hidden="true">' + [36, 60, 44, 72].map(function (h, i) {
-      return '<i style="height:' + h + 'px;animation-delay:' + (i * 140) + 'ms"></i>';
+      return '<i style="height:' + h + 'px;animation-delay:' + (i * 70) + 'ms"></i>';
     }).join('') + '</div><p role="status">Adding up your week…</p>';
     restart(screen);
-    setTimeout(function () { renderResult(false, false); }, 600);
+    setTimeout(function () { renderResult(false, false); }, 350);
   }
 
   // ─── Result: a few animated screens, one idea each ───────────
   /** How long each screen holds before the next one; the last one stays. */
-  var SLIDE_MS = [3000, 3000, 3500];
+  var SLIDE_MS = [2200, 2200, 2800];
   var result = null, slide = 0, slideTimer = 0, slideStart = 0, slideLeft = 0, lastMove = 0;
 
   var SLIDES = [
@@ -498,7 +498,7 @@
     stories.hidden = true;
     hideCta();
     screen.className = 'store-only enter';
-    var label = 'Get FaithLock on the App Store';
+    var label = 'Download now';
     screen.innerHTML = '<h1>Put a verse before your apps.</h1>' +
       (android
         ? '<p class="sub">FaithLock is on iPhone and iPad.</p><button type="button" class="btn cream small" id="copyLink">Copy the link for your iPhone</button>'
@@ -672,7 +672,7 @@
     if (reducedMotion || target === 0) { el.textContent = format(target); return; }
     var start = performance.now();
     (function tick(now) {
-      var k = Math.min(1, (now - start) / 500);
+      var k = Math.min(1, (now - start) / 350);
       el.textContent = format(Math.round(target * (1 - Math.pow(1 - k, 3))));
       if (k < 1 && document.body.contains(el)) requestAnimationFrame(tick);
     })(start);
