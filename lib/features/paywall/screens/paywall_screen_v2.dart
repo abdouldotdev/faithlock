@@ -1,4 +1,5 @@
 import 'package:faithlock/features/paywall/controllers/paywall_controller.dart';
+import 'package:faithlock/features/paywall/widgets/remote_promo_banner.dart';
 import 'package:faithlock/services/app_config_service.dart';
 import 'package:faithlock/shared/widgets/cozy/cozy.dart';
 import 'package:flutter/foundation.dart' show kDebugMode;
@@ -84,6 +85,17 @@ class _PaywallScreenV2State extends State<PaywallScreenV2> {
                       const SizedBox(height: 28),
                       _benefits(),
                       const SizedBox(height: 28),
+                      // Dashboard promo (RevenueCat offering metadata).
+                      Obx(() {
+                        final promo = controller.activePromo.value;
+                        if (promo == null || controller.hasNoOfferings) {
+                          return const SizedBox.shrink();
+                        }
+                        return Padding(
+                          padding: const EdgeInsets.only(bottom: 18),
+                          child: RemotePromoBanner(promo: promo.promo),
+                        );
+                      }),
                       // Offerings failed / empty: message + retry in place of
                       // plans and CTA. Restore stays reachable in the footer;
                       // no close button is added (hard paywall stays hard).
@@ -424,8 +436,10 @@ class _PaywallScreenV2State extends State<PaywallScreenV2> {
     final bool isYearly = controller.isYearlyPackage(package);
     final String savings = controller.getSavingsText(package);
     final String title = controller.getPlanTitle(package);
+    final bool isPromo = controller.isPromoPackage(package);
     final String priceText = controller.getPriceText(package);
     final String dailyText = _dailyPriceText(package);
+    final promo = controller.activePromo.value;
 
     final card = Container(
       padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 16),
@@ -457,10 +471,31 @@ class _PaywallScreenV2State extends State<PaywallScreenV2> {
                   ),
                 ),
                 const SizedBox(height: 2),
-                Text(
-                  priceText,
-                  style: CozyText.subtitle.copyWith(fontSize: 13),
-                ),
+                if (isPromo && promo != null)
+                  Text.rich(
+                    TextSpan(children: [
+                      TextSpan(
+                        text: promo.regularPrice,
+                        style: const TextStyle(
+                            decoration: TextDecoration.lineThrough),
+                      ),
+                      const TextSpan(text: '  '),
+                      TextSpan(
+                        text: 'promo_priceFirstYear'
+                            .trParams({'price': promo.promoPrice}),
+                        style: const TextStyle(
+                          color: CozyColors.primaryDark,
+                          fontWeight: FontWeight.w800,
+                        ),
+                      ),
+                    ]),
+                    style: CozyText.subtitle.copyWith(fontSize: 13),
+                  )
+                else
+                  Text(
+                    priceText,
+                    style: CozyText.subtitle.copyWith(fontSize: 13),
+                  ),
               ],
             ),
           ),
@@ -468,7 +503,10 @@ class _PaywallScreenV2State extends State<PaywallScreenV2> {
           Column(
             crossAxisAlignment: CrossAxisAlignment.end,
             children: [
-              if (savings.isNotEmpty) ...[
+              if (isPromo && promo != null) ...[
+                RemotePromoBadge(percent: promo.promo.percent),
+                const SizedBox(height: 2),
+              ] else if (savings.isNotEmpty) ...[
                 Text(
                   savings,
                   style: CozyText.heading.copyWith(
@@ -565,7 +603,11 @@ class _PaywallScreenV2State extends State<PaywallScreenV2> {
   }
 
   String _dailyPriceText(Package package) {
-    final price = package.storeProduct.price;
+    // A promo plan costs its discounted first-year price per day.
+    final intro = package.storeProduct.introductoryPrice;
+    final price = controller.isPromoPackage(package) && intro != null
+        ? intro.price
+        : package.storeProduct.price;
     final currencySymbol =
         package.storeProduct.currencyCode == 'EUR' ? '€' : '\$';
     double dailyPrice;
@@ -588,7 +630,13 @@ class _PaywallScreenV2State extends State<PaywallScreenV2> {
   Widget _ctaButton() {
     return Obx(() {
       final hasFreeTrial = controller.hasFreeTrial;
-      final text = AppConfigService.instance.simplePaywall.value
+      final index = controller.selectedPlanIndex.value;
+      final promoSelected = index >= 0 &&
+          index < controller.packages.length &&
+          controller.isPromoPackage(controller.packages[index]);
+      final text = promoSelected
+          ? 'promo_cta'.tr
+          : AppConfigService.instance.simplePaywall.value
           ? 'paywall_ctaTryFree'.tr
           : (hasFreeTrial
               ? 'paywall_ctaFreeTrial'.tr

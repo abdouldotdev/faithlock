@@ -1040,4 +1040,17 @@ const Map<String, String> de_DE = {
   'bible_toolbarShare': 'Teilen',
   'bible_toolbarReflect': 'Nachdenken',
   'bible_comingSoon': 'Bald verfügbar',
+
+  // ═══ REMOTE PROMO (RevenueCat offering metadata) ═══
+  'promo_specialOffer': 'Sonderangebot',
+  'promo_badge': '-@percent %',
+  'promo_endsIn': 'Endet in @time',
+  'promo_firstYearOnly': 'Auf dein erstes Jahr',
+  'promo_priceFirstYear': '@price im 1. Jahr',
+  'promo_firstYearThen': 'im ersten Jahr, danach @price/Jahr',
+  'promo_cta': 'Rabatt sichern',
+  'promo_exitTitle': 'Warte – ein Geschenk, bevor du gehst',
+  'promo_exitAccept': 'Rabatt sichern',
+  'promo_exitDecline': 'Nein danke',
+  'promo_homeSubtitle': '@price im 1. Jahr',
 };

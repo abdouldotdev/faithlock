@@ -1023,4 +1023,17 @@ const Map<String, String> ja_JP = {
   'bible_toolbarShare': 'シェア',
   'bible_toolbarReflect': '振り返る',
   'bible_comingSoon': '近日公開',
+
+  // ═══ REMOTE PROMO (RevenueCat offering metadata) ═══
+  'promo_specialOffer': '特別オファー',
+  'promo_badge': '@percent%オフ',
+  'promo_endsIn': '残り @time',
+  'promo_firstYearOnly': '初年度のみ',
+  'promo_priceFirstYear': '初年度 @price',
+  'promo_firstYearThen': '初年度のみ、その後は @price/年',
+  'promo_cta': '割引を受け取る',
+  'promo_exitTitle': 'お待ちください — 特別なプレゼント',
+  'promo_exitAccept': '割引を受け取る',
+  'promo_exitDecline': 'いいえ、結構です',
+  'promo_homeSubtitle': '初年度 @price',
 };

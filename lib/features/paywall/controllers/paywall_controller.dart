@@ -1,8 +1,10 @@
 import 'package:faithlock/app_routes.dart';
 import 'package:faithlock/features/paywall/services/post_purchase_flow.dart';
+import 'package:faithlock/features/paywall/widgets/exit_promo_sheet.dart';
 import 'package:faithlock/services/analytics/posthog/export.dart';
 import 'package:faithlock/services/notifications/winback_notification_service.dart';
 import 'package:faithlock/services/subscription/exit_offer_service.dart';
+import 'package:faithlock/services/subscription/remote_promo_service.dart';
 import 'package:faithlock/services/subscription/revenuecat_service.dart';
 import 'package:faithlock/shared/widgets/notifications/fast_toast.dart';
 import 'package:flutter/material.dart';
@@ -50,6 +52,14 @@ class PaywallController extends GetxController
   // RevenueCat data
   final RxList<Package> packages = <Package>[].obs;
   Offering? currentOffering;
+
+  /// The dashboard promo of the current offering, when the user can get it
+  /// (see [RemotePromoService]). Null: the paywall is unchanged.
+  final Rxn<ActiveRemotePromo> activePromo = Rxn<ActiveRemotePromo>();
+
+  /// The exit offer was already put forward on this paywall.
+  bool _exitOfferShown = false;
+  bool _closing = false;
 
   // Form controllers
   final TextEditingController promoCodeController = TextEditingController();
@@ -185,8 +195,22 @@ class PaywallController extends GetxController
 
       packages.value = availablePackages;
 
+      // Dashboard promo: its yearly package is the one in [packages].
+      final promo = await RemotePromoService.instance.promoOf(offering);
+      activePromo.value = promo;
+      if (promo != null && _analytics.isReady) {
+        _analytics.events.trackCustom('remote_promo_paywall_viewed', {
+          'offering': promo.offeringId,
+          'percent': promo.promo.percent,
+          'placement_id': placementId ?? 'unknown',
+        });
+      }
+
       // If win-back promo is active, pre-select weekly plan (lower commitment)
-      if (isWinBackPromo.value) {
+      if (promo != null) {
+        final yearlyIndex = availablePackages.indexWhere(isYearlyPackage);
+        selectedPlanIndex.value = yearlyIndex == -1 ? 0 : yearlyIndex;
+      } else if (isWinBackPromo.value) {
         final weeklyIndex =
             availablePackages.indexWhere((pkg) => !isYearlyPackage(pkg));
         if (weeklyIndex != -1) {
@@ -271,7 +295,17 @@ class PaywallController extends GetxController
   bool get hasFreeTrial {
     if (selectedPlanIndex.value >= packages.length) return false;
     final selectedPackage = packages[selectedPlanIndex.value];
-    return selectedPackage.storeProduct.introductoryPrice != null;
+    // A paid introductory price (a dashboard promo) is not a free trial.
+    final intro = selectedPackage.storeProduct.introductoryPrice;
+    return intro != null && intro.price == 0;
+  }
+
+  /// The promo applies to [package] (the yearly plan of a promo offering).
+  bool isPromoPackage(Package package) {
+    final promo = activePromo.value;
+    return promo != null &&
+        promo.yearly.storeProduct.identifier ==
+            package.storeProduct.identifier;
   }
 
   /// Get CTA button text based on selected plan
@@ -462,7 +496,50 @@ class PaywallController extends GetxController
     return '';
   }
 
-  void closePaywall() {
+  /// Close button. When the current offering names an exit offer the user
+  /// can get, it is put forward once first; buying it ends the paywall like
+  /// any purchase, declining it closes the paywall.
+  Future<void> closePaywall() async {
+    if (_closing) return;
+    if (!_exitOfferShown && !_didPurchase && currentOffering != null) {
+      _closing = true;
+      try {
+        final exit =
+            await RemotePromoService.instance.exitOfferOf(currentOffering!);
+        if (exit != null) {
+          _exitOfferShown = true;
+          _trackExitOffer('remote_exit_offer_viewed', exit);
+          final accepted = await Get.bottomSheet<bool>(
+                ExitPromoSheet(offer: exit),
+                isScrollControlled: true,
+                backgroundColor: Colors.transparent,
+              ) ??
+              false;
+          if (accepted) {
+            _trackExitOffer('remote_exit_offer_accepted', exit);
+            await purchasePackage(exit.yearly, useWinBackOffer: false);
+            // Bought: navigation already happened. Cancelled: stay here.
+            return;
+          }
+          _trackExitOffer('remote_exit_offer_declined', exit);
+        }
+      } finally {
+        _closing = false;
+      }
+    }
+    _dismiss();
+  }
+
+  void _trackExitOffer(String event, ActiveRemotePromo exit) {
+    if (!_analytics.isReady) return;
+    _analytics.events.trackCustom(event, {
+      'offering': exit.offeringId,
+      'percent': exit.promo.percent,
+      'placement_id': placementId ?? 'unknown',
+    });
+  }
+
+  void _dismiss() {
     // Track paywall dismissed
     if (_analytics.isReady) {
       final selectedPlan = selectedPlanIndex.value < packages.length
@@ -541,6 +618,14 @@ class PaywallController extends GetxController
       lastError.value = 'paywall_selectPlan'.tr;
       return;
     }
+    await purchasePackage(packages[selectedPlanIndex.value],
+        useWinBackOffer: isWinBackPromo.value);
+  }
+
+  /// Buys [selectedPackage]: a plan of this paywall, or the exit offer's.
+  Future<void> purchasePackage(Package selectedPackage,
+      {required bool useWinBackOffer}) async {
+    if (isPurchasing.value) return;
 
     // Kept outside the try so the catch can report the store's error code
     // and raw message, not only the rethrown Exception text.
@@ -550,14 +635,12 @@ class PaywallController extends GetxController
       isPurchasing.value = true;
       lastError.value = '';
 
-      final selectedPackage = packages[selectedPlanIndex.value];
-
       // ❌ trackPurchaseStarted désactivé - événement redondant
       // Métrique équivalente: total_attempts = completed + failed
 
       // Attempt purchase — use promotional offer if win-back promo
       final PurchaseResult result;
-      if (isWinBackPromo.value) {
+      if (useWinBackOffer) {
         debugPrint('🎁 [Paywall] Attempting purchase with promotional offer');
         result =
             await _revenueCat.purchaseWithPromotionalOffer(selectedPackage);
@@ -594,9 +677,8 @@ class PaywallController extends GetxController
       // Track purchase failed
       if (_analytics.isReady) {
         await _analytics.paywall.trackPurchaseFailed(
-          planType:
-              getPlanTitle(packages[selectedPlanIndex.value]).toLowerCase(),
-          planId: packages[selectedPlanIndex.value].identifier,
+          planType: getPlanTitle(selectedPackage).toLowerCase(),
+          planId: selectedPackage.identifier,
           reason: e.toString(),
           errorCode: failedResult?.errorCode ??
               (e is PlatformException ? e.code : 'exception'),

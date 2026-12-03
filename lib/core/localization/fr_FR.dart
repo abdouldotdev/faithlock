@@ -1276,4 +1276,17 @@ const Map<String, String> fr_FR = {
   'onbNotifPerm_periodAm': 'AM',
   'onbNotifPerm_periodPm': 'PM',
   'onbNotifPerm_frequencyLabel': '@frequencyx',
+
+  // ═══ REMOTE PROMO (RevenueCat offering metadata) ═══
+  'promo_specialOffer': 'Offre spéciale',
+  'promo_badge': '-@percent %',
+  'promo_endsIn': 'Fin dans @time',
+  'promo_firstYearOnly': 'Sur ta première année',
+  'promo_priceFirstYear': '@price la 1re année',
+  'promo_firstYearThen': 'la première année, puis @price/an',
+  'promo_cta': 'Profiter de la réduction',
+  'promo_exitTitle': 'Attends — un cadeau avant de partir',
+  'promo_exitAccept': 'Profiter de la réduction',
+  'promo_exitDecline': 'Non merci',
+  'promo_homeSubtitle': '@price la 1re année',
 };

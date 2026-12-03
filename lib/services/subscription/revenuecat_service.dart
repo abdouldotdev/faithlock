@@ -21,6 +21,7 @@ class RevenueCatService extends GetxService {
   // Current customer info
   CustomerInfo? _currentCustomerInfo;
   List<Offering> _offerings = [];
+  Offering? _current;
   bool _isInitialized = false;
 
   /// Check if RevenueCat has been initialized
@@ -87,10 +88,13 @@ class RevenueCatService extends GetxService {
     }
   }
 
-  /// Get current offering (usually the main one)
+  /// The offering marked current in the RevenueCat dashboard. Never the first
+  /// of [getOfferings]: that list comes from a map with no reliable order, so
+  /// a promo offering added in the dashboard could take the paywall's place.
   Future<Offering?> getCurrentOffering() async {
     final offerings = await getOfferings();
-    return offerings.isNotEmpty ? offerings.first : null;
+    if (offerings.isEmpty) return null;
+    return _current ?? offerings.first;
   }
 
   /// Purchase a subscription package
@@ -388,9 +392,11 @@ class RevenueCatService extends GetxService {
     try {
       final offerings = await Purchases.getOfferings();
       _offerings = offerings.all.values.toList();
+      _current = offerings.current;
     } catch (e) {
       print('Error loading offerings: $e');
       _offerings = [];
+      _current = null;
     }
   }
 

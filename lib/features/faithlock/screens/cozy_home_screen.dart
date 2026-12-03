@@ -8,6 +8,7 @@ import 'package:faithlock/features/faithlock/models/user_stats_model.dart';
 import 'package:faithlock/features/faithlock/screens/cozy_prayer_selector.dart';
 import 'package:faithlock/features/garden/controllers/garden_controller.dart';
 import 'package:faithlock/features/paywall/widgets/promo_gift_card.dart';
+import 'package:faithlock/features/paywall/widgets/remote_promo_home_card.dart';
 import 'package:faithlock/features/garden/screens/garden_pot_fullscreen_screen.dart';
 import 'package:faithlock/features/garden/widgets/realistic_tree_pot.dart';
 import 'package:faithlock/features/onboarding/feature_tour/tour_keys.dart';
@@ -86,7 +87,9 @@ class _CozyHomeScreenState extends State<CozyHomeScreen> with RouteAware {
                       // Welcome offer. Collapses to zero height for subscribers
                       // and for anyone who already used their one reservation,
                       // so the garden keeps its space in the common case.
-                      const PromoGiftCard(),
+                      // A dashboard promo (home_banner) takes the welcome
+                      // offer's place; otherwise the welcome offer as before.
+                      const RemotePromoHomeCard(fallback: PromoGiftCard()),
                       // The garden hero fills the remaining space below the stats
                       // so there's no dead gap; the plant grows upward.
                       Expanded(child: _gardenHero()),
