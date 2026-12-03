@@ -136,6 +136,12 @@ class PromoDecision {
     return eligibility == PromoEligibility.eligible ? promo : null;
   }
 
+  /// Whether the older exit offer ([ExitOfferService]: weekly intro on a
+  /// later return) may still show. Not once the dashboard's exit offer was
+  /// put forward this session: one exit offer per user, not two.
+  static bool legacyExitOfferAllowed({required bool remoteExitOfferShown}) =>
+      !remoteExitOfferShown;
+
   /// Whether closing the paywall should first offer [exitOfferId]'s discount.
   static bool showExitOffer({
     required String? exitOfferId,

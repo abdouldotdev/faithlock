@@ -508,6 +508,7 @@ class PaywallController extends GetxController
             await RemotePromoService.instance.exitOfferOf(currentOffering!);
         if (exit != null) {
           _exitOfferShown = true;
+          RemotePromoService.instance.remoteExitOfferShown = true;
           _trackExitOffer('remote_exit_offer_viewed', exit);
           final accepted = await Get.bottomSheet<bool>(
                 ExitPromoSheet(offer: exit),

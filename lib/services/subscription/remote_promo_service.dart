@@ -36,6 +36,9 @@ class RemotePromoService {
   /// home card.
   final Rxn<ActiveRemotePromo> current = Rxn<ActiveRemotePromo>();
 
+  /// The dashboard's exit offer was put forward during this app session.
+  bool remoteExitOfferShown = false;
+
   /// Refreshes [current] from the current offering. Never throws.
   Future<ActiveRemotePromo?> refresh() async {
     try {

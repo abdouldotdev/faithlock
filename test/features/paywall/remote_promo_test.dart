@@ -68,6 +68,11 @@ void main() {
       expect(PromoDecision.visiblePromo(promo: null, yearlyHasIntroPrice: true, eligibility: PromoEligibility.eligible), isNull);
     });
 
+    test('the older exit offer stays quiet once the dashboard one showed', () {
+      expect(PromoDecision.legacyExitOfferAllowed(remoteExitOfferShown: false), isTrue);
+      expect(PromoDecision.legacyExitOfferAllowed(remoteExitOfferShown: true), isFalse);
+    });
+
     test('exit offer once, never after a purchase, only when grantable', () {
       bool show({String? id = 'promo_30', bool shown = false, bool bought = false, bool found = true, bool intro = true, PromoEligibility e = PromoEligibility.eligible}) =>
           PromoDecision.showExitOffer(exitOfferId: id, alreadyShown: shown, purchased: bought, exitOfferingFound: found, exitYearlyHasIntroPrice: intro, exitEligibility: e);

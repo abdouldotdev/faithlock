@@ -1,11 +1,13 @@
 import 'package:faithlock/features/onboarding/controllers/scripture_onboarding_controller.dart';
 import 'package:faithlock/features/onboarding/screens/onboarding_summary_screen.dart';
+import 'package:faithlock/features/paywall/models/remote_promo.dart';
 import 'package:faithlock/features/paywall/screens/cozy_promo_offer_screen.dart';
 import 'package:faithlock/services/analytics/posthog/export.dart';
 import 'package:faithlock/services/live_activity/promo_live_activity_service.dart';
 import 'package:faithlock/services/notifications/winback_notification_service.dart';
 import 'package:faithlock/services/storage/preferences_service.dart';
 import 'package:faithlock/services/subscription/paywall_guard_service.dart';
+import 'package:faithlock/services/subscription/remote_promo_service.dart';
 import 'package:faithlock/services/subscription/revenuecat_service.dart';
 import 'package:flutter/widgets.dart';
 import 'package:get/get.dart';
@@ -108,6 +110,14 @@ class ExitOfferService with WidgetsBindingObserver {
     _showing = true;
     try {
       if (await _prefs.readString(_keyRefusedAt) == null) return false;
+
+      // The dashboard's exit offer (RevenueCat `exit_offer`) already had its
+      // turn this session: this one stays quiet.
+      if (!PromoDecision.legacyExitOfferAllowed(
+          remoteExitOfferShown:
+              RemotePromoService.instance.remoteExitOfferShown)) {
+        return false;
+      }
 
       final end = await deadline();
       if (end != null && !DateTime.now().isBefore(end)) return false;
