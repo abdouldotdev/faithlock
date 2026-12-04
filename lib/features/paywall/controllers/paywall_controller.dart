@@ -1,6 +1,7 @@
 import 'package:faithlock/app_routes.dart';
 import 'package:faithlock/features/paywall/services/post_purchase_flow.dart';
-import 'package:faithlock/features/paywall/widgets/exit_promo_sheet.dart';
+import 'package:faithlock/features/paywall/models/scratch_card.dart';
+import 'package:faithlock/features/paywall/widgets/scratch_card_sheet.dart';
 import 'package:faithlock/services/analytics/posthog/export.dart';
 import 'package:faithlock/services/notifications/winback_notification_service.dart';
 import 'package:faithlock/services/subscription/exit_offer_service.dart';
@@ -496,33 +497,47 @@ class PaywallController extends GetxController
     return '';
   }
 
-  /// Close button. When the current offering names an exit offer the user
-  /// can get, it is put forward once first; buying it ends the paywall like
-  /// any purchase, declining it closes the paywall.
+  /// Close button. When this user can get an exit offer (the dashboard's
+  /// `exit_offer` discount, the intro week of `promo_dollar_week`), a scratch
+  /// card puts them forward once, as Sunup's paywall does; claiming a prize
+  /// buys it like any plan, leaving the card closes the paywall.
   Future<void> closePaywall() async {
     if (_closing) return;
     if (!_exitOfferShown && !_didPurchase && currentOffering != null) {
       _closing = true;
       try {
-        final exit =
-            await RemotePromoService.instance.exitOfferOf(currentOffering!);
-        if (exit != null) {
+        final (exit, introWeek) = await _loadScratchPrizes(currentOffering!);
+        final card = ScratchCard.make(
+          promoPercent: exit?.promo.percent,
+          introWeek: introWeek != null,
+        );
+        if (card != null) {
           _exitOfferShown = true;
+          // One exit offer per session: the return offer of ExitOfferService
+          // stays quiet after this one.
           RemotePromoService.instance.remoteExitOfferShown = true;
-          _trackExitOffer('remote_exit_offer_viewed', exit);
-          final accepted = await Get.bottomSheet<bool>(
-                ExitPromoSheet(offer: exit),
-                isScrollControlled: true,
-                backgroundColor: Colors.transparent,
-              ) ??
-              false;
-          if (accepted) {
-            _trackExitOffer('remote_exit_offer_accepted', exit);
-            await purchasePackage(exit.yearly, useWinBackOffer: false);
+          final prize = await Get.bottomSheet<ScratchPrize>(
+            ScratchCardSheet(
+              card: card,
+              titleOf: (p) => _scratchTitle(p, exit, introWeek),
+              termsOf: (p) => _scratchTerms(p, exit, introWeek),
+              onEvent: _trackScratch,
+            ),
+            isScrollControlled: true,
+            isDismissible: false,
+            enableDrag: false,
+            backgroundColor: Colors.transparent,
+          );
+          final package = switch (prize?.kind) {
+            ScratchPrizeKind.promo => exit?.yearly,
+            ScratchPrizeKind.introWeek => introWeek,
+            null => null,
+          };
+          if (package != null) {
+            await purchasePackage(package, useWinBackOffer: false);
             // Bought: navigation already happened. Cancelled: stay here.
             return;
           }
-          _trackExitOffer('remote_exit_offer_declined', exit);
         }
       } finally {
         _closing = false;
@@ -531,11 +546,77 @@ class PaywallController extends GetxController
     _dismiss();
   }
 
-  void _trackExitOffer(String event, ActiveRemotePromo exit) {
+  /// The prizes this user can buy right now, loaded together and bounded in
+  /// time so the close button never hangs: the dashboard's exit offer, and
+  /// the intro week for a never-subscribed user inside its window.
+  Future<(ActiveRemotePromo?, Package?)> _loadScratchPrizes(
+      Offering offering) async {
+    Future<Package?> introWeek() async {
+      final service = ExitOfferService.instance;
+      final end = await service.deadline();
+      if (end != null && !DateTime.now().isBefore(end)) return null;
+      if (!await service.isEligibleUser()) return null;
+      final package = await service.loadPackage(trigger: 'scratch_card');
+      // The card promises "your first week for X": only a one-week, one-cycle
+      // paid intro keeps that promise.
+      final intro = package?.storeProduct.introductoryPrice;
+      final oneWeek = intro != null &&
+          intro.price > 0 &&
+          intro.cycles == 1 &&
+          ((intro.periodUnit == PeriodUnit.week &&
+                  intro.periodNumberOfUnits == 1) ||
+              (intro.periodUnit == PeriodUnit.day &&
+                  intro.periodNumberOfUnits == 7));
+      return oneWeek ? package : null;
+    }
+
+    const limit = Duration(seconds: 6);
+    final results = await Future.wait<Object?>([
+      RemotePromoService.instance
+          .exitOfferOf(offering)
+          .timeout(limit, onTimeout: () => null),
+      introWeek()
+          .timeout(limit, onTimeout: () => null)
+          .catchError((Object _) => null),
+    ]);
+    return (results[0] as ActiveRemotePromo?, results[1] as Package?);
+  }
+
+  String _scratchTitle(
+      ScratchPrize prize, ActiveRemotePromo? exit, Package? introWeek) {
+    return switch (prize.kind) {
+      ScratchPrizeKind.promo =>
+        'scratch_prizePromo'.trParams({'percent': '${prize.percent}'}),
+      ScratchPrizeKind.introWeek => 'scratch_prizeWeek'.trParams({
+          'price': introWeek?.storeProduct.introductoryPrice?.priceString ??
+              '',
+        }),
+    };
+  }
+
+  String _scratchTerms(
+      ScratchPrize prize, ActiveRemotePromo? exit, Package? introWeek) {
+    switch (prize.kind) {
+      case ScratchPrizeKind.promo:
+        if (exit == null) return '';
+        return 'scratch_termsPromo'.trParams({
+          'promo': exit.promoPrice,
+          'price': exit.regularPrice,
+        });
+      case ScratchPrizeKind.introWeek:
+        final product = introWeek?.storeProduct;
+        if (product == null) return '';
+        return 'scratch_termsWeek'.trParams({
+          'intro': product.introductoryPrice?.priceString ?? '',
+          'price': product.priceString,
+        });
+    }
+  }
+
+  void _trackScratch(String event, Map<String, Object> properties) {
     if (!_analytics.isReady) return;
     _analytics.events.trackCustom(event, {
-      'offering': exit.offeringId,
-      'percent': exit.promo.percent,
+      ...properties,
       'placement_id': placementId ?? 'unknown',
     });
   }
