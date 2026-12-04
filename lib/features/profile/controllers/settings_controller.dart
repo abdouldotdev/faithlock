@@ -137,7 +137,7 @@ class SettingsController extends GetxController {
 
   Future<void> openPrivacyPolicy() async {
     const String privacyUrl =
-        'https://appbiz-studio.com/apps/faithlock/privacy/';
+        'https://www.getfaithlock.com/privacy';
     final Uri uri = Uri.parse(privacyUrl);
 
     if (await canLaunchUrl(uri)) {
@@ -146,7 +146,7 @@ class SettingsController extends GetxController {
   }
 
   Future<void> openTerms() async {
-    const String termsUrl = 'https://appbiz-studio.com/apps/faithlock/terms/';
+    const String termsUrl = 'https://www.getfaithlock.com/terms';
     final Uri uri = Uri.parse(termsUrl);
 
     if (await canLaunchUrl(uri)) {

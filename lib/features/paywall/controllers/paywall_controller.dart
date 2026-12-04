@@ -893,11 +893,11 @@ class PaywallController extends GetxController
 
   /// Open terms/privacy links
   void openPrivacyPolicy() {
-    launchUrl(Uri.parse('https://appbiz-studio.com/apps/faithlock/privacy/'));
+    launchUrl(Uri.parse('https://www.getfaithlock.com/privacy'));
   }
 
   void openTermsOfService() {
-    launchUrl(Uri.parse('https://appbiz-studio.com/apps/faithlock/terms/'));
+    launchUrl(Uri.parse('https://www.getfaithlock.com/terms'));
   }
 
   void openSubscriptionTerms() {
