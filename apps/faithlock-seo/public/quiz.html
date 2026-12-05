@@ -264,9 +264,19 @@
     : CAMPAIGNS[campaign] ? 'path'
     : /^(tiktok|instagram|facebook)$/i.test(params.get('utm_source') || '') ? 'utm' : null;
 
-  // One page for everyone since the A/B test (quiz against a direct App Store screen) ended: the
-  // quiz, with the install button always in view. The name tells its events apart in /stats.
-  var variant = 'quiz_install';
+  // A/B test, drawn once per browser and kept; ?v=quiz_install or ?v=direct forces one.
+  //   quiz_install: the quiz, with the install button always in view.
+  //   direct: no questions, the answer screen and the install button at once.
+  // The name tells their events apart in /stats.
+  var VARIANTS = ['quiz_install', 'direct'];
+  var VARIANT_KEY = 'fl_quiz_variant_v2';
+  var variant = params.get('v');
+  if (VARIANTS.indexOf(variant) < 0) {
+    try { variant = localStorage.getItem(VARIANT_KEY); } catch (e) { variant = null; }
+    if (VARIANTS.indexOf(variant) < 0) variant = Math.random() < 0.5 ? 'quiz_install' : 'direct';
+  }
+  try { localStorage.setItem(VARIANT_KEY, variant); } catch (e) {}
+  var STORE_LABEL = 'Download FaithLock';
 
   // ─── Analytics (PostHog), on the live site only ──────────────
   var queue = [];
@@ -408,7 +418,7 @@
   function renderQuestion() {
     var q = QUESTIONS[step];
     // The way to the App Store is there from the first question: nobody has to finish the quiz.
-    if (android) hideCta(); else renderCta(true, 'Download now', 'quiz_question');
+    if (android) hideCta(); else renderCta(true, STORE_LABEL, 'quiz_question');
     renderProgress();
     screen.className = 'enter';
     screen.innerHTML =
@@ -498,7 +508,7 @@
     stories.hidden = true;
     hideCta();
     screen.className = 'store-only enter';
-    var label = 'Download now';
+    var label = STORE_LABEL;
     screen.innerHTML = '<h1>Put a verse before your apps.</h1>' +
       (android
         ? '<p class="sub">FaithLock is on iPhone and iPad.</p><button type="button" class="btn cream small" id="copyLink">Copy the link for your iPhone</button>'
@@ -519,6 +529,20 @@
       trackLeaving('faithlock_store_click', storeClickProps('escape_auto', href, label));
       location.href = href;
     }, 1200);
+  }
+
+  /** Variant « direct »: no questions, the answer screen and the install button at once. */
+  function renderDirect() {
+    result = null;
+    progress.hidden = true;
+    stories.hidden = true;
+    screen.className = 'store-only enter';
+    screen.innerHTML = '<h1>Put a verse before your apps.</h1>' +
+      '<p class="sub">Every time you unlock, His word comes first.</p>' +
+      '<div class="phone" aria-hidden="true"><div class="screen" id="demo"></div></div>';
+    restart(screen);
+    lockDemo('TikTok');
+    renderCta(true, STORE_LABEL, 'quiz_result');
   }
 
   function renderResult(arrived, toEnd) {
@@ -558,7 +582,7 @@
     }, 50);
     if (last) lockDemo(result.appName.charAt(0).toUpperCase() + result.appName.slice(1));
 
-    renderCta(last, null, 'quiz_result');
+    renderCta(true, STORE_LABEL, 'quiz_result');
     track('diagnostic_slide', { index: slide + 1 });
     if (!last && !reducedMotion) schedule(SLIDE_MS[slide]);
   }
@@ -621,7 +645,7 @@
     }
     var onResult = ctaId === 'quiz_result';
     ctaInner.innerHTML =
-      '<a class="btn' + (onResult ? ' go' : '') + '" id="store" href="' + storeLink(ctaId) + '">' + APPLE + (label || 'Take back my ' + result.phoneHoursWeek + ' hours') + '</a>' +
+      '<a class="btn' + (onResult ? ' go' : '') + '" id="store" href="' + storeLink(ctaId) + '">' + APPLE + (label || STORE_LABEL) + '</a>' +
       (inApp && onResult ? '<button type="button" class="ask" id="ask">App Store not opening?</button>' : '');
     bindStore($('store'), ctaId);
     var ask = $('ask');
@@ -758,6 +782,9 @@
     try { if (!sessionStorage.getItem('fl_quiz_reopened')) { sessionStorage.setItem('fl_quiz_reopened', '1'); reopened(); } }
     catch (e) { reopened(); }
     renderStoreOnly();
+  } else if (variant === 'direct' && !arrived) {
+    renderDirect();
+    cameBack();
   } else if (arrived) {
     answers = arrived;
     step = QUESTIONS.length;
