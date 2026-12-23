@@ -139,7 +139,7 @@ The household code in 5:21-6:9 is the section modern readers find hardest, and i
 
 Ephesians is built out of long sentences, and long sentences do not survive interruption. The single Greek sentence behind 1:3-14 is the clearest case: read it in fragments across three days and you will get the words and lose the effect entirely.
 
-A study like this needs twenty-five uninterrupted minutes a few times a week, which is a smaller ask than many people think and a harder one to actually get. If your phone is the thing that keeps splitting the block, [FaithLock](/) is designed for that on iPhone. It blocks distracting apps using Apple's Screen Time technology, and when you reach for one it shows a verse from the complete BSB library of 31,000+ verses and asks a short question about it before letting the app open, so the reach becomes a choice. [Download FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209) if protecting a reading block is the practical problem.
+A study like this needs twenty-five uninterrupted minutes a few times a week, which is a smaller ask than many people think and a harder one to actually get. If your phone is the thing that keeps splitting the block, [FaithLock](/) is designed for that on iPhone. It blocks distracting apps using Apple's Screen Time technology, and when you reach for one it asks you to answer a short Bible verse quiz or pray before letting the app open, so the reach becomes a choice. [Download FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209) if protecting a reading block is the practical problem.
 
 ## Frequently Asked Questions
 

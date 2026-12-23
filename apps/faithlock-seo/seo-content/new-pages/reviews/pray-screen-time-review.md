@@ -170,7 +170,7 @@ Yes, you can block any app on your phone, including messaging apps. Be aware tha
 - **Sanctum** — If you want Android support plus mood-based journaling and more depth than a simple prayer prompt
 - **Holy Focus** — If you're on iOS and want a richer prayer library with beautiful design (300+ curated prayers)
 - **Bible Mode** — If you want the unique physical Bible scanning approach to unlock your phone
-- **FaithLock** — If you want quiz-based Scripture engagement with scheduling and streak tracking
+- **FaithLock** — If you want to unlock apps with a Bible verse quiz or a prayer, with scheduling and streak tracking
 
 ---
 

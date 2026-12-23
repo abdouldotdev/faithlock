@@ -123,7 +123,7 @@ Temperance is a virtue, which means it is built by repeated acts, which means yo
 
 Structural fixes first, because they are free and they work. Charge the phone outside the bedroom. Delete the two apps you already know about. Move everything else off the first home screen.
 
-If a schedule is what is missing, [FaithLock](/) is an iOS app that locks chosen apps during chosen windows using Apple's Family Controls, so a Friday rule is enforced rather than merely intended. When you try to open a locked app it shows a Bible verse with a short question about it before going further, which puts a deliberate act between the impulse and the app.
+If a schedule is what is missing, [FaithLock](/) is an iOS app that locks chosen apps during chosen windows using Apple's Family Controls, so a Friday rule is enforced rather than merely intended. When you try to open a locked app it asks for a short Bible verse quiz or a prayer before going further, which puts a deliberate act between the impulse and the app.
 
 Three honest caveats before you consider it. It is iOS only. Its verse library is the Berean Standard Bible, a Protestant translation without the deuterocanonical books, so there is no Sirach in it and no Tobit. And it contains no Catholic prayers at all: no Morning Offering, no examen, no Office. It enforces a window. Everything Catholic that goes in the window is your work, and our [catholic prayer app](/resources/catholic-prayer-app) and [catholic bible app](/resources/catholic-bible-app) comparisons cover the apps that actually carry the texts.
 

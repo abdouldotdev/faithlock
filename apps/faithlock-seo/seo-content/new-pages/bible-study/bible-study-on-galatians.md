@@ -147,7 +147,7 @@ Optional comparison worth doing in week 2 or 3: read Romans 3 and 4 alongside Ga
 
 Galatians takes twenty minutes to read completely, which makes it one of the best books in the Bible for the reading practice that actually works: reading the whole thing repeatedly rather than a fragment daily. Four passes over a month and you will know it.
 
-The obstacle is finding twenty minutes that stay twenty minutes. If your phone is what fragments them, [FaithLock](/) targets that on iPhone: it blocks distracting apps through Apple's Screen Time technology, and when you reach for one it shows a verse from the complete BSB library of 31,000+ verses and asks a short question about it before the app opens. Given that this is the letter about freedom and self-control, the irony of needing a tool for it is worth noticing and not worth being precious about. [Download FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209) if that is the practical problem.
+The obstacle is finding twenty minutes that stay twenty minutes. If your phone is what fragments them, [FaithLock](/) targets that on iPhone: it blocks distracting apps through Apple's Screen Time technology, and when you reach for one it asks you to answer a short Bible verse quiz or pray before the app opens. Given that this is the letter about freedom and self-control, the irony of needing a tool for it is worth noticing and not worth being precious about. [Download FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209) if that is the practical problem.
 
 ## Frequently Asked Questions
 

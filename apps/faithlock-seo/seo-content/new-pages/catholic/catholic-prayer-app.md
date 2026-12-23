@@ -189,7 +189,7 @@ All ratings and prices from the Apple App Store listing API, checked 2026-08-16.
 
 None of the seven apps above stops your phone from interrupting you. If notifications are what actually ends your prayer time, that is a different tool.
 
-[FaithLock](/) is an iOS app that blocks distracting apps on a schedule using Apple's Family Controls, and shows a Bible verse with a short question about it when you try to open something you blocked. Be clear about what it is not: its built in library is the Berean Standard Bible, a Protestant translation that does not include Tobit, Judith, Wisdom, Sirach, Baruch, 1 and 2 Maccabees or the Greek portions of Esther and Daniel. It is not a catholic prayer app and there is no Catholic edition. What it does is guard the twenty minutes. If you want a Catholic Bible on your phone, pair it with one of the apps on our [catholic bible app](/resources/catholic-bible-app) list.
+[FaithLock](/) is an iOS app that blocks distracting apps on a schedule using Apple's Family Controls, and asks for a short Bible verse quiz or a prayer when you try to open something you blocked. Be clear about what it is not: its built in library is the Berean Standard Bible, a Protestant translation that does not include Tobit, Judith, Wisdom, Sirach, Baruch, 1 and 2 Maccabees or the Greek portions of Esther and Daniel. It is not a catholic prayer app and there is no Catholic edition. What it does is guard the twenty minutes. If you want a Catholic Bible on your phone, pair it with one of the apps on our [catholic bible app](/resources/catholic-bible-app) list.
 
 <p><a href="https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209">Get FaithLock on the App Store</a></p>
 

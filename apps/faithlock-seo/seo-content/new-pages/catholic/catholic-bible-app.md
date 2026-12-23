@@ -185,7 +185,7 @@ App Store listing API, checked 2026-08-16. "Not confirmed" means the listing doe
 
 We should be straight about this, because the honest answer is useful to you.
 
-[FaithLock](/) is an iOS app that blocks distracting apps using Apple's Family Controls and shows a Bible verse with a short comprehension question when you try to open one. Its built in library is the complete Berean Standard Bible, 31,000+ verses. The BSB is a Protestant translation of the 66 book canon. It does not contain Tobit, Judith, Wisdom, Sirach, Baruch, 1 or 2 Maccabees, or the Greek portions of Esther and Daniel, and there is no Catholic edition of the app.
+[FaithLock](/) is an iOS app that blocks distracting apps using Apple's Family Controls and asks for a short Bible verse quiz or a prayer when you try to open one. Its built in library is the complete Berean Standard Bible, 31,000+ verses. The BSB is a Protestant translation of the 66 book canon. It does not contain Tobit, Judith, Wisdom, Sirach, Baruch, 1 or 2 Maccabees, or the Greek portions of Esther and Daniel, and there is no Catholic edition of the app.
 
 That makes it a poor choice as your catholic bible app and a reasonable one as the thing that stops Instagram from eating the twenty minutes you meant to spend in Ascension or Laudate. Those are different jobs. If you want a verse in front of you when you reach for the wrong app, and a Catholic canon in your reading app, run both.
 

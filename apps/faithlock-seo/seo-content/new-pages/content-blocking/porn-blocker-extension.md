@@ -86,7 +86,7 @@ If any of this is bound up with thoughts of self-harm or a crisis of any kind, t
 
 There is no meaningful equivalent of a porn blocker extension on iPhone. Safari supports content blocking extensions, but the deeper filtering on iOS happens through Screen Time's web content restriction or a network extension, both of which reach further than any browser add-on. Start there instead: [porn blocker for iPhone](/resources/porn-blocker-iphone).
 
-[FaithLock](/) is worth naming only to set it aside. It is an iOS app that shields apps you choose using Apple's Family Controls API, with a Bible verse quiz required to reopen one. It is not a browser extension, not a content filter, and it does not exist on desktop or Android.
+[FaithLock](/) is worth naming only to set it aside. It is an iOS app that shields apps you choose using Apple's Family Controls API, with a Bible verse quiz or a prayer to reopen one. It is not a browser extension, not a content filter, and it does not exist on desktop or Android.
 
 <a href="https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209">Get FaithLock on the App Store</a>
 

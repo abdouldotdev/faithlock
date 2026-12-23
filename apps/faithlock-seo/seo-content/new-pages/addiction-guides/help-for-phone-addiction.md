@@ -102,7 +102,7 @@ If the phone use is tangled up with thoughts of self-harm, hopelessness, or a cr
 
 An app cannot provide accountability or treatment. What it can do is hold the line at the moment of the reach, which is the moment willpower is weakest.
 
-[FaithLock](/) is an iOS app that shields the apps you choose using Apple's Family Controls API. Reopening one requires reading a Bible verse and answering a fill-in-the-blank question about it, drawn from the complete Berean Standard Bible library of 31,000 or more verses. It tracks Scripture and prayer streaks, includes guided audio prayers and written prayer journaling, and offers a 3-day free trial. It is built for self-discipline, not for monitoring another person, and it does not exist on Android.
+[FaithLock](/) is an iOS app that shields the apps you choose using Apple's Family Controls API. To reopen one, you choose how: answer a fill-in-the-blank quiz on a Bible verse, or pray with a guided audio or written prayer. It tracks Scripture and prayer streaks, includes guided audio prayers and written prayer journaling, and is free to download, with a paid Premium plan. It is built for self-discipline, not for monitoring another person, and it does not exist on Android.
 
 That is a level one and level two tool. If you are at level three, install what you like, and also make the call.
 

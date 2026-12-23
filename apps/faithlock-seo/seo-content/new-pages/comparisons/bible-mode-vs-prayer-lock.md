@@ -81,7 +81,7 @@ Yes. Bible Mode includes an in-app verse mode with devotionals for when you don'
 Prayer Lock uses minimal resources — it's essentially displaying text. Bible Mode's camera-based scanning uses more power in the moment, but only for the few seconds it takes to scan. Overall daily battery impact is negligible for both.
 
 **Is there an app that combines mood awareness with active Bible engagement?**
-FaithLock uses Bible verse quizzes as its unlock method, which creates active engagement similar to Bible Mode, while its scheduled blocking and prayer reminders add structure to your spiritual routine.
+FaithLock unlocks apps with a Bible verse quiz or a guided prayer. The quiz creates active engagement similar to Bible Mode, while its scheduled blocking and prayer reminders add structure to your spiritual routine.
 
 **Can kids use either of these apps?**
 Both are self-accountability tools, not parental controls. Prayer Lock's simple interface is arguably more kid-friendly, but neither is designed to prevent a determined child from disabling the blocker.

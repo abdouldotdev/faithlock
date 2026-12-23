@@ -86,7 +86,7 @@ Both have Android apps. Unpluq's independent review specifically notes it perfor
 Brick offers five "Emergency Unbrick" uses per account, after which unlocking requires an email request typically processed within about 48 hours. Sourcing on Unpluq's specific lost-tag recovery process wasn't independently verifiable at the time of writing.
 
 **Is there an option that doesn't require buying hardware at all?**
-[FaithLock](/) blocks apps purely in software through Apple's Screen Time API, so there's no physical device to buy, carry, or lose. Instead of tapping an NFC token, unlocking requires answering a Bible quiz question, tying the friction to Scripture engagement rather than a hardware tap. See the [Brick vs Opal comparison](/resources/brick-vs-opal) and the [FaithLock vs Brick comparison](/resources/faithlock-vs-brick) for how the software and hardware approaches stack up directly.
+[FaithLock](/) blocks apps purely in software through Apple's Screen Time API, so there's no physical device to buy, carry, or lose. Instead of tapping an NFC token, unlocking takes a Bible verse quiz or a prayer, tying the friction to Scripture engagement rather than a hardware tap. See the [Brick vs Opal comparison](/resources/brick-vs-opal) and the [FaithLock vs Brick comparison](/resources/faithlock-vs-brick) for how the software and hardware approaches stack up directly.
 
 ---
 *Sources: Brick, Brick Android, Brick on the App Store, Unpluq, Unpluq FAQ, [Unpluq review](https://screenfreezone.com/reviews/unpluq/), [Unpluq review](https://whatifididnt.com/blog/unpluq-review/)*

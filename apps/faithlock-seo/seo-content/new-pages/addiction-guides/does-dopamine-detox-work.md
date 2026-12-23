@@ -139,7 +139,7 @@ For the practical version, [how to do a digital detox](/resources/how-to-do-a-di
 
 Point 1 above is the one that decides the outcome, and it needs something outside your own willpower.
 
-[FaithLock](/) is an iOS app that shields the apps you choose using Apple's Family Controls API. To reopen one you read a Bible verse and answer a fill-in-the-blank question about it, drawn from the complete Berean Standard Bible library of 31,000 or more verses. It supports scheduled lock times, tracks Scripture and prayer streaks with badges, and includes guided audio prayers, written prayer journaling and verse memorization. There is a 3-day free trial.
+[FaithLock](/) is an iOS app that shields the apps you choose using Apple's Family Controls API. To reopen one, you choose how: answer a fill-in-the-blank quiz on a Bible verse, or pray with a guided audio or written prayer. It supports scheduled lock times, tracks Scripture and prayer streaks with badges, and includes guided audio prayers, written prayer journaling and verse memorization. It is free to download, with a paid Premium plan.
 
 Two limits worth stating: it is iOS only, and like every third-party blocker on that platform it can be disabled by the person who installed it, which is why it works as chosen friction rather than as a lock.
 

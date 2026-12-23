@@ -124,8 +124,8 @@ The $59.99 lifetime option is worth noting — most competitors charge monthly o
 |---------|-----------|------------|-----------|
 | **Price** | Free (IAP $4.99-$59.99) | ~$6.49/month | Free download; $39.99/year |
 | **Platforms** | iOS | iOS | iOS |
-| **Unlock Method** | Physical Bible scan | Prayer + verse display | Bible verse + quiz |
-| **Active Engagement** | Scanning (physical) | Passive reading | Quiz-based |
+| **Unlock Method** | Physical Bible scan | Prayer + verse display | Bible verse quiz or prayer |
+| **Active Engagement** | Scanning (physical) | Passive reading | Quiz (prayer also available) |
 | **Scheduling** | No | No | Yes |
 | **Analytics** | No | Basic | Yes |
 | **Offline Use** | Yes (scanning) | Limited | Limited |
@@ -166,7 +166,7 @@ Yes. During setup, you select specific apps to block. You can modify this list a
 
 - **Holy Focus** — If you want prayer-focused blocking with beautiful design and 300+ curated prayers, but prefer an on-screen experience over physical scanning
 - **Pray Screen Time** — If you're on Android and need a free, simple faith-based blocker
-- **FaithLock** — If you want quiz-based Scripture engagement with scheduling and analytics
+- **FaithLock** — If you want to unlock apps with a Bible verse quiz or a prayer, with scheduling and analytics
 - **Bible Pause** — If you prefer gentle friction over hard blocking, with a no-shame approach
 
 ---

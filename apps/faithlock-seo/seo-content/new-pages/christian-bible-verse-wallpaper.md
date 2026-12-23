@@ -130,7 +130,7 @@ A Christian Bible verse wallpaper works by repetition. You see the verse without
 
 What it can't do is make you think about the verse. Repeated exposure builds recognition, not understanding, and the moment your eye starts skipping the words, even recognition stalls.
 
-If you want engagement rather than exposure, it takes a mechanism that asks something of you. [FaithLock](/) is one version of that on iPhone: it blocks distracting apps through Apple's Screen Time technology, and opening one requires reading a verse from the complete BSB (Berean Standard Bible) library of 31,000+ verses and answering a short question about it first. It also puts a verse of the day on a Home Screen widget, though the quiz is the part that changes behavior.
+If you want engagement rather than exposure, it takes a mechanism that asks something of you. [FaithLock](/) is one version of that on iPhone: it blocks distracting apps through Apple's Screen Time technology, and opening one means answering a short Bible verse quiz or praying first, whichever you choose. It also puts a verse of the day on a Home Screen widget, though the pause at the blocked app is the part that asks something of you.
 
 [Download FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209) if that's the layer you're missing. If a wallpaper is all you wanted, you already have everything you need above.
 

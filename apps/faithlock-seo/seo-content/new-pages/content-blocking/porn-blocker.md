@@ -106,7 +106,7 @@ If any of this is tangled up with thoughts of self-harm, hopelessness, or a cris
 
 Straight answer, because this page would be worse if it pretended otherwise: **FaithLock is not a porn blocker.** It does not filter web content, it does not classify images, and it does not send reports to an accountability partner. If adult content filtering is what you came for, use one of the mechanisms above.
 
-What it does is a narrower job. [FaithLock](/) is an iOS app that shields apps you choose using Apple's Family Controls API, and reopening one requires reading a Bible verse and answering a fill-in-the-blank question about it, drawn from the complete Berean Standard Bible library of 31,000 or more verses. That is useful for the pattern where the reach happens out of boredom or habit rather than intent, because it puts a deliberate act between the impulse and the app. It is a habit tool, not a filter, and it does not exist on Android.
+What it does is a narrower job. [FaithLock](/) is an iOS app that shields apps you choose using Apple's Family Controls API, and lets you reopen one with a fill-in-the-blank Bible verse quiz or a prayer, whichever you choose. That is useful for the pattern where the reach happens out of boredom or habit rather than intent, because it puts a deliberate act between the impulse and the app. It is a habit tool, not a filter, and it does not exist on Android.
 
 <a href="https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209">Get FaithLock on the App Store</a>
 

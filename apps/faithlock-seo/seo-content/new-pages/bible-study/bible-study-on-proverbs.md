@@ -150,7 +150,7 @@ The classic alternative plan, if a month of thematic study sounds like too much 
 
 Proverbs is the easiest book in the Bible to read in fragments and the hardest to read well that way. A chapter takes three or four minutes. Actually working a theme through chapters 10 to 22, writing down every saying about speech or money, takes a sustained half hour and produces something you keep.
 
-The half hour is the harder ask, and for many people it is not missing from the calendar so much as leaking. If a phone is where it goes, [FaithLock](/) is built for exactly that on iPhone: it blocks distracting apps through Apple's Screen Time technology, and when you reach for one it shows a verse from the complete BSB library of 31,000+ verses and asks a short question about it before the app opens. Proverbs 4:23 has a fairly direct opinion about guarding what goes in. [Download FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209) if that is the practical obstacle.
+The half hour is the harder ask, and for many people it is not missing from the calendar so much as leaking. If a phone is where it goes, [FaithLock](/) is built for exactly that on iPhone: it blocks distracting apps through Apple's Screen Time technology, and when you reach for one it asks you to answer a short Bible verse quiz or pray before the app opens. Proverbs 4:23 has a fairly direct opinion about guarding what goes in. [Download FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209) if that is the practical obstacle.
 
 ## Frequently Asked Questions
 

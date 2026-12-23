@@ -122,7 +122,7 @@ A free Bible verse wallpaper is one of the better five-minute investments availa
 
 It also asks nothing of you, which is why it fades. Somewhere in the second week your eye starts treating it as background, and by the third you couldn't quote it without looking.
 
-[FaithLock](/) approaches that differently on iPhone. It blocks distracting apps using Apple's Screen Time technology, and opening one requires reading a verse from the complete BSB (Berean Standard Bible) library of 31,000+ verses and answering a short question about it first. It also puts a verse of the day on a Home Screen widget. The point of the quiz is that you can't glance past it the way you glance past a background image.
+[FaithLock](/) approaches that differently on iPhone. It blocks distracting apps using Apple's Screen Time technology, and opening one means answering a short Bible verse quiz or praying first, whichever you choose. It also puts a verse of the day on a Home Screen widget. The point is that you can't glance past a quiz or a prayer the way you glance past a background image.
 
 [Download FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209) to see how it works. It's an iOS app, so Android users are better served by the free options above.
 

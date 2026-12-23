@@ -139,7 +139,7 @@ Optional exercise for the whole month: mark every occurrence of "joy" and "rejoi
 
 Philippians is short enough that the obstacle is not length. It is that fifteen minutes of unbroken attention is now a harder thing to assemble than an hour used to be. The letter rewards being read whole, repeatedly, and that requires a stretch of time where nothing is buzzing.
 
-If the interruption is the phone, [FaithLock](/) works on that specific problem on iPhone. It blocks distracting apps through Apple's Screen Time technology, and when you reach for one it shows a verse from the complete BSB library of 31,000+ verses and asks a short question about it before the app opens, which puts a decision where a reflex used to be. [Download FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209) if protecting a short daily block is what you need.
+If the interruption is the phone, [FaithLock](/) works on that specific problem on iPhone. It blocks distracting apps through Apple's Screen Time technology, and when you reach for one it asks you to answer a short Bible verse quiz or pray before the app opens, which puts a decision where a reflex used to be. [Download FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209) if protecting a short daily block is what you need.
 
 ## Frequently Asked Questions
 

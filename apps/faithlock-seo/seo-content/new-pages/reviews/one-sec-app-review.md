@@ -160,7 +160,7 @@ For an initial nudge on a single app, yes, the free tier is genuinely usable. As
 Yes. This one sec app review draws on two independent reviews, one focused on whether the friction mechanic actually reduces screen time, and one covering long-term user experience.
 
 **What's a one sec alternative with a hard block instead of a pause?**
-FaithLock enforces a hard restriction through Apple's Screen Time API that can't be skipped without answering a Bible verse and prayer correctly, a different kind of friction than a dismissible breathing prompt.
+FaithLock enforces a hard restriction through Apple's Screen Time API and asks for a Bible verse quiz or a prayer to unlock, a different kind of friction than a dismissible breathing prompt.
 
 ---
 

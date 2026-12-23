@@ -122,7 +122,7 @@ Second, be careful with programs that use faith language as the substitute for c
 
 For the overwhelming majority of people reading this, the useful step is smaller and immediate: put something between the impulse and the app.
 
-[FaithLock](/) is an iOS app that shields the apps you choose using Apple's Family Controls API. To reopen one you read a Bible verse and answer a fill-in-the-blank question about it, drawn from the complete Berean Standard Bible library of 31,000 or more verses. It tracks Scripture and prayer streaks and offers a 3-day free trial. It is a self-discipline tool for the person who installs it, not a monitoring or parental control tool, and there is no Android version.
+[FaithLock](/) is an iOS app that shields the apps you choose using Apple's Family Controls API. To reopen one, you choose how: answer a fill-in-the-blank quiz on a Bible verse, or pray with a guided audio or written prayer. It tracks Scripture and prayer streaks and is free to download, with a paid Premium plan. It is a self-discipline tool for the person who installs it, not a monitoring or parental control tool, and there is no Android version.
 
 <a href="https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209">Get FaithLock on the App Store</a>
 

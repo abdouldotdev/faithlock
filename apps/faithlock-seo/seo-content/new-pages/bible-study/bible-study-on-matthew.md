@@ -137,7 +137,7 @@ An exercise worth doing across the whole month: keep a running list of the five 
 
 The Sermon on the Mount wants to be read in one sitting, and that is about twenty minutes. So does the Olivet discourse. Matthew is built out of blocks, and reading a block in fragments across three days is the single most common reason people finish the gospel without having encountered it.
 
-Twenty minutes is not much, but it has to be twenty consecutive minutes. If a phone is what keeps splitting them, [FaithLock](/) is aimed at that on iPhone: it blocks distracting apps using Apple's Screen Time technology, and when you reach for one it shows a verse from the complete BSB library of 31,000+ verses and asks a short question about it before the app opens, which turns an automatic reach into a decision. [Download FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209) if the block is what you cannot assemble.
+Twenty minutes is not much, but it has to be twenty consecutive minutes. If a phone is what keeps splitting them, [FaithLock](/) is aimed at that on iPhone: it blocks distracting apps using Apple's Screen Time technology, and when you reach for one it asks you to answer a short Bible verse quiz or pray before the app opens, which turns an automatic reach into a decision. [Download FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209) if the block is what you cannot assemble.
 
 ## Frequently Asked Questions
 

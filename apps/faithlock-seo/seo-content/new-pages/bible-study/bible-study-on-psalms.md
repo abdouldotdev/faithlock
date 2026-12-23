@@ -159,7 +159,7 @@ A practice worth adopting for the whole month: read one psalm aloud each day. Th
 
 Reading a psalm aloud takes two or three minutes. That is the whole daily requirement for most of this plan, which makes the Psalms the most schedule-proof book in the Bible to study.
 
-What defeats it is not time but attention, and specifically the reflex of filling every two-minute gap with a screen before anything else can occupy it. If that reflex is what stands between you and a daily psalm, [FaithLock](/) addresses it directly on iPhone: it blocks distracting apps through Apple's Screen Time technology, and when you reach for one it shows a verse from the complete BSB library of 31,000+ verses and asks a short question about it before the app opens. The two minutes are already there. [Download FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209) if the problem is what keeps taking them.
+What defeats it is not time but attention, and specifically the reflex of filling every two-minute gap with a screen before anything else can occupy it. If that reflex is what stands between you and a daily psalm, [FaithLock](/) addresses it directly on iPhone: it blocks distracting apps through Apple's Screen Time technology, and when you reach for one it asks you to answer a short Bible verse quiz or pray before the app opens. The two minutes are already there. [Download FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209) if the problem is what keeps taking them.
 
 ## Frequently Asked Questions
 

@@ -119,7 +119,7 @@ The combination is stronger than either half. The tradition supplies the reason 
 
 None of this needs an app, and a practice that depends on one is fragile. But the friction step above is real, and it works better when the interruption has somewhere to go.
 
-[FaithLock](/) is an iOS app that shields the apps you choose using Apple's Family Controls API. To reopen one you read a Bible verse and answer a fill-in-the-blank question about it, drawn from the complete Berean Standard Bible library of 31,000 or more verses. The design turns the moment of reaching into a moment of reading rather than into a wall. It supports scheduled lock times for morning devotion, work hours and bedtime, tracks Scripture and prayer streaks with badges, and includes guided audio prayers, written prayer journaling and verse memorization. There is a 3-day free trial.
+[FaithLock](/) is an iOS app that shields the apps you choose using Apple's Family Controls API. To reopen one, you choose how: answer a fill-in-the-blank quiz on a Bible verse, or pray with a guided audio or written prayer. The design turns the moment of reaching into a moment of reading rather than into a wall. It supports scheduled lock times for morning devotion, work hours and bedtime, tracks Scripture and prayer streaks with badges, and includes guided audio prayers, written prayer journaling and verse memorization. It is free to download, with a paid Premium plan.
 
 Two limits worth stating plainly: it is iOS only, and like every third-party blocker on that platform it can be disabled by the person who installed it, which is why it works as chosen friction rather than as a lock. For alternatives, see [best Christian app blocker](/resources/best-christian-app-blocker).
 

@@ -142,7 +142,7 @@ Two fixes, in order of effectiveness.
 
 Charge the phone in another room. This costs nothing, works immediately, and no app will ever beat it.
 
-If that is not going to happen, block the apps that intercept you during the first hour of the day. [FaithLock](/) is an iOS app that uses Apple's Family Controls to lock chosen apps on a schedule, and shows a Bible verse with a short comprehension question when you try to open one during a locked window. Two honest caveats: it is iOS only, and its verse library is the Berean Standard Bible, a Protestant translation that does not include the deuterocanonical books. It carries no Morning Offering, no Angelus and no Office. What it does is keep the first twenty minutes of the day from being spent somewhere else.
+If that is not going to happen, block the apps that intercept you during the first hour of the day. [FaithLock](/) is an iOS app that uses Apple's Family Controls to lock chosen apps on a schedule, and asks for a short Bible verse quiz or a prayer when you try to open one during a locked window. Two honest caveats: it is iOS only, and its verse library is the Berean Standard Bible, a Protestant translation that does not include the deuterocanonical books. It carries no Morning Offering, no Angelus and no Office. What it does is keep the first twenty minutes of the day from being spent somewhere else.
 
 <p><a href="https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209">Get FaithLock on the App Store</a></p>
 

@@ -8,7 +8,7 @@ meta_description: "A sourced comparison of Apple Screen Time and iPhone blocker 
 
 ## Short answer
 
-There is no single best iPhone blocker for every person. Use Apple Screen Time when built-in app limits or Downtime are enough; choose a third-party blocker according to the documented friction you want: structured sessions, cross-device blocking, an interruption before opening an app, or a delay-and-limit workflow. Choose FaithLock if you want a Scripture pause and Bible question before access to selected apps. The sources below support these differences; they do not prove a universal winner, guaranteed anti-bypass protection, or a particular price or result.
+There is no single best iPhone blocker for every person. Use Apple Screen Time when built-in app limits or Downtime are enough; choose a third-party blocker according to the documented friction you want: structured sessions, cross-device blocking, an interruption before opening an app, or a delay-and-limit workflow. Choose FaithLock if you want a Bible verse quiz or a prayer before access to selected apps. The sources below support these differences; they do not prove a universal winner, guaranteed anti-bypass protection, or a particular price or result.
 
 [Get FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209)
 
@@ -22,7 +22,7 @@ There is no single best iPhone blocker for every person. Use Apple Screen Time w
 | Freedom | iPhone and iPad app and website blocking, recurring sessions, Locked Mode, and synced sessions across listed devices | That Locked Mode closes the iOS Screen Time-permission loophole; Freedom's own help says a separate Screen Time passcode is needed for that |
 | one sec | An interruption before opening configured apps or websites, plus optional scheduled or manual blocking | That an intervention changes behavior for every user or cannot be dismissed |
 | ScreenZen | Delayed opening, app limits, scheduled blocks, and a lock mode described as making common bypasses harder; its site says the app is free | That it is the strongest free blocker, impossible to bypass, or free terms will never change |
-| FaithLock | The official Features page and App Store listing describe selected-app blocking, scheduled lock times, and a Scripture/Bible-question step before access | That FaithLock is a parental-control replacement, works on Android or desktop, guarantees anti-circumvention, or guarantees a spiritual or commercial result |
+| FaithLock | The official Features page and App Store listing describe selected-app blocking, scheduled lock times, and a Scripture or prayer step before access | That FaithLock is a parental-control replacement, works on Android or desktop, guarantees anti-circumvention, or guarantees a spiritual or commercial result |
 
 This table is a use-case guide, not an independent performance test. The comparison is based on the official sources named in the source notes below; features, permissions, availability, and terms can change.
 
@@ -34,7 +34,7 @@ No option here is a universal “best” or a guarantee against bypass. Before r
 
 ## FaithLock’s documented fit
 
-FaithLock is the faith-oriented option in this comparison. Its official Features page describes choosing distracting apps, unlocking with Scripture, and a Bible quiz step. Its official App Store listing describes blocking selected apps and using Bible verses and prayer before access. Review the [official Features page](/features) for the current product description.
+FaithLock is the faith-oriented option in this comparison. Its official Features page describes choosing distracting apps, unlocking with Scripture, and an optional Bible quiz. Its official App Store listing describes blocking selected apps and using Bible verses and prayer before access. Review the [official Features page](/features) for the current product description.
 
 That positioning is intentionally narrow: FaithLock is presented here as a Scripture-based pause for selected apps. This page does not claim that it blocks every route, replaces parental controls, runs on Android or desktop, prevents all circumvention, guarantees a prayer or focus outcome, or has a particular price or billing term. For related boundaries, see [prayer and phone-addiction guidance](/resources/prayer-for-phone-addiction).
 
@@ -54,7 +54,7 @@ No guarantee is made here. Apple’s own documentation describes settings that c
 
 **Is FaithLock a parental-control app?**
 
-This page does not make that claim. The official FaithLock sources used here describe selected-app blocking and a Scripture/Bible-question step before access. They do not establish a parental-control guarantee.
+This page does not make that claim. The official FaithLock sources used here describe selected-app blocking and a Scripture or prayer step before access. They do not establish a parental-control guarantee.
 
 **Does this comparison prove which app gets better results?**
 

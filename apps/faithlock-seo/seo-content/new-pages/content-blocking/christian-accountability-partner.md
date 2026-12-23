@@ -105,7 +105,7 @@ Accountability products send activity reports to partners you nominate. Accounta
 
 A worthwhile intermediate step before subscribing to anything: have your partner set your device's Screen Time or Family Link passcode and not tell you. Free, immediate, and it accomplishes the main thing, which is that you can no longer undo your own decision alone.
 
-**One thing to be clear about: [FaithLock](/) is not accountability software.** It sends nothing to anyone. It is an iOS app that shields apps you choose using Apple's Family Controls API, requiring a Bible verse and a question about it to reopen one. It sits in a different place, between you and the reach for the phone, and it does not replace a person.
+**One thing to be clear about: [FaithLock](/) is not accountability software.** It sends nothing to anyone. It is an iOS app that shields apps you choose using Apple's Family Controls API, and asks for a Bible verse quiz or a prayer to reopen one. It sits in a different place, between you and the reach for the phone, and it does not replace a person.
 
 <a href="https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209">Get FaithLock on the App Store</a>
 

@@ -106,7 +106,7 @@ Abide, under Guideposts since 2022, offers 2,000+ guided meditations and prayers
 
 FaithLock blocks distracting apps on iPhone using Apple's Family Controls (Screen Time) API. Its prayer features go beyond the unlock mechanic: guided audio prayers with a synced script, written prayer journaling, and verse memorization tracking are all built into the app. It also supports scheduled lock times, including morning devotion and bedtime windows, plus prayer reminders throughout the day, and you can pray aloud using the microphone if you choose.
 
-**What stands out**: Unlike the other four apps, FaithLock doesn't wait for you to open it. It intercepts the moment you reach for a distracting app and turns that moment into a Bible verse quiz, backed by real guided prayer and journaling features once you're in the app.
+**What stands out**: Unlike the other four apps, FaithLock doesn't wait for you to open it. It intercepts the moment you reach for a distracting app and turns that moment into a Bible verse quiz or a prayer, backed by real guided prayer and journaling features once you're in the app.
 
 **Where it falls short**: It's iOS only, with no Android version. It's newer than Hallow or Abide, so its guided prayer library is smaller, and it's primarily a blocking tool with prayer features attached, not a dedicated prayer content library first.
 
@@ -115,7 +115,7 @@ FaithLock blocks distracting apps on iPhone using Apple's Family Controls (Scree
 | Rating | New app, still building reviews |
 | Price | Free to download; Premium $6.99/week or $39.99/year |
 | Platforms | iOS |
-| Standout feature | Bible verse quiz unlock plus guided audio prayer and journaling |
+| Standout feature | Bible verse quiz or prayer unlock, plus guided audio prayer and journaling |
 
 [Download on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209)
 
@@ -151,7 +151,7 @@ It has real prayer features, guided audio prayer, written journaling, and verse 
 Hallow's content leans Catholic in tradition (the Rosary, Ignatian prayer), but it markets itself to Christians broadly and includes general prayer and Bible content that isn't Catholic-specific.
 
 **Can I use a prayer app and an app blocker at the same time?**
-Yes, and several apps on this list combine both. FaithLock blocks distracting apps and requires a Bible verse quiz to unlock them, while also offering its own guided prayer and journaling features, so it functions as both at once.
+Yes, and several apps on this list combine both. FaithLock blocks distracting apps and asks for a Bible verse quiz or a prayer to unlock them, while also offering its own guided prayer and journaling features, so it functions as both at once.
 
 **Which app is best for praying with a group or church?**
 Echo Prayer supports sharing prayer requests with a group, replacing an old-school prayer chain. PrayerMate pulls in live content from partner churches and charities automatically.

@@ -80,7 +80,7 @@ You can customize the difficulty and duration of challenges. Some users progress
 One Sec. Its breathing exercise can genuinely reduce anxiety in the moment, which serves a dual purpose — reducing screen time and calming your nervous system. Clearspace's cognitive challenges can feel stressful.
 
 **Do either of these apps actually block apps permanently?**
-Neither is a hard blocker. Both add friction before app access but ultimately let you through. For hard blocking, look at Opal or Brick. For hard blocking with a faith dimension, FaithLock uses Bible verse quizzes that must be completed before access.
+Neither is a hard blocker. Both add friction before app access but ultimately let you through. For hard blocking, look at Opal or Brick. For hard blocking with a faith dimension, FaithLock asks for a Bible verse quiz or a prayer before access.
 
 **Can I use both apps?**
 Not practically on iOS — running two blocking apps creates API conflicts. On Android, only One Sec is available.

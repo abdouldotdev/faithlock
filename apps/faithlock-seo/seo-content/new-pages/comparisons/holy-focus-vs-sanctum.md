@@ -81,7 +81,7 @@ Yes. The AI Bible chat is entirely optional. You can use Sanctum for Sacred Paus
 Holy Focus has slightly stronger blocking mechanics. Sanctum's Sacred Pause is more of an intentional interruption. If bypassing the block is a concern, Holy Focus edges ahead.
 
 **Is there a faith-based blocker that combines prayer depth with active engagement?**
-FaithLock pairs Bible verse quizzes (active engagement) with prayer reminders and scheduled blocking, offering a middle ground between Holy Focus's prayer depth and more interactive approaches.
+FaithLock lets you choose between a Bible verse quiz (active engagement) and a guided prayer, with prayer reminders and scheduled blocking, offering a middle ground between Holy Focus's prayer depth and more interactive approaches.
 
 **Do either of these apps support family sharing?**
 Neither currently offers dedicated family plans. Both are designed as individual self-accountability tools. For family screen time management, Apple's Family Sharing or dedicated parental control apps are better options.

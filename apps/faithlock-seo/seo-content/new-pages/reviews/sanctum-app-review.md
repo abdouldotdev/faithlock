@@ -178,7 +178,7 @@ Yes. The basic Sacred Pause and blocking functionality are available in the free
 - **Pray Screen Time** — If you want a simpler, free Android option without the mood tracking and AI features
 - **Bible Mode** — If you want physical Bible engagement over emotional check-ins (iOS only)
 - **Holy Focus** — If you want the deepest prayer library with beautiful design (iOS only)
-- **FaithLock** — If you want quiz-based Scripture engagement with scheduling and streak tracking
+- **FaithLock** — If you want to unlock apps with a Bible verse quiz or a prayer, with scheduling and streak tracking
 
 ---
 

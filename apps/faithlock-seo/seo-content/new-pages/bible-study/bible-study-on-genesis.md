@@ -145,7 +145,7 @@ A practical note: mark each *toledot* formula as you reach it. Seeing the book's
 
 Two chapters a day is about ten minutes of reading. Genesis fails for many people not because ten minutes is unavailable but because the plan dies in chapter 6, where the flood raises questions that pull the reader into three weeks of internet research and out of the book entirely.
 
-The discipline is to keep reading and take the questions later. That takes a protected block that is not competing with a phone. [FaithLock](/) is built for that specific fight on iPhone: it blocks distracting apps through Apple's Screen Time technology, and when you reach for one it shows a verse from the complete BSB library of 31,000+ verses and asks a short question about it before the app opens, which is usually enough to break the reflex. [Download FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209) if the reading plan keeps losing to the notification.
+The discipline is to keep reading and take the questions later. That takes a protected block that is not competing with a phone. [FaithLock](/) is built for that specific fight on iPhone: it blocks distracting apps through Apple's Screen Time technology, and when you reach for one it asks you to answer a short Bible verse quiz or pray before the app opens, which is usually enough to break the reflex. [Download FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209) if the reading plan keeps losing to the notification.
 
 ## Frequently Asked Questions
 

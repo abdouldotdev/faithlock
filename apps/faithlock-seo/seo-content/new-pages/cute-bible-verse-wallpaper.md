@@ -133,7 +133,7 @@ For the setup itself, our [iPhone Bible verse wallpaper guide](/resources/iphone
 
 A cute Bible verse wallpaper does one job well: it puts Scripture in front of you without asking anything of you. That is genuinely valuable, and it is also its ceiling. After two weeks, most people stop seeing their own wallpaper.
 
-If you want the verse to register rather than blend in, the fix is usually not a prettier design. It is adding something that requires a response. [FaithLock](/) takes that approach on iPhone: it blocks distracting apps through Apple's Screen Time technology, and when you try to open one it shows a verse from the complete BSB (Berean Standard Bible) library of 31,000+ verses and asks a short question about it before the app opens. It is a different mechanism than a wallpaper, active instead of passive, and the two sit fine side by side.
+If you want the verse to register rather than blend in, the fix is usually not a prettier design. It is adding something that requires a response. [FaithLock](/) takes that approach on iPhone: it blocks distracting apps through Apple's Screen Time technology, and when you try to open one it asks you to answer a short Bible verse quiz or pray before the app opens. It is a different mechanism than a wallpaper, active instead of passive, and the two sit fine side by side.
 
 [Download FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209) if that sounds closer to what you're after. Otherwise, the wallpaper alone is a good place to start.
 

@@ -109,7 +109,7 @@ A short Bible verse wallpaper is the highest-return version of this whole idea. 
 
 What it can't survive is familiarity. Once you've memorized it, your eye stops stopping. The verse is still on the screen and no longer in your head, and swapping in a new one buys you another two weeks of the same cycle.
 
-[FaithLock](/) handles the same problem from a different angle on iPhone. It blocks distracting apps using Apple's Screen Time technology, and opening one requires reading a verse from the complete BSB (Berean Standard Bible) library of 31,000+ verses and answering a short question about it first. A question is harder to skim past than a background image, and the verse changes every time.
+[FaithLock](/) handles the same problem from a different angle on iPhone. It blocks distracting apps using Apple's Screen Time technology, and opening one means answering a short Bible verse quiz or praying first, whichever you choose. A question or a prayer is harder to skim past than a background image.
 
 [Download FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209) if your wallpaper has gone quiet on you. Otherwise, pick a new verse from the table above and reset the clock.
 

@@ -99,7 +99,7 @@ Our full assessment, including who should skip it, is in the [Opal app review](/
 
 **Freedom**, if the laptop is as much of a problem as the phone. One synced block list covers iOS, Android, macOS, Windows, and the browser. Freedom's own documentation notes that on iOS its Locked Mode does not stop you disabling the Screen Time permission unless a separate passcode is set. See [Freedom vs Opal](/resources/freedom-vs-opal).
 
-**FaithLock**, if the part you keep failing is not the lock but the empty phone behind it. It uses the same Family Controls (Screen Time) API Opal uses, and instead of a paid strict mode standing between you and a blocked app, there is a Bible verse from the complete BSB library of 31,000+ verses and a question about what you just read. Scheduled lock times cover morning devotion, work hours, and bedtime. It is iOS only, it is a self-accountability tool rather than a parental control, and the mechanism only makes sense if Scripture is something you want in that moment.
+**FaithLock**, if the part you keep failing is not the lock but the empty phone behind it. It uses the same Family Controls (Screen Time) API Opal uses, and instead of a paid strict mode standing between you and a blocked app, there is a short Bible verse quiz or a prayer, whichever you choose. Scheduled lock times cover morning devotion, work hours, and bedtime. It is iOS only, it is a self-accountability tool rather than a parental control, and the mechanism only makes sense if Scripture is something you want in that moment.
 
 [Download FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209)
 

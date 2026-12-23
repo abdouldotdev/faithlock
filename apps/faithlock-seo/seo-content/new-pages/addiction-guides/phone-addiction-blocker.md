@@ -97,7 +97,7 @@ Most people stop being honest at step 2 and jump to step 5 because buying someth
 
 The category above blocks with a timer, a lock, or an object. A Scripture-based blocker changes what happens during the pause.
 
-[FaithLock](/) is an iOS app that shields the apps you choose using Apple's Family Controls API, the same underlying mechanism as most serious iOS blockers. What differs is the unlock: to reopen a blocked app you read a Bible verse and answer a fill-in-the-blank question about it, drawn from the complete Berean Standard Bible library of 31,000 or more verses. You can also set scheduled lock times for morning devotion, work hours, and bedtime, and it tracks Scripture and prayer streaks with badges. There is a 3-day free trial.
+[FaithLock](/) is an iOS app that shields the apps you choose using Apple's Family Controls API, the same underlying mechanism as most serious iOS blockers. What differs is the unlock: to reopen a blocked app, you choose how: answer a fill-in-the-blank quiz on a Bible verse, or pray with a guided audio or written prayer. You can also set scheduled lock times for morning devotion, work hours, and bedtime, and it tracks Scripture and prayer streaks with badges. It is free to download, with a paid Premium plan.
 
 Two honest limits. It is iOS only, with no Android version. And it inherits the same platform constraint as every other Screen Time API blocker, so it is a friction device for someone who wants the friction, not a cage.
 

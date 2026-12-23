@@ -99,7 +99,7 @@ Before recommending anything, one clarification that matters for this page in pa
 
 That distinction is the whole point on a page about teen phone addiction. It means it is not something you can impose on a teenager from your own device, and it means that if your teenager chooses to use it, they are the one choosing. For a 16 or 17 year old who has decided they want to change this themselves, that ownership is the useful part.
 
-What it does: shields the apps the user picks, using Apple's Family Controls API. To reopen one, they read a Bible verse and answer a fill-in-the-blank question about it, drawn from the complete Berean Standard Bible library of 31,000 or more verses. It supports scheduled lock times for morning devotion, study hours, and bedtime, and tracks Scripture and prayer streaks with badges. There is a 3-day free trial. It is iOS only.
+What it does: shields the apps the user picks, using Apple's Family Controls API. To reopen one, they choose how: answer a fill-in-the-blank quiz on a Bible verse, or pray with a guided audio or written prayer. It supports scheduled lock times for morning devotion, study hours, and bedtime, and tracks Scripture and prayer streaks with badges. It is free to download, with a paid Premium plan. It is iOS only.
 
 If what you need is genuine parental oversight for a younger child, that is a different category of product, and iOS Screen Time with Family Sharing is the free starting point.
 

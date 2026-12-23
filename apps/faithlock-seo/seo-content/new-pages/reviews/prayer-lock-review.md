@@ -208,7 +208,7 @@ The content is appropriate for all ages. The emotional awareness aspect could be
 - **Holy Focus**: If you want a deeper prayer library (300+) with exceptional visual design, though without mood matching
 - **Sanctum**: If you want mood awareness plus journaling, AI chat, and Android support
 - **Pray Screen Time**: If you want a free prayer-based blocker, especially on Android
-- **FaithLock**: If you want active Scripture engagement with quizzes, scheduling, and analytics
+- **FaithLock**: If you want a choice between a Bible verse quiz and a guided prayer, with scheduling and analytics
 
 ---
 

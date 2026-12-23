@@ -143,7 +143,7 @@ A practical note on translation. Read the same version all four weeks. Switching
 
 The practical obstacle to a four-week study of John is not comprehension. It is finding forty uninterrupted minutes, which is roughly what chapters 13 through 17 need in one sitting. Many people have those minutes. They are just already spent, in pieces, on a screen.
 
-If the problem is the phone rather than the schedule, [FaithLock](/) is built for that specific gap on iPhone. It blocks distracting apps using Apple's Screen Time technology, and when you reach for one it shows a verse from the complete BSB library of 31,000+ verses and asks a short question about it before letting the app open. The friction is the point: it converts a reflex into a decision. [Download FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209) if reclaiming study time is the thing standing in your way.
+If the problem is the phone rather than the schedule, [FaithLock](/) is built for that specific gap on iPhone. It blocks distracting apps using Apple's Screen Time technology, and when you reach for one it asks you to answer a short Bible verse quiz or pray before letting the app open. The friction is the point: it converts a reflex into a decision. [Download FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209) if reclaiming study time is the thing standing in your way.
 
 ## Frequently Asked Questions
 

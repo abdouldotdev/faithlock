@@ -122,7 +122,7 @@ Download on the App Store
 
 **Best for**: Turning your phone's verse display into active spiritual practice
 
-FaithLock uses Bible verses as the unlock mechanism for distracting apps. Try to open Instagram, see a verse from the full Berean Standard Bible (31,000+ verses), engage with it through a quiz, then the app unlocks.
+FaithLock uses Bible verses as the unlock mechanism for distracting apps. Try to open Instagram, choose a short Bible verse quiz or a prayer, then the app unlocks.
 
 **What stands out**: [Active retrieval practice produces 50% better retention than passive review](https://www.science.org/doi/10.1126/science.1152408). FaithLock makes you interact with Scripture, not just see it. Scheduled lock times align with morning devotion, work hours, and bedtime.
 

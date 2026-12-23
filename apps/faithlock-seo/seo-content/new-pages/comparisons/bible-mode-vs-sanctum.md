@@ -79,7 +79,7 @@ The scanning feature supports KJV and ESV printed Bibles. Other translations may
 Both are lightweight. Bible Mode's camera usage during scanning draws slightly more power in the moment, but since scanning takes seconds, the overall battery impact is negligible for both apps.
 
 **Is there a faith-based blocker that combines journaling with active Bible engagement?**
-Not exactly in one app. FaithLock pairs Bible verse quizzes with scheduled blocking, which bridges some of the active engagement of Bible Mode with structured spiritual practice, though it doesn't include journaling.
+Not exactly in one app. FaithLock pairs a Bible verse quiz or a prayer with scheduled blocking, which bridges some of the active engagement of Bible Mode with structured spiritual practice, though it doesn't include journaling.
 
 **Can I use Sanctum without the AI features?**
 Yes. The AI Bible chat is optional. You can use Sanctum purely for its Sacred Pause blocking, mood check-ins, and journaling without touching the AI components.

@@ -84,7 +84,7 @@ Notice the pattern across all three. Apple's restrictions on what third party ap
 
 **FaithLock is not a porn blocker and does not filter web content.** If content filtering is what you came for, everything above is the relevant part of this page.
 
-[FaithLock](/) is an iOS app that shields apps you choose using Apple's Family Controls API, the same system framework behind Screen Time. Reopening a shielded app requires reading a Bible verse and answering a fill-in-the-blank question about it, drawn from the complete Berean Standard Bible library of 31,000 or more verses. It also tracks Scripture and prayer streaks and includes guided audio prayers and written prayer journaling.
+[FaithLock](/) is an iOS app that shields apps you choose using Apple's Family Controls API, the same system framework behind Screen Time. To reopen a shielded app, you choose how: answer a fill-in-the-blank quiz on a Bible verse, or pray with a guided audio or written prayer. It also tracks Scripture and prayer streaks and includes guided audio prayers and written prayer journaling.
 
 It addresses one specific pattern: the unthinking reach for an app out of boredom or habit. If your difficulty is that a browser will load anything, use the filter. If your difficulty is that your thumb opens something before you have decided to, this is the layer that intervenes there.
 

@@ -153,7 +153,7 @@ Reading exercise for the whole month: keep a list of every imperative in the let
 
 James is short, which makes it a good candidate for repeated reading rather than a single pass. Twenty minutes, several times over a month, and the sayings start connecting to each other. The catch is that twenty uninterrupted minutes is now a scarcer resource than it sounds, and James would have something to say about where it goes.
 
-If the phone is what keeps taking it, [FaithLock](/) is built for that on iPhone. It blocks distracting apps using Apple's Screen Time technology, and when you reach for one it shows a verse from the complete BSB library of 31,000+ verses and asks a short question about it before the app opens. The effect is that opening an app becomes something you decide rather than something your thumb does. [Download FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209) if a protected block is what your study is missing.
+If the phone is what keeps taking it, [FaithLock](/) is built for that on iPhone. It blocks distracting apps using Apple's Screen Time technology, and when you reach for one it asks you to answer a short Bible verse quiz or pray before the app opens. The effect is that opening an app becomes something you decide rather than something your thumb does. [Download FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209) if a protected block is what your study is missing.
 
 ## Frequently Asked Questions
 

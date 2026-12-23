@@ -122,7 +122,7 @@ Here's the honest limit of a Bible verse phone wallpaper: it stops working somew
 
 Rotating the image every couple of weeks buys you more time. Beyond that, you need something that interrupts rather than decorates.
 
-That's the gap [FaithLock](/) fills on iPhone. It blocks distracting apps using Apple's Screen Time technology, and when you try to open one it shows a verse from the complete BSB (Berean Standard Bible) library of 31,000+ verses and asks a short question about it before the app unlocks. It also runs a Home Screen widget with a verse of the day. A wallpaper asks nothing of you, which is both its appeal and its ceiling.
+That's the gap [FaithLock](/) fills on iPhone. It blocks distracting apps using Apple's Screen Time technology, and when you try to open one it asks you to answer a short Bible verse quiz or pray before the app unlocks. It also runs a Home Screen widget with a verse of the day. A wallpaper asks nothing of you, which is both its appeal and its ceiling.
 
 [Download FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209) if you've noticed yourself scrolling straight past your own lock screen.
 

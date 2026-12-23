@@ -145,7 +145,7 @@ A practical note. Romans rewards reading in large blocks. The argument has conne
 
 Romans is not a letter you can study in five-minute increments. The argument runs across chapters, and picking it up cold each day means re-reading the setup instead of following the thread. It needs a real block, three or four times a week, at a time when you are awake enough to track a long sentence.
 
-For many people the block exists and gets spent elsewhere. If your evening reading time keeps dissolving into a screen, [FaithLock](/) addresses that directly on iPhone: it blocks distracting apps through Apple's Screen Time technology, and when you reach for one it shows a verse from the complete BSB library of 31,000+ verses and asks a short question about it before the app opens. It turns an automatic reach into a decision you have to make on purpose. [Download FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209) if the obstacle to your study is attention rather than time.
+For many people the block exists and gets spent elsewhere. If your evening reading time keeps dissolving into a screen, [FaithLock](/) addresses that directly on iPhone: it blocks distracting apps through Apple's Screen Time technology, and when you reach for one it asks you to answer a short Bible verse quiz or pray before the app opens. It turns an automatic reach into a decision you have to make on purpose. [Download FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209) if the obstacle to your study is attention rather than time.
 
 ## Frequently Asked Questions
 

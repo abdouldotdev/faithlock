@@ -78,7 +78,7 @@ It fails in exactly one way, and it is worth naming before you buy: it depends e
 
 For some people the pattern is not intent but idleness: a reach for the phone with nothing in mind, and the rest follows. Filtering does not address that, because there was never a decision for the filter to intercept.
 
-[FaithLock](/) sits here, and only here. It is an iOS app that shields apps you choose using Apple's Family Controls API, and reopening one requires reading a Bible verse and answering a fill-in-the-blank question about it, drawn from the complete Berean Standard Bible library of 31,000 or more verses. It is worth being exact about what that is not: **it is not a content filter and it does not report to anyone.** If your problem is filtering, everything above is more relevant.
+[FaithLock](/) sits here, and only here. It is an iOS app that shields apps you choose using Apple's Family Controls API, and lets you reopen one with a fill-in-the-blank Bible verse quiz or a prayer, whichever you choose. It is worth being exact about what that is not: **it is not a content filter and it does not report to anyone.** If your problem is filtering, everything above is more relevant.
 
 <a href="https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209">Get FaithLock on the App Store</a>
 

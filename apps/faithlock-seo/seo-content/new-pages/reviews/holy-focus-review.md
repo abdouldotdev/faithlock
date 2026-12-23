@@ -180,7 +180,7 @@ Prayer apps like Echo or PrayerMate deliver daily prayers, but they rely on you 
 - **Bible Mode** — If you want active, physical engagement (scanning your real Bible) rather than on-screen reading
 - **Prayer Lock** — If you want mood-matched prayers that respond to how you're feeling in the moment
 - **Pray Screen Time** — If you want a free, no-frills prayer-based blocker (especially on Android)
-- **FaithLock** — If you want quiz-based Scripture engagement with scheduling and streak tracking
+- **FaithLock** — If you want to unlock apps with a Bible verse quiz or a prayer, with scheduling and streak tracking
 
 ---
 

@@ -100,7 +100,7 @@ Not an app, and that is the point. On iPhone, Screen Time's Content & Privacy Re
 
 Included here only to rule it out, since readers arriving from a search for porn blocker apps deserve a direct answer: **FaithLock does not belong on this list.** It is not a content filter and it does not report to an accountability partner.
 
-[FaithLock](/) is an iOS app that shields apps you choose using Apple's Family Controls API, and unlocking one requires reading a Bible verse and answering a question about it. It is aimed at habitual reaching rather than at filtering what a browser can load, so it sits alongside the tools above rather than replacing any of them, and it is iOS only.
+[FaithLock](/) is an iOS app that shields apps you choose using Apple's Family Controls API, and lets you reopen one with a fill-in-the-blank Bible verse quiz or a prayer, whichever you choose. It is aimed at habitual reaching rather than at filtering what a browser can load, so it sits alongside the tools above rather than replacing any of them, and it is iOS only.
 
 <a href="https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209">Get FaithLock on the App Store</a>
 

@@ -108,7 +108,7 @@ Brick's strength is also its constraint: there is an object, and it has to be so
 
 **Unpluq**, if you like the NFC tap but want a keychain tag rather than a standalone device. Be aware that an independent review calls it "not a hard lock," precisely because the tag normally travels with you. See [Brick vs Unpluq](/resources/brick-vs-unpluq).
 
-**FaithLock**, if the friction you want is a moment rather than an object. It blocks apps through Apple's Family Controls (Screen Time) API with no hardware to buy, carry, or lose, and getting back into a blocked app means reading a Bible verse and answering a question about it. It is iOS only, and it is a self-accountability tool rather than a parental control. If the reason you want a Brick is that you need something outside yourself to hold the line, and you would rather that something be Scripture than a plastic tile, it is worth a look.
+**FaithLock**, if the friction you want is a moment rather than an object. It blocks apps through Apple's Family Controls (Screen Time) API with no hardware to buy, carry, or lose, and getting back into a blocked app means answering a Bible verse quiz or praying. It is iOS only, and it is a self-accountability tool rather than a parental control. If the reason you want a Brick is that you need something outside yourself to hold the line, and you would rather that something be Scripture than a plastic tile, it is worth a look.
 
 [Download FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209)
 

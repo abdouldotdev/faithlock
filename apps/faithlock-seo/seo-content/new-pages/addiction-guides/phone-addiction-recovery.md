@@ -119,7 +119,7 @@ A reasonable target after six to eight weeks: pickups down meaningfully from bas
 
 Stages 2 and 4 are where an app helps. Stages 1 and 3 are you.
 
-[FaithLock](/) is an iOS app that shields the apps you choose using Apple's Family Controls API. To reopen one you read a Bible verse and answer a fill-in-the-blank question about it, drawn from the complete Berean Standard Bible library of 31,000 or more verses. For the maintenance stage specifically it also tracks Scripture and prayer streaks with badges, and includes a streak freeze so a single missed day does not wipe the record, which is the same principle as not resetting the counter. It supports scheduled lock times for morning devotion, work hours, and bedtime. There is a 3-day free trial.
+[FaithLock](/) is an iOS app that shields the apps you choose using Apple's Family Controls API. To reopen one, you choose how: answer a fill-in-the-blank quiz on a Bible verse, or pray with a guided audio or written prayer. For the maintenance stage specifically it also tracks Scripture and prayer streaks with badges, and includes a streak freeze so a single missed day does not wipe the record, which is the same principle as not resetting the counter. It supports scheduled lock times for morning devotion, work hours, and bedtime. It is free to download, with a paid Premium plan.
 
 Two limits: it is iOS only, and like every third-party blocker on that platform it can be turned off by the person who installed it. It is chosen friction, not a cage, which is the only kind that fits a recovery you are running yourself.
 

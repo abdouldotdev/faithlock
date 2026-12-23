@@ -120,7 +120,7 @@ If you want the passages laid out with something practical attached to each, see
 
 Reading a verse during quiet time is easy. Encountering one at 9pm with your thumb already moving is the harder and more useful moment.
 
-[FaithLock](/) is an iOS app that shields the apps you pick using Apple's Family Controls API. To open a blocked app you read a Bible verse and answer a fill-in-the-blank question about it, pulled from the complete Berean Standard Bible library of 31,000 or more verses. It tracks Scripture and prayer streaks, and offers a 3-day free trial. It is a self-discipline tool for the person who installs it, not a way to monitor anyone else, and there is no Android version.
+[FaithLock](/) is an iOS app that shields the apps you pick using Apple's Family Controls API. To open a blocked app, you choose how: answer a fill-in-the-blank quiz on a Bible verse, or pray with a guided audio or written prayer. It tracks Scripture and prayer streaks, and is free to download, with a paid Premium plan. It is a self-discipline tool for the person who installs it, not a way to monitor anyone else, and there is no Android version.
 
 <a href="https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209">Get FaithLock on the App Store</a>
 

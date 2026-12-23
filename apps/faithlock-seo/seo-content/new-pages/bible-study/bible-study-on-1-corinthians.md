@@ -143,7 +143,7 @@ An exercise for the whole month: mark every point where Paul appears to be quoti
 
 Chapter 15 is the argument that most rewards being read whole, and it takes about fifteen minutes. Chapters 12 through 14 need about the same. This is a letter of blocks, and blocks are what a fragmented evening cannot produce.
 
-If the fragmenting agent is a phone, [FaithLock](/) is built for that specific problem on iPhone: it blocks distracting apps through Apple's Screen Time technology, and when you reach for one it shows a verse from the complete BSB library of 31,000+ verses and asks a short question about it before the app opens. Paul spends three chapters on the difference between what you are allowed to do and what is good for you, which is roughly the question a blocked app asks. [Download FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209) if guarding a block of attention is what your study needs.
+If the fragmenting agent is a phone, [FaithLock](/) is built for that specific problem on iPhone: it blocks distracting apps through Apple's Screen Time technology, and when you reach for one it asks you to answer a short Bible verse quiz or pray before the app opens. Paul spends three chapters on the difference between what you are allowed to do and what is good for you, which is roughly the question a blocked app asks. [Download FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209) if guarding a block of attention is what your study needs.
 
 ## Frequently Asked Questions
 

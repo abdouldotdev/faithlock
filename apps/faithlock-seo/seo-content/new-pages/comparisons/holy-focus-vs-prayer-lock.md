@@ -82,7 +82,7 @@ Prayer Lock's mood-matched approach is arguably more accessible for prayer begin
 Holy Focus allows some content preferences. Prayer Lock's customization is limited to mood selection. Neither offers full control over the prayer library.
 
 **Is there an app that combines mood awareness with a large prayer library?**
-Not exactly. FaithLock takes a different approach with Bible verse quizzes and prayer reminders, which offers active engagement but through Scripture rather than curated prayers.
+Not exactly. FaithLock takes a different approach: you unlock with a Bible verse quiz or a guided audio or written prayer, and prayer reminders run through the day.
 
 ---
 *Sources: Holy Focus on App Store, Prayer Lock on App Store*

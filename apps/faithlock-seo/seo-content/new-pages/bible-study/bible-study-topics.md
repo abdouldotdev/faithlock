@@ -163,7 +163,7 @@ The honest note about all of these: the number of sittings is rarely what stops 
 
 Every study on this page assumes a block of quiet attention, and that has become the scarce resource. Not the material, not the time in aggregate, but forty consecutive minutes in which nothing interrupts you and you do not interrupt yourself.
 
-If the phone is what keeps taking it, [FaithLock](/) is an iOS app built for that specific problem. It blocks chosen apps during chosen windows using Apple's Screen Time technology, and when you reach for a blocked app it shows a verse from the Berean Standard Bible library and asks a short question about it before going further, which makes opening it a decision rather than a reflex. A protected evening block is often the missing piece rather than a better study guide.
+If the phone is what keeps taking it, [FaithLock](/) is an iOS app built for that specific problem. It blocks chosen apps during chosen windows using Apple's Screen Time technology, and when you reach for a blocked app it asks you to answer a short Bible verse quiz or pray before going further, which makes opening it a decision rather than a reflex. A protected evening block is often the missing piece rather than a better study guide.
 
 <p><a href="https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209">Get FaithLock on the App Store</a></p>
 

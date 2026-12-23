@@ -87,7 +87,7 @@ Both use Apple's Family Controls framework, so the underlying blocking strength 
 Bible Mode supports KJV and ESV for scanning. Most standard printed Bibles in those translations work, though scanning can be finicky in low light or with small-print editions.
 
 **Is there an app that combines physical Bible engagement with deep prayer content?**
-Not exactly, but FaithLock offers Bible verse engagement through quizzes combined with prayer reminders, which bridges some of the gap between these two approaches.
+Not exactly, but FaithLock lets you unlock apps with a Bible verse quiz or a guided prayer, and adds prayer reminders, which bridges some of the gap between these two approaches.
 
 ---
 *Sources: Bible Mode on App Store, Holy Focus on App Store*

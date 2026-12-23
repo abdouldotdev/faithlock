@@ -102,7 +102,7 @@ More on that in [Bible verses for phone addiction](/resources/bible-verses-phone
 
 An app is part of the environmental layer, not the treatment layer. It cannot assess you and it cannot treat depression.
 
-[FaithLock](/) is an iOS app that shields the apps you choose using Apple's Family Controls API. To reopen one you read a Bible verse and answer a fill-in-the-blank question about it, drawn from the complete Berean Standard Bible library of 31,000 or more verses. It tracks Scripture and prayer streaks, includes guided audio prayers, written prayer journaling, and verse memorization, and offers a 3-day free trial. It is a self-discipline tool for the person who installs it, and there is no Android version.
+[FaithLock](/) is an iOS app that shields the apps you choose using Apple's Family Controls API. To reopen one, you choose how: answer a fill-in-the-blank quiz on a Bible verse, or pray with a guided audio or written prayer. It tracks Scripture and prayer streaks, includes guided audio prayers, written prayer journaling, and verse memorization, and is free to download, with a paid Premium plan. It is a self-discipline tool for the person who installs it, and there is no Android version.
 
 <a href="https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209">Get FaithLock on the App Store</a>
 

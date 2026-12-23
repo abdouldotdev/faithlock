@@ -94,7 +94,7 @@ From App Store reviews and Trustpilot, not from speculation:
 
 **Opal** is the stronger single-device iPhone tool, with a Deep Focus mode that cannot be cancelled once started and much deeper reporting. It costs more, with Pro at $99.99 per year per an independent review published March 2026, checked 2026-08-15, and its free plan excludes Deep Focus. See [Freedom vs Opal](/resources/freedom-vs-opal).
 
-**FaithLock** takes the opposite approach to Freedom's breadth. It covers one platform, iOS, through Apple's Family Controls (Screen Time) API, and puts its effort into the moment you hit a blocked app: a Bible verse from the complete BSB library of 31,000+ verses, and a question about what you just read. Scheduled lock times cover morning devotion, work hours, and bedtime. There is no desktop version and no Android version, so it will not replace Freedom if the laptop is your real problem. If your phone is the whole problem and a countdown timer has never held you, it is a different kind of friction worth trying.
+**FaithLock** takes the opposite approach to Freedom's breadth. It covers one platform, iOS, through Apple's Family Controls (Screen Time) API, and puts its effort into the moment you hit a blocked app: a short Bible verse quiz or a prayer, whichever you choose. Scheduled lock times cover morning devotion, work hours, and bedtime. There is no desktop version and no Android version, so it will not replace Freedom if the laptop is your real problem. If your phone is the whole problem and a countdown timer has never held you, it is a different kind of friction worth trying.
 
 [Download FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209)
 
