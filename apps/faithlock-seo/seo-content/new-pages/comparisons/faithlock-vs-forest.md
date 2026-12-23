@@ -12,7 +12,7 @@ meta_description: "FaithLock uses Bible verse quizzes to manage screen time. For
 
 ## FaithLock in 30 Seconds
 
-FaithLock blocks distracting apps and requires Bible verse engagement to unlock them. The quiz-based system draws from 31,000+ verses in the Berean Standard Bible. A 30-day spiritual covenant adds accountability, while scheduled lock times and prayer reminders structure your day. It's designed for Christians who want their phone habits to become spiritual practice. available on iPhone and iPad, free download available, premium at pricing not stated in the verified sources.
+FaithLock blocks distracting apps and asks for a Bible verse quiz or a prayer to unlock them. A 30-day spiritual covenant adds accountability, while scheduled lock times and prayer reminders structure your day. It's designed for Christians who want their phone habits to become spiritual practice. It's available on iPhone and iPad and free to download. Premium is $6.99/week or $39.99/year in the US App Store.
 
 ## Forest in 30 Seconds
 
@@ -30,7 +30,7 @@ Forest gamifies focus time. Start a session, and a virtual tree begins growing. 
 | Real-world impact | Spiritual growth | Real trees planted |
 | Platforms | iOS only | iOS, Android, Chrome |
 | One-time purchase | No | Yes (~$3.99 iOS) |
-| Subscription | pricing not stated in the verified sources | Optional pro features |
+| Subscription | $6.99/week or $39.99/year | Optional pro features |
 | User base | Growing | 50M+ users |
 
 ## Key Differences
@@ -39,10 +39,10 @@ Forest gamifies focus time. Start a session, and a virtual tree begins growing. 
 FaithLock's reward is spiritual — you engage with God's Word as part of managing your phone. Forest's reward is visual and environmental — you grow trees on screen and fund real tree planting in the world. Both give you something positive during the restriction, but they tap into completely different motivations.
 
 ### Blocking Model
-FaithLock blocks specific apps and requires a quiz to unlock them. Forest blocks everything during a timed session — you start a 25-minute focus session, and any phone use kills your tree. These are different use cases. FaithLock is always-on protection against specific distracting apps. Forest is session-based focus for work or study periods.
+FaithLock blocks specific apps and requires a quiz or a prayer to unlock them. Forest blocks everything during a timed session — you start a 25-minute focus session, and any phone use kills your tree. These are different use cases. FaithLock is always-on protection against specific distracting apps. Forest is session-based focus for work or study periods.
 
 ### Cost Structure
-Forest's iOS app is a one-time ~$3.99 purchase. FaithLock is subscription-based at pricing not stated in the verified sources. For sheer cost-effectiveness, Forest wins. But they serve different purposes, so direct price comparison is slightly misleading.
+Forest's iOS app is a one-time ~$3.99 purchase. FaithLock is subscription-based at $6.99/week or $39.99/year. For sheer cost-effectiveness, Forest wins. But they serve different purposes, so direct price comparison is slightly misleading.
 
 ### Cross-Platform Availability
 Forest works everywhere — iOS, Android, Chrome. FaithLock is available on iPhone and iPad. If you switch between devices or are on Android, Forest covers more ground.
@@ -51,7 +51,7 @@ Forest works everywhere — iOS, Android, Chrome. FaithLock is available on iPho
 
 | | FaithLock | Forest |
 |--|----------|--------|
-| iOS | pricing not stated in the verified sources (free tier available) | ~$3.99 one-time |
+| iOS | $6.99/week or $39.99/year (free to download) | ~$3.99 one-time |
 | Android | Not available | Free with ads |
 | Chrome | Not available | Extension available |
 

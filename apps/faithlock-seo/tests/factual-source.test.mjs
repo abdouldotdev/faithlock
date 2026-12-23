@@ -39,7 +39,7 @@ test('shared product data matches the verified App Store identity and platform',
   assert.match(data, /Appbiz Studio, LLC/)
   assert.match(data, /available: \['iPhone', 'iPad'\]/)
   assert.match(data, /minVersion: 'iOS 13\.0\+/)
-  assert.match(data, /displayedPrices: \[\] as const/)
+  assert.match(data, /displayedPrices: \['\$6\.99\/week', '\$39\.99\/year'\] as const/)
   assert.doesNotMatch(data, /\$4\.99\/week|\$24\.99\/year|iOS 16\+|Android coming soon/)
 })
 

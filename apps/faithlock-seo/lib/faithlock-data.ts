@@ -4,7 +4,7 @@
  * ALL app data used across the SEO site lives here.
  * Update this file when real metrics change.
  *
- * Last updated: 2026-01-31
+ * Last updated: 2026-12-23
  *
  * RULES:
  * - Never fabricate user counts, reviews, or ratings
@@ -16,8 +16,9 @@
 // ─── PRICING ────────────────────────────────────────────────
 export const PRICING = {
   model: 'free download with in-app purchases' as const,
-  displayedPrices: [] as const,
-  periodsVerified: false as const,
+  // US App Store amounts; billing periods confirmed by the owner on 2026-12-23.
+  displayedPrices: ['$6.99/week', '$39.99/year'] as const,
+  periodsVerified: true as const,
 } as const
 
 // ─── PLATFORM ───────────────────────────────────────────────
@@ -192,11 +193,11 @@ export function displayMetric(
 // ─── COMPARISON DATA (FaithLock's real features for /compare) ──
 export const FAITHLOCK_COMPARISON = {
   name: 'FaithLock',
-  price: 'In-app purchases shown in the App Store listing',
-  pricingModel: 'Free download with in-app purchases; billing periods are not stated in the registry',
+  price: `Premium ${PRICING.displayedPrices.join(' or ')}`,
+  pricingModel: `Free to download; Premium ${PRICING.displayedPrices.join(' or ')}`,
   platforms: PLATFORM.available,
   features: {
-    bibleQuiz: false, // We do verse reading, not quiz
+    bibleQuiz: true, // One of the two unlock methods (quiz or prayer)
     bibleVerseUnlock: true, // Our core feature
     screenTimeTracking: true,
     appBlocking: true,

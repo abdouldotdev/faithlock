@@ -1,5 +1,6 @@
 import { createClient } from 'contentful'
 import { getAllLocalGlossaryEntries, getLocalGlossaryEntryBySlug } from './local-content'
+import { correctFeature, correctFormerPrices } from './cms-corrections'
 
 // Local markdown in seo-content/new-pages is now the source of truth for /resources
 // content. Contentful is kept only as a fallback for entries that haven't been
@@ -38,6 +39,11 @@ async function safeGetEntries(query: Record<string, unknown>) {
     return []
   }
 }
+
+const correctGlossaryEntry = (entry: GlossaryEntry): GlossaryEntry => ({
+  ...entry,
+  fields: correctFormerPrices(entry.fields),
+})
 
 type GlossaryEntry = {
   sys: { id: string; createdAt: string; updatedAt: string }
@@ -83,7 +89,7 @@ export async function getAllGlossaryTerms(): Promise<GlossaryEntry[]> {
         limit,
         skip,
       })) as GlossaryEntry[]
-      contentfulItems.push(...items)
+      contentfulItems.push(...items.map(correctGlossaryEntry))
       if (items.length < limit) break
       skip += limit
     }
@@ -114,7 +120,7 @@ export async function getGlossaryTermBySlug(slug: string): Promise<GlossaryEntry
     'fields.slug': slug,
     limit: 1,
   })) as GlossaryEntry[]
-  return items[0] || null
+  return items[0] ? correctGlossaryEntry(items[0]) : null
 }
 
 export async function getGlossaryTermsByCategory(category: string): Promise<GlossaryEntry[]> {
@@ -132,16 +138,20 @@ export async function getGlossaryTermsByCategory(category: string): Promise<Glos
   const contentfulOnly = items.filter(
     (item) => !localSlugs.has((item.fields as { slug?: string })?.slug || '')
   )
-  return [...(localEntries as unknown as GlossaryEntry[]), ...contentfulOnly]
+  return [
+    ...(localEntries as unknown as GlossaryEntry[]),
+    ...contentfulOnly.map(correctGlossaryEntry),
+  ]
 }
 
 // ─── Features (Feature Pages) ───
 
 export async function getAllFeatures() {
-  return safeGetEntries({
+  const items = await safeGetEntries({
     content_type: 'feature',
     order: ['fields.name'],
   })
+  return items.map(correctFeature)
 }
 
 export async function getFeatureBySlug(slug: string) {
@@ -150,7 +160,7 @@ export async function getFeatureBySlug(slug: string) {
     'fields.slug': slug,
     limit: 1,
   })
-  return items[0] || null
+  return items[0] ? correctFeature(items[0]) : null
 }
 
 // ─── Utility: Get all content for sitemap ───

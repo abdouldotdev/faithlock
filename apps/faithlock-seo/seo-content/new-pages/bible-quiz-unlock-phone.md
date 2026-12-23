@@ -2,12 +2,10 @@
 slug: bible-quiz-unlock-phone
 title: Unlock Your Phone with Bible Verses | FaithLock App Feature
 meta_title: Unlock Your Phone with Bible Verses | FaithLock App Feature
-meta_description: FaithLock blocks distracting apps and unlocks them when you read a Bible verse. Turn every phone pickup into a moment with God. Download free on iOS.
+meta_description: FaithLock blocks distracting apps and unlocks them after a Bible verse quiz or a prayer. Turn every phone pickup into a moment with God. Download free on iOS.
 primary_keyword: bible quiz unlock phone
 category: solutions
 ---
-
-# Unlock Your Phone with Bible Verses | FaithLock App Feature
 
 ## Hero Section: Your Phone Is an Altar
 
@@ -29,13 +27,13 @@ The mechanism is elegant because discipline doesn't need to be complicated:
 
 Open FaithLock and select which apps you want to block—Instagram, TikTok, YouTube, games, email, whatever drains your focus. You decide. You control. There's no shame in naming your triggers.
 
-**Step 2: Bible Verse Appears (Not a Barrier)**
+**Step 2: Choose How to Unlock (Not a Barrier)**
 
-You tap the app. Instead of access, a Bible verse appears on your screen. Not random—curated, concise, meaningful. You have roughly 30 seconds to encounter God's Word. It's long enough to read and reflect. Short enough to feel natural, not punitive.
+You tap the app. Instead of access, FaithLock asks how you'd like to unlock: a Bible verse quiz, or a prayer. You can choose each time, or save your choice and change it later in your profile.
 
-**Step 3: Read and Unlock**
+**Step 3: Answer or Pray, Then Unlock**
 
-Read the verse. Let it land. FaithLock doesn't quiz you or demand proof—it trusts your encounter with Scripture. Once you've taken that moment, the app unlocks. You've created a sacred pause. Now you choose what happens next.
+With the quiz, you read a verse, reflect on it, and fill in the missing word. With prayer, you listen to a guided audio prayer or read a written one at your pace. Once you've taken that moment, the app unlocks. You've created a sacred pause. Now you choose what happens next.
 
 **Why This Works:** The genius isn't in the block—it's in the *replacement*. Instead of white-knuckling your way through restriction, you're redirecting your impulse toward something true. Instead of deprivation, you get abundance. Instead of saying "don't scroll," you're saying "taste and see."
 
@@ -132,7 +130,7 @@ You're ready to stop letting your phone control your day. FaithLock is waiting.
 **Download FaithLock on iOS today:**
 
 1. Visit the App Store and search "FaithLock"
-2. Choose your plan (Start free, or unlock unlimited with pricing not stated in the verified sources or pricing not stated in the verified sources)
+2. Choose your plan (FaithLock is free to download; Premium is $6.99/week or $39.99/year in the US App Store)
 3. Select the apps that pull you away from focus
 4. Begin encountering Scripture with every tap
 

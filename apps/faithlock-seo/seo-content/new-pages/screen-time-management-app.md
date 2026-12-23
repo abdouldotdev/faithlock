@@ -194,7 +194,7 @@ Forest, from SEEKRTECH, is a gamified focus timer. Start a session and a virtual
 | Opal | Free tier; Pro $99.99/yr | Deepest in category | Recurring, calendar-linked | Strong with Deep Focus, opt-in anti-tamper |
 | Jomo | $5.99/mo, $29.99/yr, $99.99 lifetime | On-device analytics | Strongest per dollar | Strong Strict Mode with anti-uninstall |
 | Freedom | $8.99/mo, $3.33/mo annual, $99.50 lifetime | Cross-device history | Synced across devices | Locked Mode, needs a Screen Time passcode |
-| FaithLock | Subscription with a trial terms are not stated in the verified sources | Streaks and badges | Devotion, work, bedtime blocks | Screen Time API, unlock via Bible verse and prayer |
+| FaithLock | Subscription, $6.99/week or $39.99/year | Streaks and badges | Devotion, work, bedtime blocks | Screen Time API, unlock via Bible verse and prayer |
 | ScreenZen | Free with donations | Activity and streaks | Per-app daily limits | Escalating delays, bypassable per reviewers |
 | Clearspace | $6.99/mo, $44.99/yr | Accuracy questioned by reviewers | Editable budgets | Pause screens, Strict Mode |
 | Forest | Free with IAP $0.99 to $35.99 | Focus stats and history | Session-based | Honesty-based unless Deep Focus is on |

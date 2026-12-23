@@ -122,7 +122,7 @@ The $59.99 lifetime option is worth noting — most competitors charge monthly o
 
 | Feature | Bible Mode | Holy Focus | FaithLock |
 |---------|-----------|------------|-----------|
-| **Price** | Free (IAP $4.99-$59.99) | ~$6.49/month | Free/pricing not stated in the verified sources |
+| **Price** | Free (IAP $4.99-$59.99) | ~$6.49/month | Free download; $39.99/year |
 | **Platforms** | iOS | iOS | iOS |
 | **Unlock Method** | Physical Bible scan | Prayer + verse display | Bible verse + quiz |
 | **Active Engagement** | Scanning (physical) | Passive reading | Quiz-based |

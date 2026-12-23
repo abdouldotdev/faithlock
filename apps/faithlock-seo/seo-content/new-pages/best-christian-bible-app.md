@@ -145,7 +145,7 @@ FaithLock isn't a Bible reading app, and we're not going to pretend it is. If yo
 
 What FaithLock actually does is block distracting apps on iPhone using Apple's Family Controls (Screen Time) API, then requires you to read a Bible verse from the complete BSB (Berean Standard Bible) library of 31,000+ verses and correctly answer a quiz question about it before unlocking. It also shows a verse of the day on a home screen widget and sends prayer reminders throughout the day.
 
-The honest use case: pair FaithLock with a real Bible reading app. YouVersion or Bible Gateway gives you the depth; FaithLock forces actual engagement with a verse at the exact moment you're reaching for a distracting app instead of your Bible. It's available on iPhone and iPad, and Premium runs pricing not stated in the verified sources or pricing not stated in the verified sources.
+The honest use case: pair FaithLock with a real Bible reading app. YouVersion or Bible Gateway gives you the depth; FaithLock forces actual engagement with a verse at the exact moment you're reaching for a distracting app instead of your Bible. It's available on iPhone and iPad, and Premium runs $6.99/week or $39.99/year.
 
 [Download on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209)
 

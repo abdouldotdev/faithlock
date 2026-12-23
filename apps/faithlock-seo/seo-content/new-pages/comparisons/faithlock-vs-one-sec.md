@@ -15,7 +15,7 @@ Neither approach proves an installation, subscription, or revenue outcome. They 
 
 ## FaithLock in 30 Seconds
 
-FaithLock is an iOS app that uses Apple's Family Controls (Screen Time) API to shield distracting apps. When you try to open a blocked app, the unlock flow shows a Bible verse and asks a quiz question about it. FaithLock also supports scheduled lock times and prayer reminders. It requires iOS 13.0 or later and offers a trial terms are not stated in the verified sources; current subscription amounts are not stated here because the App Store listing does not provide a stable period for every displayed amount.
+FaithLock is an iOS app that uses Apple's Family Controls (Screen Time) API to shield distracting apps. When you try to open a blocked app, the unlock flow shows a Bible verse and asks a quiz question about it. FaithLock also supports scheduled lock times and prayer reminders. You can also choose a guided prayer instead of the quiz. It requires iOS 13.0 or later and is free to download, with Premium at $6.99/week or $39.99/year in the US App Store.
 
 ## one sec in 30 Seconds
 
@@ -32,7 +32,7 @@ The official one sec site reports 57% fewer app openings on average and links to
 | Optional stronger control | Apple Family Controls app shields and schedules | Official site documents blocking mode and scheduled blocks |
 | Platforms verified in official sources | iOS | iOS, Android, and desktop browser extension |
 | Evidence claim | Product behavior is documented in FaithLock's code and App Store listing | Official one sec site reports 57% fewer app openings on average and cites peer-reviewed research |
-| Pricing | Not stated here; App Store offers a 3-day free trial | Not stated here; current offers vary by platform and listing |
+| Pricing | Free to download; Premium $6.99/week or $39.99/year | Not stated here; current offers vary by platform and listing |
 
 ## Key Differences
 
