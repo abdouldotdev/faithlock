@@ -23,7 +23,7 @@ function toComparable(text: string): string {
     .replace(/&(?:#x?[0-9a-f]+|[a-z]+);/gi, '') // HTML entities
     .toLowerCase()
     .replace(/['’]/g, '')
-    .replace(/[^\p{L}\p{N}]+/gu, ' ')
+    .replace(/[^a-z0-9]+/g, ' ')
     .trim()
 }
 
