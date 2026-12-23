@@ -77,3 +77,11 @@ export function toMetaDescription(
   const body = lastSpace > max * 0.6 ? cut.slice(0, lastSpace) : cut
   return `${body.replace(/[\s,;:.!?—–-]+$/, '')}…`
 }
+
+/**
+ * Drop a "| FaithLock" typed into a CMS title: app/layout.tsx already adds it,
+ * so Production served "... | FaithLock | FaithLock".
+ */
+export function withoutSiteSuffix(title: string | undefined): string | undefined {
+  return title?.replace(/(?:\s*\|\s*FaithLock)+$/, '')
+}

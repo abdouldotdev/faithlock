@@ -118,11 +118,27 @@ By day 6, the fast stops feeling like deprivation. It feels like freedom. You're
 
 ---
 
-## The 21-Day Digital Fast (Advanced)
+## The 21-Day Digital Fast (January Church Fasts and Lent)
 
-This is a serious commitment, often done during Lent (40 days total, but digital-specific for 21). Only attempt this if you've completed a 3-day or 7-day fast successfully.
+This is a serious commitment. Only attempt it if you've completed a 3-day or 7-day fast successfully.
 
-**Structure:**
+### Joining your church's 21 days of prayer and fasting in January
+
+Many churches open the year with 21 days of prayer and fasting. In 2027, for example, Foursquare churches worldwide fast together [from January 4 to 24](https://www.foursquare.org/events/21-days-of-prayer/). The number echoes Daniel, who prayed and went without choice food, meat, and wine for three weeks (Daniel 10:2-3).
+
+You don't have to give up food to take part. Church of the Highlands, which encourages a 21-day fast every January, suggests a ["soul fast"](https://21days.churchofthehighlands.com/fasting), such as staying off social media or television, for people who can't fast from food for health reasons or who sense that part of their life is out of balance. A digital fast fits that description, on its own or alongside a food fast.
+
+If your church is fasting this January:
+
+- **Match the dates.** Start and end with your church, so you're not fasting alone.
+- **Choose what you're giving up before day 1.** Social media, streaming, and news are a good place to start. Write them down.
+- **Keep one door open.** If your church shares its daily prayer guide or livestream online, decide when you'll open it, then close the phone again. Better still, print the guide.
+- **Give the time a name.** Use the minutes you would have scrolled for the prayer focus of the day.
+
+The same three weeks also work inside Lent, as a digital fast within the 40 days.
+
+### The three-week plan
+
 - Week 1: Full digital fast (same as 7-day plan)
 - Week 2: Reintroduce work-only digital use (email, calendar, calls). No social media, no news, no entertainment.
 - Week 3: Evaluate each app one by one. Reintroduce only what passes this test: "Does this bring me closer to God, closer to people I love, or help me do my work?"
@@ -132,7 +148,7 @@ This is a serious commitment, often done during Lent (40 days total, but digital
 - Days 8-14: Sermon on the Mount (Matthew 5-7, reading one chapter per two days)
 - Days 15-21: Philippians (all 4 chapters, reading slowly)
 
-This plan draws from the traditional Daniel Fast structure adapted for digital media.
+The three-week length follows the Daniel Fast, adapted here for digital media.
 
 ---
 
@@ -192,7 +208,7 @@ Yes, if you can. The more screens you remove, the more powerful the fast. Netfli
 That anxiety is information. It tells you how dependent you've become. Sit with it. Pray through it. If it becomes severe or panic-like, it's okay to end the fast early, but talk to someone about what you experienced.
 
 **Is there a best time of year to do a digital fast?**
-Lent (40 days before Easter) is traditional for fasting. Advent (4 weeks before Christmas) works well too. But any time works. Some people do a monthly 24-hour digital fast on the first Saturday.
+January is a natural start, because many churches hold 21 days of prayer and fasting then. Lent (the 40 days before Easter, not counting Sundays) is traditional for fasting. Advent (4 weeks before Christmas) works well too. But any time works. Some people do a monthly 24-hour digital fast on the first Saturday.
 
 **How do I not go right back to old habits after?**
 The re-entry is the hardest part. Before you end the fast, write three rules you'll keep: a morning boundary, a bedtime boundary, and one app limit. Put them somewhere visible.
