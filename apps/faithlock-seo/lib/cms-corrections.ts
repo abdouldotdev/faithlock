@@ -7,25 +7,26 @@
  * are applied here. Delete a correction once its entry is fixed at the source.
  */
 
-// Former prices. No other app on the site uses these amount/period pairs.
-const FORMER_PRICES: ReadonlyArray<readonly [string, string]> = [
+// No other app on the site uses these amount/period pairs, nor this sentence.
+const FORMER_FACTS: ReadonlyArray<readonly [string, string]> = [
   ['$4.99/week', '$6.99/week'],
   ['$24.99/year', '$39.99/year'],
+  ['requires you to read a Bible verse', 'asks you to answer a Bible verse quiz or pray'],
 ]
 
-/** Replaces the former prices in every string of a value, rich text included. */
-export function correctFormerPrices<T>(value: T): T {
+/** Replaces the former facts in every string of a value, rich text included. */
+export function correctFormerFacts<T>(value: T): T {
   if (typeof value === 'string') {
-    return FORMER_PRICES.reduce(
+    return FORMER_FACTS.reduce(
       (text, [former, current]) => text.split(former).join(current),
       value as string
     ) as unknown as T
   }
-  if (Array.isArray(value)) return value.map((item) => correctFormerPrices(item)) as unknown as T
+  if (Array.isArray(value)) return value.map((item) => correctFormerFacts(item)) as unknown as T
   // Plain objects only: leave dates and SDK class instances untouched.
   if (value && Object.getPrototypeOf(value) === Object.prototype) {
     return Object.fromEntries(
-      Object.entries(value).map(([key, item]) => [key, correctFormerPrices(item)])
+      Object.entries(value).map(([key, item]) => [key, correctFormerFacts(item)])
     ) as T
   }
   return value

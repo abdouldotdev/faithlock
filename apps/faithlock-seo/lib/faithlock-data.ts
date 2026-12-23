@@ -212,7 +212,7 @@ export const FAITHLOCK_COMPARISON = {
 
 // ─── COMPARISON PROS/CONS (used in ComparisonTemplate) ──────
 export const FAITHLOCK_PROS = [
-  'Bible verse unlocking ensures genuine Scripture engagement',
+  'Unlock with a Bible verse quiz or a prayer, as you choose',
   '30-day spiritual covenant for building consistent habits',
   'Streak tracking and insights dashboard',
   'Scheduled lock times for daily routines',
@@ -221,9 +221,9 @@ export const FAITHLOCK_PROS = [
 ] as const
 
 export const FAITHLOCK_CONS = [
-  'Available on iPhone and iPad',
+  'iPhone and iPad only, no Android version',
   'Newer app (less brand awareness)',
-  'Requires iOS 13.0+ according to the verified listing',
+  'Requires iOS 13.0 or later',
 ] as const
 
 // ─── BIBLE VERSES (used across the site for decoration) ─────

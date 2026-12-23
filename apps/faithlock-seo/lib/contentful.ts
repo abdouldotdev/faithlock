@@ -1,6 +1,9 @@
 import { createClient } from 'contentful'
 import { getAllLocalGlossaryEntries, getLocalGlossaryEntryBySlug } from './local-content'
-import { correctFeature, correctFormerPrices } from './cms-corrections'
+import { correctFeature, correctFormerFacts } from './cms-corrections'
+import { getCompetitorDisplayName } from './compare-metadata'
+import { getCompareSlug, uniqueCompetitors } from './competitor-list'
+import { Competitor } from './types'
 
 // Local markdown in seo-content/new-pages is now the source of truth for /resources
 // content. Contentful is kept only as a fallback for entries that haven't been
@@ -42,7 +45,7 @@ async function safeGetEntries(query: Record<string, unknown>) {
 
 const correctGlossaryEntry = (entry: GlossaryEntry): GlossaryEntry => ({
   ...entry,
-  fields: correctFormerPrices(entry.fields),
+  fields: correctFormerFacts(entry.fields),
 })
 
 type GlossaryEntry = {
@@ -53,10 +56,11 @@ type GlossaryEntry = {
 // ─── Competitors (Comparison Pages) ───
 
 export async function getAllCompetitors() {
-  return safeGetEntries({
+  const items = await safeGetEntries({
     content_type: 'competitor',
     order: ['-fields.downloads'],
   })
+  return uniqueCompetitors(items)
 }
 
 export async function getCompetitorBySlug(slug: string) {
@@ -199,11 +203,10 @@ export async function getAllContentForFooter() {
 
   return {
     competitors: competitors.map((c) => {
-      const f = c.fields as Record<string, unknown>
-      const slug = f.slug as string
+      const slug = c.fields.slug as string
       return {
-        slug: slug.startsWith('faithlock-vs-') ? slug : `faithlock-vs-${slug}`,
-        name: f.name as string,
+        slug: getCompareSlug(slug),
+        name: getCompetitorDisplayName(c.fields as unknown as Competitor, slug),
       }
     }),
     glossaryTerms: glossaryTerms.map((t) => {

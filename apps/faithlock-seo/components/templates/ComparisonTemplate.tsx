@@ -9,6 +9,7 @@ import TemplateTracker from '@/components/templates/TemplateTracker'
 import TableOfContents from '@/components/seo/TableOfContents'
 import ReadingTime from '@/components/seo/ReadingTime'
 import BreadcrumbSchema from '@/components/seo/BreadcrumbSchema'
+import { hasFeatureData, withoutPlaceholder } from '@/lib/competitor-list'
 
 interface ComparisonTemplateProps {
   competitor: Competitor
@@ -26,8 +27,13 @@ export default function ComparisonTemplate({
   updatedAt,
   otherCompetitors,
 }: ComparisonTemplateProps) {
+  const hasCompetitorFeatures = hasFeatureData(competitor.features)
+  const pros = competitor.pros || []
+  const cons = competitor.cons || []
+  const competitorPrice = withoutPlaceholder(competitor.price)
+
   const tocItems = [
-    { id: 'comparison', text: 'Feature Comparison' },
+    { id: 'comparison', text: hasCompetitorFeatures ? 'Feature Comparison' : 'What FaithLock Offers' },
     { id: 'analysis', text: 'Detailed Analysis' },
     { id: 'pricing', text: 'Pricing' },
     { id: 'results', text: 'Effectiveness & Results' },
@@ -36,7 +42,7 @@ export default function ComparisonTemplate({
   ]
 
   // Estimate word count for reading time
-  const wordCount = 1200 + (competitor.pros?.length || 0) * 15 + (competitor.cons?.length || 0) * 15
+  const wordCount = 1200 + pros.length * 15 + cons.length * 15
 
   return (
     <article className="cozy-page">
@@ -85,7 +91,7 @@ export default function ComparisonTemplate({
         {/* Comparison Table */}
         <section id="comparison" className="mb-16 md:mb-20">
           <h2 className="text-2xl md:text-3xl font-bold mb-8 text-cozy-ink">
-            Feature-by-Feature Comparison
+            {hasCompetitorFeatures ? 'Feature-by-Feature Comparison' : 'What FaithLock Offers'}
           </h2>
           <ComparisonTable
             faithlock={{
@@ -100,7 +106,7 @@ export default function ComparisonTemplate({
                 progressAnalytics: 'Advanced',
                 customScheduling: true,
                 bibleVerseLibrary: `Complete Bible`,
-                accountabilityPartner: true,
+                accountabilityPartner: FAITHLOCK_COMPARISON.features.accountabilityPartner,
               },
               price: FAITHLOCK_COMPARISON.pricingModel,
               platforms: [...FAITHLOCK_COMPARISON.platforms],
@@ -154,38 +160,44 @@ export default function ComparisonTemplate({
             </div>
 
             {/* Competitor */}
-            <div className="cozy-card p-6 md:p-8">
-              <div className="flex items-center gap-3 mb-6">
-                <div className="w-10 h-10 bg-cozy-surface-muted rounded-xl flex items-center justify-center">
-                  <span className="text-cozy-ink-muted text-lg font-bold">{competitor.name[0]}</span>
+            {(pros.length > 0 || cons.length > 0) && (
+              <div className="cozy-card p-6 md:p-8">
+                <div className="flex items-center gap-3 mb-6">
+                  <div className="w-10 h-10 bg-cozy-surface-muted rounded-xl flex items-center justify-center">
+                    <span className="text-cozy-ink-muted text-lg font-bold">{competitor.name[0]}</span>
+                  </div>
+                  <h3 className="text-xl font-bold text-cozy-ink/70">{competitor.name}</h3>
                 </div>
-                <h3 className="text-xl font-bold text-cozy-ink/70">{competitor.name}</h3>
+                {pros.length > 0 && (
+                  <div className="mb-6">
+                    <h4 className="text-sm font-semibold text-cozy-sage uppercase tracking-wide mb-3">Pros</h4>
+                    <ul className="space-y-2">
+                      {pros.map((pro, i) => (
+                        <li key={i} className="flex items-start gap-2.5 text-sm text-cozy-ink/85">
+                          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" className="text-cozy-sage flex-shrink-0 mt-0.5" strokeLinecap="round" strokeLinejoin="round">
+                            <polyline points="20 6 9 17 4 12" />
+                          </svg>
+                          {pro}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+                {cons.length > 0 && (
+                  <div>
+                    <h4 className="text-sm font-semibold text-red-500 uppercase tracking-wide mb-3">Cons</h4>
+                    <ul className="space-y-2">
+                      {cons.map((con, i) => (
+                        <li key={i} className="flex items-start gap-2.5 text-sm text-cozy-ink-muted">
+                          <span className="w-1.5 h-1.5 bg-cozy-border rounded-full flex-shrink-0 mt-2" />
+                          {con}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
               </div>
-              <div className="mb-6">
-                <h4 className="text-sm font-semibold text-cozy-sage uppercase tracking-wide mb-3">Pros</h4>
-                <ul className="space-y-2">
-                  {(competitor.pros || []).map((pro, i) => (
-                    <li key={i} className="flex items-start gap-2.5 text-sm text-cozy-ink/85">
-                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" className="text-cozy-sage flex-shrink-0 mt-0.5" strokeLinecap="round" strokeLinejoin="round">
-                        <polyline points="20 6 9 17 4 12" />
-                      </svg>
-                      {pro}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-              <div>
-                <h4 className="text-sm font-semibold text-red-500 uppercase tracking-wide mb-3">Cons</h4>
-                <ul className="space-y-2">
-                  {(competitor.cons || []).map((con, i) => (
-                    <li key={i} className="flex items-start gap-2.5 text-sm text-cozy-ink-muted">
-                      <span className="w-1.5 h-1.5 bg-cozy-border rounded-full flex-shrink-0 mt-2" />
-                      {con}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
+            )}
           </div>
         </section>
 
@@ -202,10 +214,12 @@ export default function ComparisonTemplate({
                 {FAITHLOCK_COMPARISON.pricingModel}
               </p>
             </div>
-            <div className="cozy-card p-6">
-              <h3 className="font-bold text-cozy-ink/70 mb-3">{competitor.name}</h3>
-              <p className="text-3xl font-bold text-cozy-ink mb-1">{competitor.price}</p>
-            </div>
+            {competitorPrice && (
+              <div className="cozy-card p-6">
+                <h3 className="font-bold text-cozy-ink/70 mb-3">{competitor.name}</h3>
+                <p className="text-3xl font-bold text-cozy-ink mb-1">{competitorPrice}</p>
+              </div>
+            )}
           </div>
         </section>
 

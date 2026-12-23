@@ -36,13 +36,7 @@ export default async function LandingFooter() {
     .map(slug => content.glossaryTerms.find(t => t.slug === slug))
     .filter(Boolean) as { slug: string; term: string; category: string }[]
 
-  const topComparisons = content.competitors.slice(0, 8).map(comp => ({
-    ...comp,
-    displayName: comp.name
-      .replace(/^faithlock-vs-/i, '')
-      .replace(/-/g, ' ')
-      .replace(/\b\w/g, c => c.toUpperCase()),
-  }))
+  const topComparisons = content.competitors.slice(0, 8)
 
   return (
     <footer className="bg-cozy-cream border-t-[2.5px] border-cozy-ink">
@@ -166,7 +160,7 @@ export default async function LandingFooter() {
                 {topComparisons.map((comp) => (
                   <li key={comp.slug}>
                     <a href={`/compare/${comp.slug}`} className="text-cozy-ink-muted hover:text-cozy-primary transition-colors leading-snug block">
-                      FaithLock vs {comp.displayName}
+                      FaithLock vs {comp.name}
                     </a>
                   </li>
                 ))}
