@@ -109,7 +109,7 @@ No. Jeremiah, David, Elijah, and even Jesus (in Gethsemane) experienced moments 
 Start small. Don't try to be hopeful about everything. Find one thing — one verse, one memory of God's faithfulness, one friend who encourages you. Build from there. Hope is rebuilt brick by brick, not all at once.
 
 **Does constant bad news make hopelessness worse?**
-Research says yes. A 2022 study from Texas Tech found that doomscrolling significantly increases hopelessness, anxiety, and fear. Your brain wasn't designed to process global crises every five minutes. Limit news intake to specific times and sources.
+Research points that way. A [2022 study led by Texas Tech](https://www.eurekalert.org/news-releases/962341) found that 73.6% of people with severely problematic news consumption felt mentally unwell quite a bit or very much, compared with 8% of everyone else. It shows a link, not a proven cause. Your brain wasn't designed to process global crises every five minutes. Limit news intake to specific times and sources.
 
 **When should I seek professional help for hopelessness?**
 If hopelessness persists for weeks, affects your daily functioning, or includes thoughts of self-harm, please reach out to a counselor, doctor, or the 988 Suicide & Crisis Lifeline. God works through professional help.
