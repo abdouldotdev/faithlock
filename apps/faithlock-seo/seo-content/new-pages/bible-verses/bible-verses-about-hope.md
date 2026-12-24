@@ -107,7 +107,7 @@ Biblical hope is nothing like wishful thinking. It's confident expectation based
 Look at what God has done, not just at what's happening now. Romans 8:28 says God works all things for good. Hope is trusting His track record when the present is painful.
 
 **Does doomscrolling kill hope?**
-Research says yes. Constant negative news consumption correlates with increased hopelessness. Limit your news intake and balance it with Scripture and encouraging content.
+It can wear hope down. A [2024 study](https://www.eurekalert.org/news-releases/1051784) of 800 university students in Iran and the United States linked doomscrolling to existential anxiety. Limit your news intake and balance it with Scripture and encouraging content.
 
 **Can lost hope be restored?**
 Yes. Psalm 42:5 models it: 'Put your hope in God, for I will yet praise him.' Hope is a choice you make, and God meets you in that choice with His presence.

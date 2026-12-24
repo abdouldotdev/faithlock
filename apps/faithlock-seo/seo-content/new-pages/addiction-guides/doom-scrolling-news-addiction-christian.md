@@ -19,7 +19,7 @@ meta_description: "Understand why you can't stop reading bad news, how news apps
 
 Doomscrolling — the compulsive consumption of negative news — exploded during 2020 and has become a persistent behavioral pattern for millions of people.
 
-**Threat-detection as survival instinct.** Your brain evolved to prioritize negative information because threats were life-or-death. Bad news activates your amygdala, triggering a stress response that says "keep watching, something dangerous is happening." This was useful when predators were nearby. It's destructive when the "predator" is an algorithm serving you an endless stream of global catastrophes. A [2022 study in Health Communication](https://www.tandfonline.com/doi/full/10.1080/10410236.2021.1958983) found that doomscrolling during COVID-19 was significantly associated with increased anxiety, depression, and fear — but people continued doing it because the anxiety itself drove the behavior.
+**Threat-detection as survival instinct.** Your brain evolved to prioritize negative information because threats were life-or-death. Bad news activates your amygdala, triggering a stress response that says "keep watching, something dangerous is happening." This was useful when predators were nearby. It's destructive when the "predator" is an algorithm serving you an endless stream of global catastrophes. A [2022 study in Health Communication](https://www.eurekalert.org/news-releases/962341) of 1,100 US adults found that 16.5% showed signs of severely problematic news consumption. Of that group, 73.6% reported feeling mentally unwell quite a bit or very much in the past month, compared with 8% of everyone else.
 
 **Negativity bias in news algorithms.** News aggregators, social media, and news apps all prioritize negative content because it generates more engagement. Bad news spreads faster and farther than good news. Algorithms learn that you click on threatening headlines, so they serve more of them. Your feed becomes a curated stream of worst-case scenarios.
 
@@ -87,7 +87,7 @@ If you read something in the news that disturbs you, pray about it instead of re
 ## Frequently Asked Questions
 
 **Is doomscrolling a mental health concern?**
-Yes. [The American Psychological Association](https://www.apa.org/monitor/2022/11/strain-satisfying-scroll) has identified doomscrolling as a significant contributor to anxiety and depression. The compulsive nature of the behavior — continuing despite worsening mental health — mirrors other behavioral addictions.
+It can be. The [American Psychological Association's magazine](https://www.apa.org/monitor/2022/11/strain-media-overload) reports on research linking more exposure to news on social media with more symptoms of depression and PTSD. These studies show a link, not a proven cause. If the news is affecting your sleep, your mood, or your relationships, talk with a counselor or a doctor.
 
 **Doesn't being informed make me a better citizen and Christian?**
 Being informed is valuable. Being hyperinformed is harmful. There's a difference between reading one thorough news summary per day and scrolling through 100 fear headlines. The first makes you informed. The second makes you anxious. A good citizen takes informed action. A doomscroller takes no action but absorbs all the anxiety.
@@ -106,4 +106,4 @@ Come from a place of love, not criticism. "I've noticed you seem more anxious la
 
 ---
 
-*Sources: [Health Communication - Doomscrolling Study, 2022](https://www.tandfonline.com/doi/full/10.1080/10410236.2021.1958983), [APA - The Strain of the Satisfying Scroll, 2022](https://www.apa.org/monitor/2022/11/strain-satisfying-scroll)*
+*Sources: [Health Communication study on problematic news consumption, 2022](https://www.eurekalert.org/news-releases/962341), [APA Monitor on Psychology, November 2022](https://www.apa.org/monitor/2022/11/strain-media-overload)*
