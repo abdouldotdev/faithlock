@@ -109,7 +109,7 @@ Only when you need something the free stack cannot do:
 
 Naming it here so nobody arrives at an app store expecting to find it. If you are on Android and looking for adult content filtering, the free stack above plus one of the accountability products is the realistic path.
 
-If you also use an iPhone, and the difficulty there is habitual app opening rather than content filtering, [FaithLock](/) shields chosen apps using Apple's Family Controls API and requires a Bible verse quiz to reopen one.
+If you also use an iPhone, and the difficulty there is habitual app opening rather than content filtering, [FaithLock](/) shields chosen apps using Apple's Family Controls API and asks for a Bible verse quiz or a prayer to reopen one.
 
 <a href="https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209">Get FaithLock on the App Store (available on iPhone and iPad)</a>
 

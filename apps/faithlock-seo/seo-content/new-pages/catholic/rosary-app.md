@@ -177,7 +177,7 @@ App Store listing API, checked 2026-08-16. "Not confirmed" means the app's own l
 
 Every app here keeps your place. None of them keeps your phone from interrupting you, and that is the real reason a Rosary started at 9pm finishes at 9:40 with two decades missing.
 
-Two fixes. The low tech one is beads plus airplane mode, and it works better than anything you can install. The other is blocking the apps that intercept you. [FaithLock](/) is an iOS app that blocks chosen apps on a schedule using Apple's Family Controls, and shows a Bible verse with a short question when you try to open one anyway. It is not a rosary app and has no rosary content. Its verse library is the Berean Standard Bible, a Protestant translation that omits the deuterocanonical books, so it is not a Catholic resource either. It guards the twenty minutes. What you do with them is between you and the beads.
+Two fixes. The low tech one is beads plus airplane mode, and it works better than anything you can install. The other is blocking the apps that intercept you. [FaithLock](/) is an iOS app that blocks chosen apps on a schedule using Apple's Family Controls, and asks for a short Bible verse quiz or a prayer when you try to open one anyway. It is not a rosary app and has no rosary content. Its verse library is the Berean Standard Bible, a Protestant translation that omits the deuterocanonical books, so it is not a Catholic resource either. It guards the twenty minutes. What you do with them is between you and the beads.
 
 <p><a href="https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209">Get FaithLock on the App Store</a></p>
 

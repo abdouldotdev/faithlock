@@ -78,7 +78,7 @@ Three complaints recur often enough to treat as characteristics rather than inci
 
 **The free stack.** Built-in OS restriction plus filtering DNS. No image classification, no reporting, no cost. For many adults filtering their own device, this is genuinely sufficient.
 
-**FaithLock.** Included only to rule it out, since some readers arrive here comparing anything that limits a phone. [FaithLock](/) is an iOS app that shields apps you choose using Apple's Family Controls API, requiring a Bible verse quiz to reopen one. It is not a content filter, it does not classify images, and it does not report to anyone. Different problem, different tool.
+**FaithLock.** Included only to rule it out, since some readers arrive here comparing anything that limits a phone. [FaithLock](/) is an iOS app that shields apps you choose using Apple's Family Controls API, and asks for a Bible verse quiz or a prayer to reopen one. It is not a content filter, it does not classify images, and it does not report to anyone. Different problem, different tool.
 
 <a href="https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209">Get FaithLock on the App Store</a>
 

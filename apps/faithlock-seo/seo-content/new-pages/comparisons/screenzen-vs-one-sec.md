@@ -83,7 +83,7 @@ Both excel here. Unlike hard blockers that cut off access entirely, ScreenZen an
 Both can help with ADHD-related impulsive phone checking. One Sec's breathing component adds a sensory grounding element that some ADHD users find helpful. ScreenZen's countdown can feel frustrating for users who struggle with waiting. Trial both during free tiers to see which fits.
 
 **Is there an app that adds spiritual content to this kind of nudge approach?**
-FaithLock uses Bible verse quizzes as the interruption, and Holy Focus uses curated prayers — both add faith-based content to the nudge moment rather than timers or breathing exercises.
+FaithLock uses a Bible verse quiz or a prayer as the interruption, and Holy Focus uses curated prayers — both add faith-based content to the nudge moment rather than timers or breathing exercises.
 
 ---
 *Sources: ScreenZen on App Store, ScreenZen on Google Play, One Sec on App Store, One Sec on Google Play*

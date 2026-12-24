@@ -45,14 +45,8 @@ export default async function Footer() {
     .map(slug => content.glossaryTerms.find(t => t.slug === slug))
     .filter(Boolean) as { slug: string; term: string; category: string }[]
 
-  // Top comparisons (first 12) — clean up display names
-  const topComparisons = content.competitors.slice(0, 12).map(comp => ({
-    ...comp,
-    displayName: comp.name
-      .replace(/^faithlock-vs-/i, '')
-      .replace(/-/g, ' ')
-      .replace(/\b\w/g, c => c.toUpperCase()),
-  }))
+  // Top comparisons (first 12)
+  const topComparisons = content.competitors.slice(0, 12)
 
   return (
     <footer className="bg-cozy-cream text-cozy-ink border-t-[2.5px] border-cozy-ink">
@@ -184,7 +178,7 @@ export default async function Footer() {
                       href={`/compare/${comp.slug}`}
                       className="text-cozy-ink-muted hover:text-cozy-primary transition-colors leading-snug block"
                     >
-                      FaithLock vs {comp.displayName}
+                      FaithLock vs {comp.name}
                     </a>
                   </li>
                 ))}

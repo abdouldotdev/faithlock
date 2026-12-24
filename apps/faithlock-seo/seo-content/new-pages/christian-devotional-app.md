@@ -141,11 +141,11 @@ Dwell offers 75+ listening plans across 14 Bible translations, narrated by 20+ v
 
 ## Where FaithLock Fits
 
-FaithLock isn't a devotional content library, and it doesn't compete with the reading plans above. What it does is turn the moments you'd normally spend on a distracting app into forced Scripture engagement instead.
+FaithLock isn't a devotional content library, and it doesn't compete with the reading plans above. What it does is turn the moments you'd normally spend on a distracting app into a moment of Scripture or prayer instead.
 
-FaithLock blocks distracting apps on iPhone using Apple's Family Controls (Screen Time) API and requires reading a Bible verse from the complete BSB library of 31,000+ verses and answering a quiz question about it before unlocking. You can set scheduled lock times around a morning devotion window, and the app tracks reading streaks with badges to reinforce the habit. A home screen widget also shows the verse of the day.
+FaithLock blocks distracting apps on iPhone using Apple's Family Controls (Screen Time) API and asks for a Bible verse quiz or a guided prayer, whichever you choose, before unlocking. You can set scheduled lock times around a morning devotion window, and the app tracks reading streaks with badges to reinforce the habit. A home screen widget also shows the verse of the day.
 
-If your actual devotional habit keeps losing to your phone before you've opened your devotional app at all, FaithLock's Bible verse and prayer interrupts that pattern directly. It's available on iPhone and iPad, and Premium runs pricing not stated in the verified sources or pricing not stated in the verified sources.
+If your actual devotional habit keeps losing to your phone before you've opened your devotional app at all, FaithLock's Bible verse and prayer interrupts that pattern directly. It's available on iPhone and iPad, and Premium runs $6.99/week or $39.99/year.
 
 [Download on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209)
 
@@ -184,7 +184,7 @@ They're companion apps from the same publisher, with the same structured reading
 Dwell is built audio-first, with 20+ narrators reading across 14-15 translations and text that follows along in sync, plus a sleep mode.
 
 **Does FaithLock replace a devotional app?**
-No. FaithLock blocks distracting apps and requires answering a Bible verse quiz to unlock them; it doesn't offer devotional reading plans, community discussion, or commentary the way the apps above do. It works best alongside one of them, not instead of one.
+No. FaithLock blocks distracting apps and asks for a Bible verse quiz or a prayer to unlock them; it doesn't offer devotional reading plans, community discussion, or commentary the way the apps above do. It works best alongside one of them, not instead of one.
 
 **Which devotional app has the most community features?**
 She Reads Truth stands out for real-time comments synced between its app and website, letting you read alongside a broader community rather than alone.

@@ -26,7 +26,7 @@ Teens face a unique combination of pressures that make phone overuse almost inev
 
 **FOMO is neurologically real.** Fear of missing out triggers the same brain pathways as physical pain. When everyone at youth group is talking about a viral video you haven't seen, the exclusion registers as genuine distress.
 
-**Boredom tolerance has cratered.** The average teen checks their phone 96 times per day. Every moment of stillness becomes an opportunity to scroll, making silence, solitude, and sustained attention feel almost unbearable.
+**Boredom tolerance has cratered.** Teens check their phones more than 100 times a day on average ([Common Sense Media, 2023](https://about.commonsensemedia.org/press-room/press-releases/teens-are-bombarded-with-hundreds-of-notifications-a-day)). Every moment of stillness becomes an opportunity to scroll, making silence, solitude, and sustained attention feel almost unbearable.
 
 ## 6 Strategies That Actually Work for Teenagers
 

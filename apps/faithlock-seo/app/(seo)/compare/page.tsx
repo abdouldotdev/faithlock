@@ -3,6 +3,9 @@ import { getAllCompetitors } from '@/lib/contentful'
 import { FAITHLOCK_STATS, APP_STORE_URL } from '@/lib/constants'
 import CTAButton from '@/components/ui/CTAButton'
 import { stripMarkdown } from '@/components/ui/RichText'
+import { getCompetitorDisplayName } from '@/lib/compare-metadata'
+import { getCompareSlug, withoutPlaceholder } from '@/lib/competitor-list'
+import { Competitor } from '@/lib/types'
 
 export const metadata: Metadata = {
   title: 'FaithLock Comparisons - Christian Screen Time App Reviews',
@@ -62,11 +65,12 @@ export default async function ComparePage() {
           </h2>
           <div className="grid sm:grid-cols-2 gap-4">
             {competitors.map((entry) => {
-              const c = entry.fields as Record<string, unknown>
+              const c = entry.fields as unknown as Competitor
+              const name = getCompetitorDisplayName(c, c.slug)
               return (
                 <a
                   key={entry.sys.id}
-                  href={`/compare/${(c.slug as string).startsWith('faithlock-vs-') ? c.slug : `faithlock-vs-${c.slug}`}`}
+                  href={`/compare/${getCompareSlug(c.slug)}`}
                   className="cozy-card-interactive p-6"
                 >
                   <div className="flex items-center gap-3 mb-4">
@@ -78,31 +82,31 @@ export default async function ComparePage() {
                     <span className="text-sm font-medium text-cozy-ink-muted">vs</span>
                     <div className="w-10 h-10 bg-cozy-surface-muted rounded-xl flex items-center justify-center flex-shrink-0">
                       <span className="text-cozy-ink/70 text-sm font-bold">
-                        {(c.name as string)?.[0]}
+                        {name[0]}
                       </span>
                     </div>
                   </div>
 
                   <h2 className="text-lg font-bold text-cozy-ink mb-1">
-                    FaithLock vs {c.name as string}
+                    FaithLock vs {name}
                   </h2>
                   <p className="text-sm text-cozy-ink-muted mb-4 line-clamp-2">
-                    {stripMarkdown(c.tagline as string)}
+                    {withoutPlaceholder(stripMarkdown(c.tagline))}
                   </p>
 
                   <div className="flex items-center gap-3 text-xs text-cozy-ink-muted">
-                    {(c.rating as number) > 0 && (
+                    {c.rating > 0 && (
                       <span className="inline-flex items-center gap-1">
                         <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" className="text-cozy-gold">
                           <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
                         </svg>
-                        {c.rating as number}
+                        {c.rating}
                       </span>
                     )}
-                    {(c.downloads as number) > 0 && (
-                      <span>{(c.downloads as number).toLocaleString()}+ downloads</span>
+                    {c.downloads > 0 && (
+                      <span>{c.downloads.toLocaleString()}+ downloads</span>
                     )}
-                    <span>{c.price as string}</span>
+                    <span>{withoutPlaceholder(c.price)}</span>
                   </div>
                 </a>
               )

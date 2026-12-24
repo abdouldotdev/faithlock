@@ -107,7 +107,7 @@ For material to use between sessions, see [Bible verses for phone addiction](/re
 
 Stimulus control is a standard CBT component, and it is the piece an app can genuinely help with.
 
-[FaithLock](/) is an iOS app that shields the apps you choose using Apple's Family Controls API. To open a blocked app you read a Bible verse and answer a fill-in-the-blank question about it, drawn from the complete Berean Standard Bible library of 31,000 or more verses. It tracks Scripture and prayer streaks and offers a 3-day free trial. It is a self-discipline tool, not a clinical one, and it does not exist on Android. It belongs next to therapy, not instead of it.
+[FaithLock](/) is an iOS app that shields the apps you choose using Apple's Family Controls API. To open a blocked app, you choose how: answer a fill-in-the-blank quiz on a Bible verse, or pray with a guided audio or written prayer. It tracks Scripture and prayer streaks and is free to download, with a paid Premium plan. It is a self-discipline tool, not a clinical one, and it does not exist on Android. It belongs next to therapy, not instead of it.
 
 <a href="https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209">Get FaithLock on the App Store</a>
 

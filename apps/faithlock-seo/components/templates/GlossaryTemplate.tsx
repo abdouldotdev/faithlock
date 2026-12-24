@@ -2,12 +2,13 @@ import { GlossaryTerm } from '@/lib/types'
 import { OFFICIAL_APP_STORE_URL } from '@/lib/constants'
 import BibleVerse from '@/components/ui/BibleVerse'
 import CTAButton from '@/components/ui/CTAButton'
-import RichText, { stripMarkdown } from '@/components/ui/RichText'
+import RichText, { getContentText, stripMarkdown } from '@/components/ui/RichText'
 import TemplateTracker from '@/components/templates/TemplateTracker'
 import TableOfContents from '@/components/seo/TableOfContents'
 import ReadingTime from '@/components/seo/ReadingTime'
 import SubtleCallout from '@/components/seo/SubtleCallout'
 import BreadcrumbSchema from '@/components/seo/BreadcrumbSchema'
+import { bodyRepeatsSummary, faqsMissingFromBody, hasFaqHeading } from '@/lib/article-dedupe'
 
 interface GlossaryTemplateProps {
   term: GlossaryTerm
@@ -21,14 +22,8 @@ function isDefinitionPage(category: string): boolean {
   return DEFINITION_CATEGORIES.includes(category)
 }
 
-function estimateWordCount(term: GlossaryTerm): number {
-  const text = [
-    stripMarkdown(term.shortDefinition),
-    stripMarkdown(term.detailedExplanation),
-    term.christianPerspective ? stripMarkdown(term.christianPerspective) : '',
-    ...(term.faqs && Array.isArray(term.faqs) ? term.faqs : []).map((f) => `${f.question} ${f.answer}`),
-  ].join(' ')
-  return text.split(/\s+/).filter(Boolean).length
+function countWords(text: string): number {
+  return stripMarkdown(text).split(/\s+/).filter(Boolean).length
 }
 
 function formatDate(dateString: string): string {
@@ -37,10 +32,25 @@ function formatDate(dateString: string): string {
 }
 
 export default function GlossaryTemplate({ term, updatedAt }: GlossaryTemplateProps) {
-  const wordCount = estimateWordCount(term)
+  // The summary and the FAQs are extracted from the article body: show them
+  // only when the body does not already say the same thing.
+  const body = getContentText(term.detailedExplanation)
+  const summary = stripMarkdown(term.shortDefinition)
+  const showSummary = summary.length > 20 && !bodyRepeatsSummary(getContentText(term.shortDefinition), body)
+  const bodyHasFaqs = hasFaqHeading(body)
+  const extraFaqs = faqsMissingFromBody(Array.isArray(term.faqs) ? term.faqs : [], body)
+  const hasExtraFaqs = extraFaqs.length > 0
+
+  const wordCount = countWords(
+    [
+      body,
+      showSummary ? summary : '',
+      getContentText(term.christianPerspective),
+      ...extraFaqs.map((f) => `${f.question} ${f.answer}`),
+    ].join('\n\n')
+  )
   const isDefinition = isDefinitionPage(term.category)
   const hasChristianPerspective = term.christianPerspective && stripMarkdown(term.christianPerspective).trim().length > 10
-  const hasFaqs = term.faqs && Array.isArray(term.faqs) && term.faqs.length > 0
   const hasStats = term.statistics && Array.isArray(term.statistics) && term.statistics.length > 0
   const hasRelated = term.relatedTerms && Array.isArray(term.relatedTerms) && term.relatedTerms.length > 0
   const hasBibleVerses = term.bibleVerses && Array.isArray(term.bibleVerses) && term.bibleVerses.length > 0
@@ -57,7 +67,7 @@ export default function GlossaryTemplate({ term, updatedAt }: GlossaryTemplatePr
     ...(hasStats
       ? [{ id: 'statistics', text: 'Statistics & Research' }]
       : []),
-    ...(hasFaqs
+    ...(bodyHasFaqs || hasExtraFaqs
       ? [{ id: 'faqs', text: 'Frequently Asked Questions' }]
       : []),
     ...(hasRelated
@@ -98,14 +108,14 @@ export default function GlossaryTemplate({ term, updatedAt }: GlossaryTemplatePr
             {isDefinition ? `What is ${term.term}?` : term.term}
           </h1>
 
-          {/* Quick summary — only for definitions, or when shortDefinition is meaningfully different from body */}
-          {term.shortDefinition && stripMarkdown(term.shortDefinition).length > 20 && (
+          {/* Quick summary, only when the article body does not already contain it */}
+          {showSummary && (
             <div className="cozy-card p-6 max-w-2xl">
               <p className="text-sm font-semibold text-cozy-primary-dark mb-2 uppercase tracking-wide">
                 {isDefinition ? 'Quick Definition' : 'Summary'}
               </p>
               <p className="text-cozy-ink/85 leading-relaxed">
-                {stripMarkdown(term.shortDefinition)}
+                {summary}
               </p>
             </div>
           )}
@@ -170,14 +180,14 @@ export default function GlossaryTemplate({ term, updatedAt }: GlossaryTemplatePr
           </section>
         )}
 
-        {/* FAQs */}
-        {hasFaqs && (
-          <section id="faqs" className="mb-16 md:mb-20">
+        {/* FAQs the article body does not already answer */}
+        {hasExtraFaqs && (
+          <section id={bodyHasFaqs ? 'more-faqs' : 'faqs'} className="mb-16 md:mb-20">
             <h2 className="text-2xl md:text-3xl font-bold mb-8 text-cozy-ink">
-              Frequently Asked Questions
+              {bodyHasFaqs ? 'More Questions' : 'Frequently Asked Questions'}
             </h2>
             <div className="space-y-3">
-              {term.faqs.map((faq, i) => (
+              {extraFaqs.map((faq, i) => (
                 <details key={i} className="cozy-card p-5 md:p-6 cozy-faq">
                   <summary className="font-semibold text-cozy-ink cursor-pointer">
                     {faq.question}

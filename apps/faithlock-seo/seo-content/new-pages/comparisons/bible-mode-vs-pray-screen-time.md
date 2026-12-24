@@ -84,7 +84,7 @@ Not practically. Running two app blockers simultaneously creates conflicts with 
 Neither is designed as a parental control tool. Pray Screen Time's simplicity makes it more accessible for teens willing to try self-accountability. Bible Mode's scanning adds a physical ritual that some teens find engaging and others find burdensome.
 
 **Is there a faith-based blocker that combines strong blocking with cross-platform support?**
-This remains a gap in the market. FaithLock offers strong Bible-verse-based blocking on iOS with quiz engagement, but Android users are currently limited to Sanctum and Pray Screen Time for faith-based options.
+This remains a gap in the market. FaithLock offers strong Bible-verse-based blocking on iOS, unlocked with a quiz or a prayer, but Android users are currently limited to Sanctum and Pray Screen Time for faith-based options.
 
 ---
 *Sources: Bible Mode on App Store, Pray Screen Time on App Store, Pray Screen Time on Google Play*

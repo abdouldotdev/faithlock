@@ -81,7 +81,7 @@ No. Freedom's Locked Mode is strong by consumer app standards but not at Cold Tu
 Depends on where you study. If you study on a laptop, Cold Turkey. If you study from your phone and need to block social media everywhere, Freedom. Many students use both: Cold Turkey for their laptop and a phone blocker separately.
 
 **Do either of these apps offer faith-based features?**
-Neither has a spiritual component. For users wanting faith-integrated blocking, FaithLock uses Bible verse quizzes, Bible Mode uses physical Bible scanning, and Holy Focus uses curated prayers.
+Neither has a spiritual component. For users wanting faith-integrated blocking, FaithLock uses a Bible verse quiz or a prayer, Bible Mode uses physical Bible scanning, and Holy Focus uses curated prayers.
 
 **Can Cold Turkey block specific websites but not entire apps?**
 Yes. The free version blocks specific websites. Pro adds app blocking. You can create granular blocklists that target individual websites while leaving the rest of your browser functional.

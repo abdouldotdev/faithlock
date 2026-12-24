@@ -169,7 +169,7 @@ Yes, but not as a single native Truple app. iOS users go through separate compan
 
 - **Covenant Eyes**: if you want a single company handling both screenshot review and iOS filtering, though its screenshot accountability is Safari-only on iOS, which leaves real gaps
 - **Accountable2You**: if you want pure activity reporting without a companion DNS filter, and don't need content actually blocked
-- **FaithLock**: if you want direct app blocking through Apple's Screen Time API instead of a DNS filter and a separate screenshot tool. FaithLock combines direct blocking with an active Bible-quiz unlock, natively on iOS, without a third party ever receiving screenshots of your device.
+- **FaithLock**: if you want direct app blocking through Apple's Screen Time API instead of a DNS filter and a separate screenshot tool. FaithLock combines direct blocking with a Bible verse quiz or prayer unlock, natively on iOS, without a third party ever receiving screenshots of your device.
 
 ---
 

@@ -84,7 +84,7 @@ For mild to moderate phone overuse, the pause-and-choose approach can be effecti
 Both are iOS-only and support standard iOS accessibility features (VoiceOver, Dynamic Type). Neither has documented specific accessibility certifications. Holy Focus's visual design may be harder to navigate with screen readers than Bible Pause's simpler layout.
 
 **Is there an app with hard blocking and a shame-free approach?**
-FaithLock uses Bible verse quizzes to unlock apps — firm blocking with a Scripture engagement focus rather than a restriction-focused design.
+FaithLock unlocks apps with a Bible verse quiz or a prayer — firm blocking with a Scripture engagement focus rather than a restriction-focused design.
 
 ---
 *Sources: Holy Focus on App Store, Bible Pause on App Store*

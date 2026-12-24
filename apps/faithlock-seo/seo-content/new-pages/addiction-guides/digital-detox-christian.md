@@ -1,14 +1,10 @@
 ---
 slug: digital-detox-christian
-title: Christian Digital Detox - A Faith-Based Guide to Unplugging
-meta_title: Christian Digital Detox: A Faith-Based Guide to Unplugging | FaithLock
-meta_description: Discover how a Christian digital detox can deepen your faith and free you from screen addiction. Biblical principles, practical steps, and spiritual renewal.
-author: FaithLock Team
-date: 2024
-category: tech
+title: "Christian Digital Detox: A Faith-Based Guide to Unplugging"
+category: Guides
+meta_title: "Christian Digital Detox: A Faith-Based Guide to Unplugging"
+meta_description: "How to do a Christian digital detox: warning signs, Bible verses, a 7-day plan, and a New Year phone reset you can start on January 1."
 ---
-
-# Christian Digital Detox: A Faith-Based Guide to Unplugging
 
 ## Definition
 
@@ -94,31 +90,53 @@ The Bible offers profound wisdom about where we place our focus and trust. While
 
 ---
 
+## A Christian New Year Phone Reset
+
+If "less time on my phone" is on your list for January, you have company. In a [Pew Research Center survey from spring 2026](https://www.pewresearch.org/short-reads/2026/09/01/about-half-of-americans-say-they-spend-too-much-time-on-their-smartphone/), 53% of US adults said they spend too much time on their smartphone, and 45% had tried to cut back in the past year. Only a quarter of those who tried called it very or extremely successful. A resolution to use your phone less leaves an empty space. A Christian reset decides what goes there.
+
+**1. Name what the time is for.** "Less scrolling" is hard to keep because there is nothing to do. "Ten minutes in the Gospel of Mark before I open any app" is something you can do tomorrow morning.
+
+**2. Look at your real numbers.** Before January 1, open Screen Time on iPhone or Digital Wellbeing on Android. Write down your daily average and your top three apps. Those three are your reset, not the whole phone.
+
+**3. Start with the 7-day plan above.** Begin on January 1 or on the first Monday of the year. One finished week teaches you more than a promise for twelve months.
+
+**4. Keep one rule for the rest of January.** Pick a single boundary: no phone in the bedroom, no social media before Scripture, or one screen-free evening a week. Add a second rule in February if the first one holds.
+
+**5. Do it with someone.** Ask your spouse, a friend, or your small group to pick their own rule and check in every Sunday. If your church holds 21 days of prayer and fasting in January, join in with a [21-day digital fast](/resources/digital-fast-christian-guide).
+
+**6. Plan for the day you slip.** You will probably pick the phone up out of habit in the first week. Begin again the same day. "Because of the Lord's great love we are not consumed, for his compassions never fail. They are new every morning." (Lamentations 3:22-23, NIV)
+
+**A short prayer for the new year:** *Lord, You see how much of my day goes to a screen. Teach me to number my days. Take the minutes I used to give away and fill them with Your Word, with prayer, and with the people You have placed near me. When I fall back, bring me back. Amen.*
+
+For more Scripture to start the year, see our [Bible verses about new beginnings](/resources/bible-verses-about-new-beginnings).
+
+---
+
 ## How FaithLock Helps Your Christian Digital Detox
 
-FaithLock transforms your **Christian digital detox** from an abstract goal into a daily spiritual practice. When you want to access Instagram, TikTok, or other distracting apps, you're asked to read a Bible verse first. This simple friction creates a powerful pause—forcing you to choose: Do I really need this app, or am I seeking distraction?
+FaithLock transforms your **Christian digital detox** from an abstract goal into a daily spiritual practice. When you want to access Instagram, TikTok, or other distracting apps, you choose how to unlock them: a Bible verse quiz, or a guided audio or written prayer. This simple friction creates a pause, and with it a choice: Do I really need this app, or am I seeking distraction?
 
-The **faith-based commitment feature** is particularly powerful for a **Christian digital detox**. A covenant is a sacred agreement—something Christians take seriously. By entering into a faith-based commitment with God through FaithLock, you're making a spiritual commitment to reclaim your attention and protect your prayer life.
+The **30-day covenant feature** is particularly powerful for a **Christian digital detox**. A covenant is a sacred agreement—something Christians take seriously. By entering into a 30-day covenant with God through FaithLock, you're making a spiritual commitment to reclaim your attention and protect your prayer life.
 
 Beyond blocking apps, FaithLock provides **streak tracking** (celebrating your spiritual consistency), **screen time insights** (helping you understand your actual digital habits), and **prayer reminders** (keeping your focus on what matters). It's not about punishment—it's about partnership with God in reclaiming your life from digital noise.
 
-Available on iOS with both free and premium options (pricing not stated in the verified sources or pricing not stated in the verified sources), FaithLock is designed specifically for Christians who want their digital detox to be spiritually rooted, not just willpower-dependent.
+FaithLock is available on iPhone and iPad and free to download. Premium is $6.99/week or $39.99/year in the US App Store. It is designed specifically for Christians who want their digital detox to be spiritually rooted, not just willpower-dependent.
 
 ---
 
 ## Frequently Asked Questions
 
-**Q: Will a Christian digital detox hurt my work or relationships?**
-A: A **Christian digital detox** typically means limiting *recreational* digital consumption—social media, entertainment, gaming—not email or essential communication. Most Christians find that their relationships actually improve because they're more present. Work productivity often increases too, since you're reclaiming focus and mental energy.
+**Will a Christian digital detox hurt my work or relationships?**
+A Christian digital detox typically means limiting recreational digital consumption—social media, entertainment, gaming—not email or essential communication. Most Christians find that their relationships actually improve because they're more present. Work productivity often increases too, since you're reclaiming focus and mental energy.
 
-**Q: What if I fail my digital detox?**
-A: Grace is central to Christianity. If you slip during your **Christian digital detox**, it's not a failure—it's a learning opportunity. Confess it, understand your trigger, and begin again the next moment. The goal isn't perfection; it's progress and deeper intimacy with God.
+**What if I fail my digital detox?**
+Grace is central to Christianity. If you slip during your Christian digital detox, it's not a failure—it's a learning opportunity. Confess it, understand your trigger, and begin again the next moment. The goal isn't perfection; it's progress and deeper intimacy with God.
 
-**Q: Can I do a Christian digital detox part-time?**
-A: Absolutely. Some people do a **Christian digital detox** one day a week (Digital Sabbath), others do it seasonally, and some do annual extended detoxes. Any intentional effort to prioritize your spiritual life over digital distraction is worthwhile. Start where you are.
+**Can I do a Christian digital detox part-time?**
+Absolutely. Some people do a Christian digital detox one day a week (Digital Sabbath), others do it seasonally, and some do annual extended detoxes. Any intentional effort to prioritize your spiritual life over digital distraction is worthwhile. Start where you are.
 
-**Q: How does a Christian digital detox differ from just "taking a break"?**
-A: A casual break is passive; a **Christian digital detox** is intentional and purposeful. It's structured, it has accountability, and most importantly, it's rooted in a desire to deepen your relationship with God. You're not just stepping away from screens—you're stepping *into* something better.
+**How does a Christian digital detox differ from just "taking a break"?**
+A casual break is passive; a Christian digital detox is intentional and purposeful. It's structured, it has accountability, and most importantly, it's rooted in a desire to deepen your relationship with God. You're not just stepping away from screens—you're stepping into something better.
 
 ---
 
@@ -134,8 +152,8 @@ Start small. Begin with a **Christian digital detox** this week. Even 7 days can
 
 ## Related Resources
 
-- [How to Create a Digital Sabbath: Biblical Rest in a Connected World]()
-- [Screen Time and Prayer: Finding Balance as a Christian]()
-- [The Spiritual Impact of Social Media: What the Bible Says]()
-- [Building an Accountability Partnership for Your Digital Detox]()
-- [FaithLock Premium Features: Make Your Digital Detox Stick]()
+- [Digital Sabbath: Rest from Screens, Reconnect with God](/resources/digital-sabbath)
+- [How to Do a Digital Fast as a Christian](/resources/digital-fast-christian-guide)
+- [Prayer for Screen Time](/resources/prayer-for-screen-time)
+- [Social Media and Faith Statistics](/resources/social-media-and-faith-statistics)
+- [Christian Accountability Partner](/resources/christian-accountability-partner)

@@ -110,7 +110,7 @@ meta_description: "Scripture on contentment, purpose, and waiting well as a sing
 
 2. **Turn "how to apply it" into a week-long practice, not a single read.** Write the verse on a card or set a recurring reminder, and stay with it for seven days before moving to the next one.
 
-3. **Use the unclaimed hours on purpose.** Single life often comes with evenings and weekends that aren't already built around someone else's schedule, and that space is worth using well. [FaithLock](/) lets you unlock blocked apps by reading a Bible verse and answering a quiz question about it, and its guided audio prayers give some of that open time real shape. That's not a backup plan for being single. It's a good use of a season that actually has room for it.
+3. **Use the unclaimed hours on purpose.** Single life often comes with evenings and weekends that aren't already built around someone else's schedule, and that space is worth using well. [FaithLock](/) lets you unlock blocked apps with a Bible verse quiz or a prayer, and its guided audio prayers give some of that open time real shape. That's not a backup plan for being single. It's a good use of a season that actually has room for it.
 
 4. **Pray one of these verses over a single friend.** Text them Psalm 16:11 or Lamentations 3:24 with one line about why it made you think of them. Waiting well is easier alongside someone else than alone.
 

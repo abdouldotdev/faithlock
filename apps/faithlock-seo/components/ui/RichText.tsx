@@ -2,6 +2,7 @@ import { documentToReactComponents } from '@contentful/rich-text-react-renderer'
 import { Document } from '@contentful/rich-text-types'
 import { marked } from 'marked'
 import { unlinkCompetitors } from '@/lib/competitors'
+import { anchorFaqHeading } from '@/lib/article-dedupe'
 
 interface RichTextProps {
   content: Document | string | unknown
@@ -65,6 +66,11 @@ function extractRawText(node: unknown): string {
   return text
 }
 
+/** The text of a content field, whether it is a string or a Rich Text Document. */
+export function getContentText(content: unknown): string {
+  return typeof content === 'string' ? content : extractRawText(content)
+}
+
 /**
  * Detect if a string contains markdown syntax.
  */
@@ -77,9 +83,10 @@ function isMarkdown(text: string): boolean {
  * article preserves its canonical CTA. The delegated click listener accepts
  * both the official URL and the tracked short link; rewriting here would make
  * a page-level rendered-output contract impossible to verify.
+ * Competitor links are removed, and the FAQ heading gets its anchor.
  */
 function withTrackedStoreLinks(html: string): string {
-  return unlinkCompetitors(html)
+  return anchorFaqHeading(unlinkCompetitors(html))
 }
 
 /**

@@ -137,7 +137,7 @@ Three ways around it:
 
 Since a lot of people arrive at verse wallpapers by way of wanting to use their phone less, it's worth being straight about the landscape.
 
-Most of the polished Bible verse and faith-based blocking apps are iOS-only, because Apple's Screen Time framework gives developers a blocking mechanism that Android has no direct equivalent to. [FaithLock](/) is one of those: it blocks distracting apps and requires reading a verse from the complete BSB (Berean Standard Bible) library of 31,000+ verses plus a short question about it before an app opens, but it runs on iPhone only. There is no Android version.
+Most of the polished Bible verse and faith-based blocking apps are iOS-only, because Apple's Screen Time framework gives developers a blocking mechanism that Android has no direct equivalent to. [FaithLock](/) is one of those: it blocks distracting apps and asks for a short Bible verse quiz or a prayer before an app opens, but it runs on iPhone only. There is no Android version.
 
 If you're on Android, the honest recommendation is different: use Digital Wellbeing's app timers and Focus mode for the blocking side, and a free verse widget from YouVersion for the Scripture side. That combination costs nothing and works on your phone today. Our guide on [Bible verses for phone addiction](/resources/bible-verses-phone-addiction) covers the habit side regardless of platform.
 

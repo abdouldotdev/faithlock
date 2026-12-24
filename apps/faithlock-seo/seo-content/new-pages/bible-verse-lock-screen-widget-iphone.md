@@ -49,7 +49,7 @@ Our [best Bible verse widgets for iPhone guide](/resources/best-bible-verse-widg
 
 Worth being direct about this, since people search for it: **FaithLock does not have a lock screen widget.** Its widget is a Home Screen widget showing a verse of the day, in small and medium sizes.
 
-FaithLock's verse doesn't appear on the lock screen because it's built around a different moment. It blocks distracting apps using Apple's Screen Time technology, and the verse shows up when you try to open one of them, along with a short question about it drawn from the complete BSB (Berean Standard Bible) library of 31,000+ verses. You read and answer before the app unlocks.
+FaithLock's verse doesn't appear on the lock screen because it's built around a different moment. It blocks distracting apps using Apple's Screen Time technology, and it steps in when you try to open one of them. You choose how to unlock it: a short Bible verse quiz, or a guided audio or written prayer.
 
 That's a deliberately different mechanism from a widget. A lock screen widget puts a verse where you'll glance at it; FaithLock puts one where you have to deal with it. If what you want is a verse sitting under your clock, one of the apps above is the right tool and FaithLock isn't. If you've had a verse under your clock for months and stopped reading it, [FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209) is worth a look as the other half.
 

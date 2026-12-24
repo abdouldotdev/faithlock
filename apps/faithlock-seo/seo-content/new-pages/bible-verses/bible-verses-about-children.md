@@ -112,7 +112,7 @@ These verses focus on children themselves: how God sees them, what he promises t
 
 2. **Put a verse where your child will find it.** A note in a lunchbox or a card taped inside a door. Psalm 139:13-14 works well here: children absorb messages about their worth from whatever gets repeated in front of them.
 
-3. **Build the habit in yourself first.** Kids notice what you do with your phone more than what you tell them to do with theirs. Apps like [FaithLock](/) let you unlock blocked apps by reading a Bible verse and answering a quiz question about it, so the Scripture habit you want your kids to see becomes something you're actually practicing, not just requesting.
+3. **Build the habit in yourself first.** Kids notice what you do with your phone more than what you tell them to do with theirs. Apps like [FaithLock](/) let you unlock blocked apps with a Bible verse quiz or a prayer, so the Scripture habit you want your kids to see becomes something you're actually practicing, not just requesting.
 
 4. **Say a blessing at the table, not only at bedtime.** Psalm 128:3 puts children "around your table," so treat an ordinary meal as a normal place for a spoken blessing. For more on praying over the whole household together, see [Bible verses about family](/resources/bible-verses-about-family).
 

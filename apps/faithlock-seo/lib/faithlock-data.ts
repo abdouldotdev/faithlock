@@ -4,7 +4,7 @@
  * ALL app data used across the SEO site lives here.
  * Update this file when real metrics change.
  *
- * Last updated: 2026-01-31
+ * Last updated: 2026-12-23
  *
  * RULES:
  * - Never fabricate user counts, reviews, or ratings
@@ -16,8 +16,9 @@
 // ─── PRICING ────────────────────────────────────────────────
 export const PRICING = {
   model: 'free download with in-app purchases' as const,
-  displayedPrices: [] as const,
-  periodsVerified: false as const,
+  // US App Store amounts; billing periods confirmed by the owner on 2026-12-23.
+  displayedPrices: ['$6.99/week', '$39.99/year'] as const,
+  periodsVerified: true as const,
 } as const
 
 // ─── PLATFORM ───────────────────────────────────────────────
@@ -192,11 +193,11 @@ export function displayMetric(
 // ─── COMPARISON DATA (FaithLock's real features for /compare) ──
 export const FAITHLOCK_COMPARISON = {
   name: 'FaithLock',
-  price: 'In-app purchases shown in the App Store listing',
-  pricingModel: 'Free download with in-app purchases; billing periods are not stated in the registry',
+  price: `Premium ${PRICING.displayedPrices.join(' or ')}`,
+  pricingModel: `Free to download; Premium ${PRICING.displayedPrices.join(' or ')}`,
   platforms: PLATFORM.available,
   features: {
-    bibleQuiz: false, // We do verse reading, not quiz
+    bibleQuiz: true, // One of the two unlock methods (quiz or prayer)
     bibleVerseUnlock: true, // Our core feature
     screenTimeTracking: true,
     appBlocking: true,
@@ -211,7 +212,7 @@ export const FAITHLOCK_COMPARISON = {
 
 // ─── COMPARISON PROS/CONS (used in ComparisonTemplate) ──────
 export const FAITHLOCK_PROS = [
-  'Bible verse unlocking ensures genuine Scripture engagement',
+  'Unlock with a Bible verse quiz or a prayer, as you choose',
   '30-day spiritual covenant for building consistent habits',
   'Streak tracking and insights dashboard',
   'Scheduled lock times for daily routines',
@@ -220,9 +221,9 @@ export const FAITHLOCK_PROS = [
 ] as const
 
 export const FAITHLOCK_CONS = [
-  'Available on iPhone and iPad',
+  'iPhone and iPad only, no Android version',
   'Newer app (less brand awareness)',
-  'Requires iOS 13.0+ according to the verified listing',
+  'Requires iOS 13.0 or later',
 ] as const
 
 // ─── BIBLE VERSES (used across the site for decoration) ─────

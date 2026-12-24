@@ -63,7 +63,7 @@ Several apps are built specifically around this feature. Our [best Bible verse l
 
 ## What About FaithLock?
 
-[FaithLock](/) doesn't put a widget on your lock screen. It's a different mechanism entirely, and it's worth being precise about what it actually does: FaithLock blocks distracting apps using Apple's Screen Time technology, and when you try to open one of those blocked apps, a verse from the complete BSB (Berean Standard Bible) library of 31,000+ verses appears. You read it and answer a short quiz question before the app unlocks.
+[FaithLock](/) doesn't put a widget on your lock screen. It's a different mechanism entirely, and it's worth being precise about what it actually does: FaithLock blocks distracting apps using Apple's Screen Time technology, and when you try to open one of those blocked apps, you choose how to unlock it: a short Bible verse quiz, or a guided audio or written prayer.
 
 That verse shows up at the moment you try to open a blocked app, not on your lock screen itself. Separately, FaithLock has a Home Screen widget that displays a verse of the day, which is different from a lock screen widget.
 
@@ -102,7 +102,7 @@ A wallpaper is a static background image you set once. A widget is a small block
 Yes, on iPhone. They're separate wallpaper slots, both configurable through Settings > Wallpaper or by long-pressing each screen directly.
 
 **Does FaithLock have a lock screen widget?**
-No. FaithLock's widget is a Home Screen widget showing a verse of the day. On the lock screen side, FaithLock instead shows a verse when you try to open a blocked app, using a Bible verse quiz as the unlock step.
+No. FaithLock's widget is a Home Screen widget showing a verse of the day. On the lock screen side, FaithLock instead steps in when you try to open a blocked app, with a Bible verse quiz or a prayer as the unlock step.
 
 **Which app gives the best lock screen Bible verse widget?**
 Heavenly is generally regarded as the best-designed option, with BitBible offering a simpler, purpose-built alternative and YouVersion the most reliable free option. See our [full lock screen apps comparison](/resources/best-bible-verse-lock-screen-apps) for a detailed breakdown.

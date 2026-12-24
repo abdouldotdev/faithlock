@@ -114,7 +114,7 @@ Once you've got your image, actually setting it takes under two minutes. Our [iP
 
 A well-designed wallpaper gets you passive exposure to a verse. That's real, but it's also limited. Repetition builds familiarity, not necessarily depth.
 
-If you want the verse to actually mean something beyond decoration, pair the wallpaper with something that makes you engage with the text, not just glance at it. FaithLock, for example, shows a Home Screen widget with a verse of the day, and separately uses verses from the [complete Berean Standard Bible library of 31,000+ verses](/) as the unlock mechanism for distracting apps: you read a verse and answer a short quiz about it before a blocked app opens. It's a different kind of exposure than a wallpaper, active instead of passive, and the two work well together rather than as substitutes for each other.
+If you want the verse to actually mean something beyond decoration, pair the wallpaper with something that makes you engage with the text, not just glance at it. FaithLock, for example, shows a Home Screen widget with a verse of the day, and separately [blocks distracting apps](/) until you answer a short Bible verse quiz or pray, whichever you choose. It's a different kind of exposure than a wallpaper, active instead of passive, and the two work well together rather than as substitutes for each other.
 
 ---
 

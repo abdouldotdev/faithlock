@@ -139,7 +139,7 @@ All five were free to download as of 2026-08-16. Hallow and Amen have paid tiers
 
 The chaplet is short enough that time is never the honest obstacle. The obstacle is that the seven minutes get intercepted, usually by the phone you were going to pray with.
 
-If that is the pattern, the practical fix is blocking rather than willpower. [FaithLock](/) is an iOS app that blocks chosen apps on a schedule using Apple's Family Controls, and puts a Bible verse with a short question in front of you when you try to open one during a locked window. It is confessionally neutral in what it does (block apps, show a verse) but its verse library is the Berean Standard Bible, a Protestant translation that omits the deuterocanonical books, and it carries no chaplet, no Rosary and no Catholic devotional texts. Pair it with one of the apps above rather than expecting it to replace them.
+If that is the pattern, the practical fix is blocking rather than willpower. [FaithLock](/) is an iOS app that blocks chosen apps on a schedule using Apple's Family Controls, and asks for a short Bible verse quiz or a prayer when you try to open one during a locked window. It is confessionally neutral in what it does (block apps, show a verse) but its verse library is the Berean Standard Bible, a Protestant translation that omits the deuterocanonical books, and it carries no chaplet, no Rosary and no Catholic devotional texts. Pair it with one of the apps above rather than expecting it to replace them.
 
 <p><a href="https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209">Get FaithLock on the App Store</a></p>
 

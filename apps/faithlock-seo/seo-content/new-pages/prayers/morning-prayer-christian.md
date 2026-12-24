@@ -43,7 +43,7 @@ There's no required length or formula for a prayer for this morning. It can be a
 - Notice which of the four prayers you skip most often. That's usually the one you need most.
 
 ## Next Steps
-[FaithLock](/) builds Prayer 4 into your actual morning routine. When you try to open a blocked app, it shows you a Bible verse and a short quiz about it before you get any further, so Scripture meets you before the scroll does.
+[FaithLock](/) builds Prayer 4 into your actual morning routine. When you try to open a blocked app, it asks you to answer a short Bible verse quiz or pray before you get any further, so Scripture meets you before the scroll does.
 
 ## Frequently Asked Questions
 

@@ -8,14 +8,14 @@ meta_description: "Compare FaithLock's Bible-verse unlock challenge with one sec
 
 ## Quick Verdict
 
-- **Choose FaithLock if** you want an iOS app that uses a Bible verse and quiz question as the unlock challenge for blocked apps.
+- **Choose FaithLock if** you want an iOS app that uses a Bible verse quiz or a prayer as the unlock step for blocked apps.
 - **Choose one sec if** you want a pause or reflection before opening a distracting app, with optional blocking mode and support across iOS, Android, and desktop browsers.
 
 Neither approach proves an installation, subscription, or revenue outcome. They change the moment before an app opens in different ways.
 
 ## FaithLock in 30 Seconds
 
-FaithLock is an iOS app that uses Apple's Family Controls (Screen Time) API to shield distracting apps. When you try to open a blocked app, the unlock flow shows a Bible verse and asks a quiz question about it. FaithLock also supports scheduled lock times and prayer reminders. It requires iOS 13.0 or later and offers a trial terms are not stated in the verified sources; current subscription amounts are not stated here because the App Store listing does not provide a stable period for every displayed amount.
+FaithLock is an iOS app that uses Apple's Family Controls (Screen Time) API to shield distracting apps. When you try to open a blocked app, you choose between a Bible verse quiz and a guided audio or written prayer. FaithLock also supports scheduled lock times and prayer reminders. It requires iOS 13.0 or later and is free to download, with Premium at $6.99/week or $39.99/year in the US App Store.
 
 ## one sec in 30 Seconds
 
@@ -27,18 +27,18 @@ The official one sec site reports 57% fewer app openings on average and links to
 
 | Feature | FaithLock | one sec |
 |---|---|---|
-| Intervention | Bible verse plus quiz question | Breathing, reflection, and other configurable interventions |
+| Intervention | Bible verse quiz or prayer (your choice) | Breathing, reflection, and other configurable interventions |
 | Default access model | Shielded app remains unavailable until the challenge is completed | Pause before access; official iOS listing says access is delayed rather than blocked completely by default |
 | Optional stronger control | Apple Family Controls app shields and schedules | Official site documents blocking mode and scheduled blocks |
 | Platforms verified in official sources | iOS | iOS, Android, and desktop browser extension |
 | Evidence claim | Product behavior is documented in FaithLock's code and App Store listing | Official one sec site reports 57% fewer app openings on average and cites peer-reviewed research |
-| Pricing | Not stated here; App Store offers a 3-day free trial | Not stated here; current offers vary by platform and listing |
+| Pricing | Free to download; Premium $6.99/week or $39.99/year | Not stated here; current offers vary by platform and listing |
 
 ## Key Differences
 
 ### Scripture challenge vs intentional pause
 
-FaithLock turns the unlock moment into a short Scripture interaction: read a verse, then answer the associated quiz question. one sec inserts an interruption such as breathing or reflection and then lets the user decide whether to continue, unless a blocking mode or schedule is configured.
+FaithLock turns the unlock moment into a short moment of Scripture or prayer: answer a verse quiz, or pray with guided audio or in writing. one sec inserts an interruption such as breathing or reflection and then lets the user decide whether to continue, unless a blocking mode or schedule is configured.
 
 ### Stronger barrier vs lower-friction intervention
 
@@ -54,7 +54,7 @@ one sec's official site reports a 57% average reduction in app openings and link
 
 ## Which Should You Choose?
 
-**Choose FaithLock** if a Bible verse and quiz question are the kind of intentional friction you want, and you use iOS.
+**Choose FaithLock** if a Bible verse quiz or a prayer is the kind of intentional friction you want, and you use iOS.
 
 **Choose one sec** if you prefer breathing or reflection interventions, need Android or browser coverage, or want the option to configure either a pause or a stronger block.
 

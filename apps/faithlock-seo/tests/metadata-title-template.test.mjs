@@ -5,6 +5,8 @@ import path from 'node:path'
 import test from 'node:test'
 import { fileURLToPath } from 'node:url'
 
+import { withoutSiteSuffix } from '../lib/meta-description.ts'
+
 const here = path.dirname(fileURLToPath(import.meta.url))
 const appRoot = path.resolve(here, '..')
 const targets = [
@@ -68,4 +70,13 @@ test('letting-go CTR variant keeps title, meta description, H1 source, and artic
     lettingGoBodySha256,
     'the SEO experiment must not change the article body',
   )
+})
+
+test('a CMS title that already ends with the site name does not get it twice', () => {
+  assert.equal(
+    withoutSiteSuffix('Christian Digital Detox: A Faith-Based Guide to Unplugging | FaithLock'),
+    'Christian Digital Detox: A Faith-Based Guide to Unplugging',
+  )
+  assert.equal(withoutSiteSuffix('Digital Sabbath | Guide'), 'Digital Sabbath | Guide')
+  assert.equal(withoutSiteSuffix(undefined), undefined)
 })

@@ -93,7 +93,7 @@ If what you actually want is a fresh, curated verse every single day without man
 
 ## What About FaithLock?
 
-[FaithLock](/) isn't a wallpaper app; it doesn't add verse images to your Lock Screen or Home Screen photo library. What it does instead: it shows a Home Screen widget with your verse of the day, and separately, it blocks distracting apps using Apple's Screen Time technology. When you try to open a blocked app, a verse from the complete BSB (Berean Standard Bible) library of 31,000+ verses appears, and you answer a short quiz about it before the app unlocks.
+[FaithLock](/) isn't a wallpaper app; it doesn't add verse images to your Lock Screen or Home Screen photo library. What it does instead: it shows a Home Screen widget with your verse of the day, and separately, it blocks distracting apps using Apple's Screen Time technology. When you try to open a blocked app, you answer a short Bible verse quiz or pray before it unlocks.
 
 If a wallpaper gives you passive exposure to Scripture, FaithLock adds active engagement at the exact moment you'd otherwise be reaching for a distracting app. The two aren't competing approaches; a lot of people run both.
 

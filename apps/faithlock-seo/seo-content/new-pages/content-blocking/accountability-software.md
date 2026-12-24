@@ -100,7 +100,7 @@ One consistent finding across the category: every one of these is subscription o
 
 Since readers arrive here from adjacent searches: **FaithLock is not accountability software.** It sends no reports, has no partner feature, and nobody else sees anything about your usage.
 
-[FaithLock](/) is an iOS app that shields apps you choose using Apple's Family Controls API, where reopening one requires reading a Bible verse and answering a fill-in-the-blank question about it. The accountability in it, if you want to call it that, is to yourself in the moment rather than to another person afterward. It is a different mechanism aimed at a different failure, and if what you need is somebody else knowing, it does not provide that.
+[FaithLock](/) is an iOS app that shields apps you choose using Apple's Family Controls API, and lets you reopen one with a fill-in-the-blank Bible verse quiz or a prayer, whichever you choose. The accountability in it, if you want to call it that, is to yourself in the moment rather than to another person afterward. It is a different mechanism aimed at a different failure, and if what you need is somebody else knowing, it does not provide that.
 
 <a href="https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209">Get FaithLock on the App Store</a>
 

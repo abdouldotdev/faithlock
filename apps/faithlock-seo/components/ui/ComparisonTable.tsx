@@ -1,4 +1,5 @@
 import { Competitor } from '@/lib/types'
+import { hasFeatureData, withoutPlaceholder } from '@/lib/competitor-list'
 
 interface ComparisonTableProps {
   faithlock: {
@@ -49,6 +50,9 @@ export default function ComparisonTable({
   faithlock,
   competitor,
 }: ComparisonTableProps) {
+  // Without data for the other app, its column would be a list of blank cells:
+  // show what FaithLock offers instead.
+  const showCompetitor = hasFeatureData(competitor.features)
   const featureKeys = Object.keys(FEATURE_LABELS)
 
   return (
@@ -63,10 +67,12 @@ export default function ComparisonTable({
                 <span className="text-xs font-semibold text-cozy-primary">FaithLock</span>
                 {renderFeatureValue(faithlock.features[key] as boolean | string)}
               </div>
-              <div className="flex items-center gap-2">
-                <span className="text-xs font-semibold text-cozy-ink-muted">{competitor.name}</span>
-                {renderFeatureValue(competitor.features[key as keyof typeof competitor.features])}
-              </div>
+              {showCompetitor && (
+                <div className="flex items-center gap-2">
+                  <span className="text-xs font-semibold text-cozy-ink-muted">{competitor.name}</span>
+                  {renderFeatureValue(competitor.features[key as keyof typeof competitor.features])}
+                </div>
+              )}
             </div>
           </div>
         ))}
@@ -83,9 +89,11 @@ export default function ComparisonTable({
               <th className="text-center p-5 w-44 bg-cozy-peach">
                 <span className="font-bold text-cozy-primary-dark text-sm">FaithLock</span>
               </th>
-              <th className="text-center p-5 w-44">
-                <span className="font-medium text-cozy-ink-muted text-sm">{competitor.name}</span>
-              </th>
+              {showCompetitor && (
+                <th className="text-center p-5 w-44">
+                  <span className="font-medium text-cozy-ink-muted text-sm">{competitor.name}</span>
+                </th>
+              )}
             </tr>
           </thead>
           <tbody>
@@ -98,9 +106,11 @@ export default function ComparisonTable({
                 <td className="p-4 text-center bg-cozy-peach/30">
                   {renderFeatureValue(faithlock.features[key] as boolean | string)}
                 </td>
-                <td className="p-4 text-center">
-                  {renderFeatureValue(competitor.features[key as keyof typeof competitor.features])}
-                </td>
+                {showCompetitor && (
+                  <td className="p-4 text-center">
+                    {renderFeatureValue(competitor.features[key as keyof typeof competitor.features])}
+                  </td>
+                )}
               </tr>
             ))}
 
@@ -110,9 +120,11 @@ export default function ComparisonTable({
               <td className="p-4 text-center text-sm text-cozy-primary-dark bg-cozy-peach/30 font-semibold">
                 {faithlock.price}
               </td>
-              <td className="p-4 text-center text-sm text-cozy-ink/70">
-                {competitor.price}
-              </td>
+              {showCompetitor && (
+                <td className="p-4 text-center text-sm text-cozy-ink/70">
+                  {withoutPlaceholder(competitor.price)}
+                </td>
+              )}
             </tr>
 
             {/* Platforms */}
@@ -121,9 +133,11 @@ export default function ComparisonTable({
               <td className="p-4 text-center text-sm bg-cozy-peach/30">
                 {faithlock.platforms.join(', ')}
               </td>
-              <td className="p-4 text-center text-sm">
-                {competitor.platforms.join(', ')}
-              </td>
+              {showCompetitor && (
+                <td className="p-4 text-center text-sm">
+                  {competitor.platforms.join(', ')}
+                </td>
+              )}
             </tr>
 
             {/* Rating - only show if FaithLock has data */}

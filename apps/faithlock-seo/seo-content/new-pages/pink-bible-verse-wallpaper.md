@@ -131,7 +131,7 @@ A verse on your lock screen is exposure without effort. You'll see Proverbs 31:2
 
 The catch is that the same repetition that builds familiarity also builds blindness. Around week two, most people stop reading their own wallpaper entirely.
 
-[FaithLock](/) works the other side of that problem on iPhone. It blocks distracting apps using Apple's Screen Time technology, and when you open one it shows a verse from the complete BSB (Berean Standard Bible) library of 31,000+ verses and asks a short question about it before letting you through. You can't skim past a question the way you skim past a background image.
+[FaithLock](/) works the other side of that problem on iPhone. It blocks distracting apps using Apple's Screen Time technology, and when you open one it asks you to answer a short Bible verse quiz or pray before letting you through. It is harder to skim past a question or a prayer than a background image.
 
 [Download FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209) if the passive version has stopped landing. If your pink verse wallpaper is doing its job, leave it alone.
 

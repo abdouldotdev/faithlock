@@ -45,7 +45,7 @@ What's certain is how the prayer spread. A June 1941 obituary in the New York He
 - Pair the prayer with a specific situation you're facing right now. Naming it makes the "wisdom to know the difference" line concrete instead of abstract. If patience is the real issue underneath the restlessness, the [prayer for patience](/resources/prayer-for-patience) pairs well with this one.
 
 ## Next Steps
-[FaithLock](/) puts a moment like this between you and the apps most likely to stir up comparison, outrage, or restlessness. Instead of opening straight into the scroll, you read a Bible verse and answer a short quiz question about it first, a small pause built for exactly the kind of serenity this prayer asks for.
+[FaithLock](/) puts a moment like this between you and the apps most likely to stir up comparison, outrage, or restlessness. Instead of opening straight into the scroll, you answer a short Bible verse quiz or pray first, a small pause built for exactly the kind of serenity this prayer asks for.
 
 ## Frequently Asked Questions
 

@@ -42,7 +42,7 @@ If you'd rather build your own prayer than read one someone else wrote, this thr
 - Revisit yesterday's request tonight and notice what happened with it. That habit builds a track record of paying attention to how God moves. If gratitude is what today needs more of, the [prayer for gratitude](/resources/prayer-for-gratitude) pairs well with this one.
 
 ## Next Steps
-[FaithLock](/) keeps today's verse within reach past your quiet time. When you try to open a blocked app later in the day, it shows you a Bible verse and a short quiz about it first, folding a piece of today's prayer into a moment you'd otherwise hand straight to a screen.
+[FaithLock](/) keeps today's verse within reach past your quiet time. When you try to open a blocked app later in the day, it asks you to answer a short Bible verse quiz or pray first, folding a piece of today's prayer into a moment you'd otherwise hand straight to a screen.
 
 ## Frequently Asked Questions
 

@@ -120,7 +120,7 @@ If you'd rather not make one, most Bible verse wallpaper apps include dark theme
 
 A dark verse wallpaper is a good bedtime choice specifically because it's quiet. It doesn't flash at you when you check the time at 2am, and the verse is there whether or not you engage with it.
 
-That passivity is the tradeoff. A wallpaper you see fifty times a day becomes invisible around day ten, and no amount of contrast fixes that. [FaithLock](/) approaches the problem from the other end on iPhone: it blocks distracting apps using Apple's Screen Time technology, and when you reach for one it shows a verse from the complete BSB (Berean Standard Bible) library of 31,000+ verses along with a short question about it before the app opens. Bedtime scrolling is exactly the moment that mechanism is built for.
+That passivity is the tradeoff. A wallpaper you see fifty times a day becomes invisible around day ten, and no amount of contrast fixes that. [FaithLock](/) approaches the problem from the other end on iPhone: it blocks distracting apps using Apple's Screen Time technology, and when you reach for one it asks you to answer a short Bible verse quiz or pray before the app opens. Bedtime scrolling is exactly the moment that mechanism is built for.
 
 [Download FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209) if a black verse wallpaper alone hasn't been changing what you do at night.
 

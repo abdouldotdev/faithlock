@@ -82,7 +82,7 @@ You can set very long delays, but it's still possible to wait through them. Scre
 Opal's AI interpretations make the data more immediately actionable — it tells you what to change, not just what happened. ScreenZen's data is clear and useful but requires you to draw your own conclusions.
 
 **Is there a screen time app with spiritual content?**
-FaithLock uses Bible verse quizzes as its friction mechanism, replacing waiting periods or breathing exercises with Scripture engagement. Holy Focus uses curated prayers. Both add a faith dimension that secular tools like ScreenZen and Opal don't offer.
+FaithLock uses a Bible verse quiz or a prayer as its friction mechanism, replacing waiting periods or breathing exercises with Scripture engagement. Holy Focus uses curated prayers. Both add a faith dimension that secular tools like ScreenZen and Opal don't offer.
 
 **Do either app work well with Apple's built-in Screen Time?**
 Both work alongside Apple Screen Time but can create conflicts if both are actively blocking the same apps. Most users choose one or the other rather than running both simultaneously.

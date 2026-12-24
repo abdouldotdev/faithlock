@@ -1,5 +1,9 @@
 import { createClient } from 'contentful'
 import { getAllLocalGlossaryEntries, getLocalGlossaryEntryBySlug } from './local-content'
+import { correctFeature, correctFormerFacts } from './cms-corrections'
+import { getCompetitorDisplayName } from './compare-metadata'
+import { getCompareSlug, uniqueCompetitors } from './competitor-list'
+import { Competitor } from './types'
 
 // Local markdown in seo-content/new-pages is now the source of truth for /resources
 // content. Contentful is kept only as a fallback for entries that haven't been
@@ -39,6 +43,11 @@ async function safeGetEntries(query: Record<string, unknown>) {
   }
 }
 
+const correctGlossaryEntry = (entry: GlossaryEntry): GlossaryEntry => ({
+  ...entry,
+  fields: correctFormerFacts(entry.fields),
+})
+
 type GlossaryEntry = {
   sys: { id: string; createdAt: string; updatedAt: string }
   fields: Record<string, unknown>
@@ -47,10 +56,11 @@ type GlossaryEntry = {
 // ─── Competitors (Comparison Pages) ───
 
 export async function getAllCompetitors() {
-  return safeGetEntries({
+  const items = await safeGetEntries({
     content_type: 'competitor',
     order: ['-fields.downloads'],
   })
+  return uniqueCompetitors(items)
 }
 
 export async function getCompetitorBySlug(slug: string) {
@@ -83,7 +93,7 @@ export async function getAllGlossaryTerms(): Promise<GlossaryEntry[]> {
         limit,
         skip,
       })) as GlossaryEntry[]
-      contentfulItems.push(...items)
+      contentfulItems.push(...items.map(correctGlossaryEntry))
       if (items.length < limit) break
       skip += limit
     }
@@ -114,7 +124,7 @@ export async function getGlossaryTermBySlug(slug: string): Promise<GlossaryEntry
     'fields.slug': slug,
     limit: 1,
   })) as GlossaryEntry[]
-  return items[0] || null
+  return items[0] ? correctGlossaryEntry(items[0]) : null
 }
 
 export async function getGlossaryTermsByCategory(category: string): Promise<GlossaryEntry[]> {
@@ -132,16 +142,20 @@ export async function getGlossaryTermsByCategory(category: string): Promise<Glos
   const contentfulOnly = items.filter(
     (item) => !localSlugs.has((item.fields as { slug?: string })?.slug || '')
   )
-  return [...(localEntries as unknown as GlossaryEntry[]), ...contentfulOnly]
+  return [
+    ...(localEntries as unknown as GlossaryEntry[]),
+    ...contentfulOnly.map(correctGlossaryEntry),
+  ]
 }
 
 // ─── Features (Feature Pages) ───
 
 export async function getAllFeatures() {
-  return safeGetEntries({
+  const items = await safeGetEntries({
     content_type: 'feature',
     order: ['fields.name'],
   })
+  return items.map(correctFeature)
 }
 
 export async function getFeatureBySlug(slug: string) {
@@ -150,7 +164,7 @@ export async function getFeatureBySlug(slug: string) {
     'fields.slug': slug,
     limit: 1,
   })
-  return items[0] || null
+  return items[0] ? correctFeature(items[0]) : null
 }
 
 // ─── Utility: Get all content for sitemap ───
@@ -189,11 +203,10 @@ export async function getAllContentForFooter() {
 
   return {
     competitors: competitors.map((c) => {
-      const f = c.fields as Record<string, unknown>
-      const slug = f.slug as string
+      const slug = c.fields.slug as string
       return {
-        slug: slug.startsWith('faithlock-vs-') ? slug : `faithlock-vs-${slug}`,
-        name: f.name as string,
+        slug: getCompareSlug(slug),
+        name: getCompetitorDisplayName(c.fields as unknown as Competitor, slug),
       }
     }),
     glossaryTerms: glossaryTerms.map((t) => {

@@ -5,6 +5,7 @@ import { Competitor } from '@/lib/types'
 import { SITE_URL } from '@/lib/constants'
 import ComparisonTemplate from '@/components/templates/ComparisonTemplate'
 import SchemaMarkup from '@/components/seo/SchemaMarkup'
+import { getCompareSlug, withoutPlaceholder } from '@/lib/competitor-list'
 import {
   getComparisonDescription,
   getComparisonTitle,
@@ -13,12 +14,7 @@ import {
 
 export async function generateStaticParams() {
   const competitors = await getAllCompetitors()
-  return competitors.map((c) => {
-    const slug = c.fields.slug as string
-    return {
-      slug: slug.startsWith('faithlock-vs-') ? slug : `faithlock-vs-${slug}`,
-    }
-  })
+  return competitors.map((c) => ({ slug: getCompareSlug(c.fields.slug as string) }))
 }
 
 export async function generateMetadata({
@@ -91,11 +87,9 @@ export default async function ComparisonPage({
   // Fetch all competitors for dynamic related links
   const allCompetitors = await getAllCompetitors()
   const otherCompetitors = allCompetitors
-    .filter((c) => (c.fields.slug as string) !== competitorSlug)
+    .filter((c) => getCompareSlug(c.fields.slug as string) !== getCompareSlug(params.slug))
     .map((c) => ({
-      slug: (c.fields.slug as string).startsWith('faithlock-vs-')
-        ? (c.fields.slug as string)
-        : `faithlock-vs-${c.fields.slug as string}`,
+      slug: getCompareSlug(c.fields.slug as string),
       name: getCompetitorDisplayName(c.fields as unknown as Competitor, c.fields.slug as string),
     }))
 
@@ -118,6 +112,7 @@ export default async function ComparisonPage({
     },
   }
 
+  const price = withoutPlaceholder(fields.price)
   const comparisonSchema = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
@@ -134,11 +129,7 @@ export default async function ComparisonPage({
         name: displayName,
         applicationCategory: 'LifestyleApplication',
         operatingSystem: fields.platforms?.join(', ') || 'iOS',
-        offers: {
-          '@type': 'Offer',
-          price: fields.price || '0',
-          priceCurrency: 'USD',
-        },
+        ...(price ? { offers: { '@type': 'Offer', price, priceCurrency: 'USD' } } : {}),
         // Only include real rating data — never fabricate reviewCount
         ...(fields.rating
           ? {

@@ -8,7 +8,7 @@ meta_description: "Freedom is the broader cross-device option; Opal focuses on f
 
 ## Short answer
 
-Choose **Freedom** when you want one blocker that covers your phone, computer, browser, and recurring focus schedules. Choose **Opal** when you want a focus app available on iPhone, Mac, and Android and prefer timed focus sessions. **FaithLock** is a different fit: it is an iOS app that combines app blocking with a Bible verse and quiz before you return to a blocked app.
+Choose **Freedom** when you want one blocker that covers your phone, computer, browser, and recurring focus schedules. Choose **Opal** when you want a focus app available on iPhone, Mac, and Android and prefer timed focus sessions. **FaithLock** is a different fit: it is an iOS app that combines app blocking with a Bible verse quiz or a prayer before you return to a blocked app.
 
 There is no responsible universal winner. The right choice depends on whether your distraction problem is cross-device coverage, a timed focus routine, or a faith-based unlock step.
 
@@ -18,7 +18,7 @@ There is no responsible universal winner. The right choice depends on whether yo
 |---|---|---|
 | Freedom | Blocking apps, websites, or the internet; iOS, Android, Mac, Windows, and Chrome coverage; advanced and recurring schedules; Locked Mode | A claim that Freedom is harder to bypass than Opal on every device |
 | Opal | Focus sessions with a chosen length; availability on iPhone, Mac, and Android; focus milestones and rewards | A claim that Opal has the strongest blocking, the best analytics, or a specific current price |
-| FaithLock | iOS app blocking; a Bible verse and question at the unlock step; scheduled lock times and prayer-focused features | Cross-platform coverage, Android support, or a claim that it replaces a desktop blocker |
+| FaithLock | iOS app blocking; a Bible verse quiz or a prayer at the unlock step; scheduled lock times and prayer-focused features | Cross-platform coverage, Android support, or a claim that it replaces a desktop blocker |
 
 ## Freedom: the cross-device choice
 
@@ -32,7 +32,7 @@ This comparison does not rank Opal's blocking strength, analytics, or pricing. T
 
 ## FaithLock: a faith-based iPhone alternative
 
-FaithLock is an iOS app that blocks distracting apps using Apple's Family Controls (Screen Time) API. When you try to open a blocked app, FaithLock shows a Bible verse and asks a question about it before unlocking. The official App Store listing also describes scheduled lock times, prayer reminders, and Scripture-focused tracking.
+FaithLock is an iOS app that blocks distracting apps using Apple's Family Controls (Screen Time) API. When you try to open a blocked app, FaithLock asks for a Bible verse quiz or a prayer before unlocking. The official App Store listing also describes scheduled lock times, prayer reminders, and Scripture-focused tracking.
 
 FaithLock is not a cross-platform replacement for Freedom or Opal. Its differentiator is the prayer-and-Scripture unlock workflow on iPhone. If you want that workflow, verify current iOS capabilities and App Store terms before choosing.
 
@@ -68,7 +68,7 @@ Freedom's official site says it blocks apps, websites, or the entire internet an
 
 **How is FaithLock different?**
 
-FaithLock is an iOS app that combines app blocking with a Bible verse and a question at the unlock step. It is designed for a prayer-and-Scripture workflow, not cross-device blocking.
+FaithLock is an iOS app that combines app blocking with a Bible verse quiz or a prayer at the unlock step. It is designed for a prayer-and-Scripture workflow, not cross-device blocking.
 
 **Where can I verify these claims?**
 

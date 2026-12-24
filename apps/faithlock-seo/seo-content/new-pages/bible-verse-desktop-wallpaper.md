@@ -118,7 +118,7 @@ A common approach: a strength or focus verse on your primary work monitor, and a
 
 A desktop wallpaper works your work hours. Your phone is where most people actually lose time, and it's a different problem than what's sitting behind your spreadsheets. If you're also setting up a phone wallpaper, our [iPhone Bible verse wallpaper guide](/resources/iphone-bible-verse-wallpaper) and [lock screen guide](/resources/lock-screen-bible-verse-wallpaper) cover that setup in full.
 
-For the phone specifically, some people want more than passive exposure. [FaithLock](/) blocks distracting apps using Apple's Screen Time technology and shows a verse from the complete BSB (Berean Standard Bible) library of 31,000+ verses when you try to open one, requiring you to answer a short quiz about it before the app unlocks. It's an iOS-only app, and it's a different kind of tool than a desktop wallpaper: worth mentioning here mainly because the two work well as a pair, one for your work screen and one for the phone you keep reaching for during breaks from it.
+For the phone specifically, some people want more than passive exposure. [FaithLock](/) blocks distracting apps using Apple's Screen Time technology and, when you try to open one, asks you to answer a short Bible verse quiz or pray before the app unlocks. It's an iOS-only app, and it's a different kind of tool than a desktop wallpaper: worth mentioning here mainly because the two work well as a pair, one for your work screen and one for the phone you keep reaching for during breaks from it.
 
 ---
 

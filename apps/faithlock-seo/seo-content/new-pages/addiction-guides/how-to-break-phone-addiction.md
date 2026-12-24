@@ -133,7 +133,7 @@ Native tools are the honest first stop. iOS Screen Time and Android Digital Well
 
 The weakness is the same on both platforms: the limit screen has a dismiss button. On iOS it says Ignore Limit, and most people tap it within the first week. You can close that gap by having someone else set the Screen Time passcode.
 
-If you want the pause to do something rather than just delay you, a Scripture-based blocker is one option. [FaithLock](/) is an iOS app that uses Apple's Family Controls API to shield the apps you choose, and to reopen one you read a Bible verse and answer a fill-in-the-blank question about it, drawn from the complete Berean Standard Bible library of 31,000 or more verses. It also tracks reading and prayer streaks, and offers a 3-day free trial. It is a self-discipline tool, not a monitoring tool, and it does not exist on Android.
+If you want the pause to do something rather than just delay you, a Scripture-based blocker is one option. [FaithLock](/) is an iOS app that uses Apple's Family Controls API to shield the apps you choose, and to reopen one, you choose how: answer a fill-in-the-blank quiz on a Bible verse, or pray with a guided audio or written prayer. It also tracks reading and prayer streaks, and is free to download, with a paid Premium plan. It is a self-discipline tool, not a monitoring tool, and it does not exist on Android.
 
 If a plain timer is enough for you, use the plain timer. Most of this plan for how to break phone addiction works with no app at all, and the steps that cost nothing are the ones carrying the most weight.
 

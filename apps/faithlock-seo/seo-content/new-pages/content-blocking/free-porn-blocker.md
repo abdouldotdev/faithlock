@@ -103,7 +103,7 @@ If any of this is tangled up with thoughts of self-harm or a crisis of any kind,
 
 To be direct, since this page is about free tools and a reader could reasonably wonder: **FaithLock is neither free nor a porn blocker.** It is a subscription app, it does not filter web content, and it does not report to anyone.
 
-[FaithLock](/) is an iOS app that shields apps you choose using Apple's Family Controls API, where reopening one requires reading a Bible verse and answering a question about it. If your issue is reaching for an app on autopilot, it addresses that. If your issue is filtering what a browser can load, use the free options above instead.
+[FaithLock](/) is an iOS app that shields apps you choose using Apple's Family Controls API, and lets you reopen one with a fill-in-the-blank Bible verse quiz or a prayer, whichever you choose. If your issue is reaching for an app on autopilot, it addresses that. If your issue is filtering what a browser can load, use the free options above instead.
 
 <a href="https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209">Get FaithLock on the App Store</a>
 

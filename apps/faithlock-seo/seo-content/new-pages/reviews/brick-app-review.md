@@ -168,7 +168,7 @@ FaithLock blocks the same kind of distracting apps using Apple's Screen Time API
 
 - **Opal**: if you'd rather keep everything in software, with a free tier plus a paid Deep Focus mode for stricter blocking
 - **Unpluq**: if you like the physical tap concept but want a smaller keychain tag instead of a standalone device
-- **FaithLock**: if you want apps blocked through Apple's Screen Time API without buying hardware, and you'd rather the way back in be a Bible verse quiz than a tap. FaithLock uses the same Screen Time API foundation many blockers rely on, but instead of a hard lock you try to defeat, it turns the moment you reach for a blocked app into a moment of reflection.
+- **FaithLock**: if you want apps blocked through Apple's Screen Time API without buying hardware, and you'd rather the way back in be a Bible verse quiz or a prayer than a tap. FaithLock uses the same Screen Time API foundation many blockers rely on, but instead of a hard lock you try to defeat, it turns the moment you reach for a blocked app into a moment of reflection.
 
 ---
 

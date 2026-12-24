@@ -110,7 +110,7 @@ meta_description: "Scripture for courage, spiritual battle, and everyday enduran
 
 2. **Say the verse out loud before the moment you need it, not during it.** Courage and endurance in these verses show up as commands you obey ahead of time, not feelings that arrive on schedule. Read your chosen verse in the morning, before the hard conversation or the long day starts.
 
-3. **Put one where autopilot usually wins.** FaithLock unlocks blocked apps by having you read a Bible verse and answer a quiz question about it, so a verse like Psalm 73:26 or Philippians 4:13 becomes something you actually engage with in the moment you reach for your phone, instead of scrolling past it.
+3. **Put one where autopilot usually wins.** FaithLock unlocks blocked apps with a Bible verse quiz or a prayer. Choose the quiz and a verse like Psalm 73:26 or Philippians 4:13 becomes something you actually engage with in the moment you reach for your phone, instead of scrolling past it.
 
 4. **Revisit the same verse across a whole hard season instead of rotating through all twelve in a week.** Let it become memorized through repetition, the way David had clearly internalized Exodus 15:2's imagery long before he wrote Psalm 18.
 

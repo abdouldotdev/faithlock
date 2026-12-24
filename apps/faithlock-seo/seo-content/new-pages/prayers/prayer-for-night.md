@@ -39,7 +39,7 @@ The lights are off but your mind isn't. A prayer for night is for the specific h
 - On nights sleep genuinely won't come, don't fight it in frustration. Pray, rest your body even without sleeping, and trust that tomorrow's tiredness is smaller than tonight's anxiety.
 
 ## Next Steps
-[FaithLock](/) can be part of that last-scroll moment. Opening a blocked app after dark means reading a Bible verse and answering a short quiz about it first, a small pause that makes it easier to put the phone down and actually go to sleep.
+[FaithLock](/) can be part of that last-scroll moment. Opening a blocked app after dark means answering a short Bible verse quiz or praying first, a small pause that makes it easier to put the phone down and actually go to sleep.
 
 ## Frequently Asked Questions
 

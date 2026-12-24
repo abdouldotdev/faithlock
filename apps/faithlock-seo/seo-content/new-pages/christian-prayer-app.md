@@ -106,16 +106,16 @@ Abide, under Guideposts since 2022, offers 2,000+ guided meditations and prayers
 
 FaithLock blocks distracting apps on iPhone using Apple's Family Controls (Screen Time) API. Its prayer features go beyond the unlock mechanic: guided audio prayers with a synced script, written prayer journaling, and verse memorization tracking are all built into the app. It also supports scheduled lock times, including morning devotion and bedtime windows, plus prayer reminders throughout the day, and you can pray aloud using the microphone if you choose.
 
-**What stands out**: Unlike the other four apps, FaithLock doesn't wait for you to open it. It intercepts the moment you reach for a distracting app and turns that moment into a Bible verse quiz, backed by real guided prayer and journaling features once you're in the app.
+**What stands out**: Unlike the other four apps, FaithLock doesn't wait for you to open it. It intercepts the moment you reach for a distracting app and turns that moment into a Bible verse quiz or a prayer, backed by real guided prayer and journaling features once you're in the app.
 
 **Where it falls short**: It's iOS only, with no Android version. It's newer than Hallow or Abide, so its guided prayer library is smaller, and it's primarily a blocking tool with prayer features attached, not a dedicated prayer content library first.
 
 | Detail | Info |
 |--------|------|
 | Rating | New app, still building reviews |
-| Price | Premium pricing not stated in the verified sources or pricing not stated in the verified sources |
+| Price | Free to download; Premium $6.99/week or $39.99/year |
 | Platforms | iOS |
-| Standout feature | Bible verse quiz unlock plus guided audio prayer and journaling |
+| Standout feature | Bible verse quiz or prayer unlock, plus guided audio prayer and journaling |
 
 [Download on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209)
 
@@ -129,7 +129,7 @@ FaithLock blocks distracting apps on iPhone using Apple's Family Controls (Scree
 | Echo Prayer | iOS, macOS, Android | Free; from ~$2.99/mo | Prayer list, tags, sharing | Organizing prayer requests |
 | PrayerMate | iOS, Android | Free, donation-run | Live feeds from partner ministries | No-cost, non-commercial |
 | Abide | iOS, Android | Free trial; $9.99/mo or $39.99/yr | Prayers tied to Bible passages | Scripture-anchored prayer |
-| FaithLock | iOS | Premium pricing not stated in the verified sources or pricing not stated in the verified sources | Bible verse and prayer unlock, audio prayer, journal | App-blocking tied to prayer |
+| FaithLock | iOS | Premium $6.99/week or $39.99/year | Bible verse and prayer unlock, audio prayer, journal | App-blocking tied to prayer |
 
 ---
 
@@ -151,13 +151,13 @@ It has real prayer features, guided audio prayer, written journaling, and verse 
 Hallow's content leans Catholic in tradition (the Rosary, Ignatian prayer), but it markets itself to Christians broadly and includes general prayer and Bible content that isn't Catholic-specific.
 
 **Can I use a prayer app and an app blocker at the same time?**
-Yes, and several apps on this list combine both. FaithLock blocks distracting apps and requires a Bible verse quiz to unlock them, while also offering its own guided prayer and journaling features, so it functions as both at once.
+Yes, and several apps on this list combine both. FaithLock blocks distracting apps and asks for a Bible verse quiz or a prayer to unlock them, while also offering its own guided prayer and journaling features, so it functions as both at once.
 
 **Which app is best for praying with a group or church?**
 Echo Prayer supports sharing prayer requests with a group, replacing an old-school prayer chain. PrayerMate pulls in live content from partner churches and charities automatically.
 
 **Are these apps free to download?**
-Hallow, Echo Prayer, PrayerMate, and Abide are free to download, with Hallow, Echo Prayer, and Abide reserving parts of their experience behind a paid tier and PrayerMate staying free throughout, funded by donations. FaithLock's Premium tier is pricing not stated in the verified sources or pricing not stated in the verified sources.
+Hallow, Echo Prayer, PrayerMate, and Abide are free to download, with Hallow, Echo Prayer, and Abide reserving parts of their experience behind a paid tier and PrayerMate staying free throughout, funded by donations. FaithLock's Premium tier is $6.99/week or $39.99/year.
 
 ---
 

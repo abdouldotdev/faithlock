@@ -12,7 +12,7 @@ meta_description: "A screen time management app should report, schedule, and enf
 - **Best scheduling**: Jomo, with schedules, usage limits, category blocking, and a multi-day Strict Mode
 - **Best across devices**: Freedom, the only tool here that manages phone and computer from one block list
 - **Best free starting point**: Apple's built-in Screen Time, already on your iPhone and costing nothing
-- **Best for habit replacement**: FaithLock, which gates the unlock behind a Bible verse quiz instead of a timer
+- **Best for habit replacement**: FaithLock, which gates the unlock behind a Bible verse quiz or a prayer instead of a timer
 - **Best light-touch option**: ScreenZen, free, delay-based, no subscription
 - **Worth knowing before you pay**: a screen time management app on iOS can be weakened through Settings, Screen Time. Opal, Freedom, and AppBlock all say so in their own documentation or developer replies.
 
@@ -116,18 +116,18 @@ Freedom is the only tool here that treats your devices as a single environment. 
 
 **Best for**: Replacing the scroll rather than only measuring it
 
-FaithLock blocks apps through Apple's Family Controls (Screen Time) API, so the enforcement layer is the same one Opal and Jomo use. The difference is the unlock. When you reach for a blocked app, you get a Bible verse and a fill-in-the-blank quiz question about it, drawn from the complete BSB (Berean Standard Bible) library of 31,000+ verses. Answering is the way through.
+FaithLock blocks apps through Apple's Family Controls (Screen Time) API, so the enforcement layer is the same one Opal and Jomo use. The difference is the unlock. When you reach for a blocked app, you choose between a fill-in-the-blank quiz on a Bible verse and a guided audio or written prayer. Either one is the way through.
 
 Around that sit scheduled lock times for morning devotion, work hours, and bedtime, prayer reminders through the day, streak tracking with badges and a streak-freeze system, guided audio prayers, written prayer journaling, verse memorization, and a home screen widget showing the verse of the day. A 30-day commitment ritual during onboarding frames the whole thing as a covenant rather than a limit.
 
-**Where it falls short**: iOS only. No Android version exists. It is a self-accountability tool with no parental control or family account features, so it is the wrong choice for supervising someone else. And the quiz mechanism only works if Scripture is something you want more of; if it is not, one of the secular options here will serve you better.
+**Where it falls short**: iOS only. No Android version exists. It is a self-accountability tool with no parental control or family account features, so it is the wrong choice for supervising someone else. And the quiz or prayer only works if Scripture is something you want more of; if it is not, one of the secular options here will serve you better.
 
 | Detail | Info |
 |---|---|
-| Price | Subscription with a 3-day free trial |
+| Price | Free to download; Premium $6.99/week or $39.99/year (US App Store) |
 | Reporting | Streaks, badges, prayer and Scripture-reading stats |
 | Scheduling | Scheduled lock times (morning devotion, work hours, bedtime) |
-| Enforcement | Family Controls (Screen Time) API, unlock gated on a Bible quiz answer |
+| Enforcement | Family Controls (Screen Time) API, unlock gated on a Bible verse quiz or a prayer |
 
 [Download FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209)
 
@@ -194,7 +194,7 @@ Forest, from SEEKRTECH, is a gamified focus timer. Start a session and a virtual
 | Opal | Free tier; Pro $99.99/yr | Deepest in category | Recurring, calendar-linked | Strong with Deep Focus, opt-in anti-tamper |
 | Jomo | $5.99/mo, $29.99/yr, $99.99 lifetime | On-device analytics | Strongest per dollar | Strong Strict Mode with anti-uninstall |
 | Freedom | $8.99/mo, $3.33/mo annual, $99.50 lifetime | Cross-device history | Synced across devices | Locked Mode, needs a Screen Time passcode |
-| FaithLock | Subscription with a trial terms are not stated in the verified sources | Streaks and badges | Devotion, work, bedtime blocks | Screen Time API, unlock via Bible verse and prayer |
+| FaithLock | Subscription, $6.99/week or $39.99/year | Streaks and badges | Devotion, work, bedtime blocks | Screen Time API, unlock via Bible verse and prayer |
 | ScreenZen | Free with donations | Activity and streaks | Per-app daily limits | Escalating delays, bypassable per reviewers |
 | Clearspace | $6.99/mo, $44.99/yr | Accuracy questioned by reviewers | Editable budgets | Pause screens, Strict Mode |
 | Forest | Free with IAP $0.99 to $35.99 | Focus stats and history | Session-based | Honesty-based unless Deep Focus is on |

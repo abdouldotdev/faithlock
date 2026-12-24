@@ -143,7 +143,7 @@ A digital fast has a problem the food fast does not: the object of the fast is a
 
 Structural fixes first, because they cost nothing. Delete the named app rather than hiding it. Charge the phone outside the bedroom. Turn off every notification that is not a person.
 
-If a schedule is what is missing, [FaithLock](/) is an iOS app that locks chosen apps during chosen windows using Apple's Family Controls, which turns a Lenten intention into an enforced boundary. When you try to open a locked app it shows a Bible verse with a short question about it before continuing, so opening it becomes a decision rather than a reflex.
+If a schedule is what is missing, [FaithLock](/) is an iOS app that locks chosen apps during chosen windows using Apple's Family Controls, which turns a Lenten intention into an enforced boundary. When you try to open a locked app it asks for a short Bible verse quiz or a prayer before continuing, so opening it becomes a decision rather than a reflex.
 
 Be clear about what it is not. It is iOS only. Its verse library is the Berean Standard Bible, a Protestant translation that does not contain the deuterocanonical books, so nothing from Tobit or Sirach will appear in it. It carries no Lenten calendar, no Ash Wednesday readings, no Stations and no Office. It enforces the window; the Lent that goes inside it is yours. Our [catholic prayer app](/resources/catholic-prayer-app) and [catholic bible app](/resources/catholic-bible-app) comparisons cover the apps that carry the actual texts.
 

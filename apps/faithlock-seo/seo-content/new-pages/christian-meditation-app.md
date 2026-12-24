@@ -123,9 +123,9 @@ Soultime offers 200+ guided meditations across categories like peace, forgivenes
 
 FaithLock isn't a meditation app and doesn't try to be. It doesn't have a content library of guided sessions like the five apps above.
 
-What it does is remove the competition for your attention before you get to meditate at all. FaithLock blocks distracting apps on iPhone using Apple's Family Controls (Screen Time) API, and unlocking requires reading a Bible verse from the complete BSB library of 31,000+ verses and answering a quiz question about it. It also supports scheduled lock times, including a morning devotion window, and sends prayer reminders throughout the day.
+What it does is remove the competition for your attention before you get to meditate at all. FaithLock blocks distracting apps on iPhone using Apple's Family Controls (Screen Time) API, and unlocking takes a Bible verse quiz or a guided prayer, whichever you choose. It also supports scheduled lock times, including a morning devotion window, and sends prayer reminders throughout the day.
 
-If the real obstacle to your meditation practice is opening Instagram instead of Hallow or Abide in the first place, that's the problem FaithLock addresses. It's available on iPhone and iPad, and Premium runs pricing not stated in the verified sources or pricing not stated in the verified sources.
+If the real obstacle to your meditation practice is opening Instagram instead of Hallow or Abide in the first place, that's the problem FaithLock addresses. It's available on iPhone and iPad, and Premium runs $6.99/week or $39.99/year.
 
 [Download on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209)
 
@@ -163,7 +163,7 @@ Hallow's content leans Catholic (the Rosary, Ignatian prayer traditions), but th
 Several apps on this list, including Abide and Soultime, include content specifically categorized around anxiety, alongside general peace and gratitude sessions grounded in Scripture. None of these apps are a substitute for professional mental health care.
 
 **Does FaithLock offer guided meditations?**
-No. FaithLock blocks distracting apps and requires a Bible verse quiz to unlock them; it doesn't have a library of guided meditation sessions. Pair it with an app like Hallow or Abide if you want that content.
+No. FaithLock blocks distracting apps and asks for a Bible verse quiz or a prayer to unlock them; it doesn't have a library of guided meditation sessions. Pair it with an app like Hallow or Abide if you want that content.
 
 **Which app is best for sleep-focused meditation?**
 Abide has the deepest sleep content, with 365+ bedtime Bible stories in addition to its meditation library.
