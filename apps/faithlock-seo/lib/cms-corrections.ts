@@ -56,7 +56,7 @@ const DRAFT_LINKS: ReadonlyArray<Replacement> = [
 const DIGITAL_SABBATH_DEFINITION =
   'A digital sabbath is a weekly, intentional break from digital devices—smartphones, computers, tablets, and social media—rooted in the biblical principle of Sabbath rest.'
 
-/** Broken links and working notes to replace in an article, by slug. */
+/** Broken links to replace in an article, by slug. */
 const ARTICLE_REPLACEMENTS: Record<string, ReadonlyArray<Replacement>> = {
   doomscrolling: DRAFT_LINKS,
   'instagram-addiction': DRAFT_LINKS,
@@ -97,16 +97,6 @@ const ARTICLE_REPLACEMENTS: Record<string, ReadonlyArray<Replacement>> = {
   ],
   'digital-sabbath': [
     [
-      `## Metadata
-- **Slug:** digital-sabbath
-- **Meta Title:** Digital Sabbath: Rest from Screens, Reconnect with God | Guide
-- **Meta Description:** What is a digital sabbath? Learn how taking a weekly break from technology honors God's commandment to rest and deepens your spiritual life.
-- **Primary Keyword:** digital sabbath
-
-`,
-      '',
-    ],
-    [
       '- Understanding Digital Wellness and Scripture',
       '- [Prayer for Sabbath Rest](/resources/prayer-for-sabbath-rest)',
     ],
@@ -122,27 +112,43 @@ const ARTICLE_REPLACEMENTS: Record<string, ReadonlyArray<Replacement>> = {
       '- Prayer Practices for Modern Life',
       '- [Prayer for Technology Balance](/resources/prayer-for-technology-balance)',
     ],
-    [
-      `
-
----
-
-**Word Count:** 1,287 words
-**Primary Keyword Frequency:** "digital sabbath" (6 instances)
-**Last Updated:** 2026-02-11`,
-      '',
-    ],
   ],
+}
+
+type RichTextNode = { value?: string; content?: RichTextNode[] }
+
+const nodeText = (node: RichTextNode): string =>
+  (node.value ?? '') + (node.content ?? []).map(nodeText).join('')
+
+/** Drops the working notes of an article, and the separator they leave at its end. */
+function withoutWorkingNotes<B>(blocks: B[], textOf: (block: B) => string): B[] {
+  const kept = blocks.filter((block) => !/^(?:## Metadata\n|\*\*Word Count:\*\*)/.test(textOf(block)))
+  while (kept.length > 0 && textOf(kept[kept.length - 1]).trim() === '---') kept.pop()
+  return kept
+}
+
+/** The article is either Markdown or a Rich Text document with one Markdown block per paragraph. */
+function removeWorkingNotes(article: unknown): unknown {
+  if (typeof article === 'string') {
+    return withoutWorkingNotes(article.split('\n\n'), (block) => block).join('\n\n')
+  }
+  const content = (article as RichTextNode | undefined)?.content
+  return Array.isArray(content)
+    ? { ...(article as RichTextNode), content: withoutWorkingNotes(content, nodeText) }
+    : article
 }
 
 /** Corrects a /resources entry: former facts, broken links and working notes. */
 export function correctGlossaryFields(fields: Record<string, unknown>): Record<string, unknown> {
   const slug = fields.slug as string
   const corrected = replaceInStrings(correctFormerFacts(fields), ARTICLE_REPLACEMENTS[slug] ?? [])
-  // This summary was cut from the top of the article, working notes included.
-  return slug === 'digital-sabbath'
-    ? { ...corrected, shortDefinition: DIGITAL_SABBATH_DEFINITION }
-    : corrected
+  if (slug !== 'digital-sabbath') return corrected
+  return {
+    ...corrected,
+    detailedExplanation: removeWorkingNotes(corrected.detailedExplanation),
+    // This summary was cut from the top of the article, working notes included.
+    shortDefinition: DIGITAL_SABBATH_DEFINITION,
+  }
 }
 
 const FEATURE_CORRECTIONS: Record<string, Record<string, unknown>> = {
