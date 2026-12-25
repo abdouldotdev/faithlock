@@ -1,6 +1,6 @@
 import { createClient } from 'contentful'
 import { getAllLocalGlossaryEntries, getLocalGlossaryEntryBySlug } from './local-content'
-import { correctFeature, correctFormerFacts } from './cms-corrections'
+import { correctFeature, correctGlossaryFields } from './cms-corrections'
 import { getCompetitorDisplayName } from './compare-metadata'
 import { getCompareSlug, uniqueCompetitors } from './competitor-list'
 import { Competitor } from './types'
@@ -45,7 +45,7 @@ async function safeGetEntries(query: Record<string, unknown>) {
 
 const correctGlossaryEntry = (entry: GlossaryEntry): GlossaryEntry => ({
   ...entry,
-  fields: correctFormerFacts(entry.fields),
+  fields: correctGlossaryFields(entry.fields),
 })
 
 type GlossaryEntry = {
