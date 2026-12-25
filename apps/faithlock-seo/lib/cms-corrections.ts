@@ -1,35 +1,148 @@
 /**
- * Factual corrections applied to Contentful entries when they are read.
+ * Corrections applied to Contentful entries when they are read.
  *
  * Some live pages exist only in Contentful and still carry FaithLock's former
- * prices, or describe the Bible verse quiz as mandatory. Until those entries
- * are edited in Contentful, the facts from seo-content/rules/FAITHLOCK_FACTS.md
- * are applied here. Delete a correction once its entry is fixed at the source.
+ * prices, describe the Bible verse quiz as mandatory, or show broken links and
+ * working notes. Until those entries are edited in Contentful, they are fixed
+ * here (facts: seo-content/rules/FAITHLOCK_FACTS.md). Delete a correction once
+ * its entry is fixed at the source.
  */
 
+type Replacement = readonly [former: string, current: string]
+
 // No other app on the site uses these amount/period pairs, nor this sentence.
-const FORMER_FACTS: ReadonlyArray<readonly [string, string]> = [
+const FORMER_FACTS: ReadonlyArray<Replacement> = [
   ['$4.99/week', '$6.99/week'],
   ['$24.99/year', '$39.99/year'],
   ['requires you to read a Bible verse', 'asks you to answer a Bible verse quiz or pray'],
 ]
 
-/** Replaces the former facts in every string of a value, rich text included. */
-export function correctFormerFacts<T>(value: T): T {
+/** Applies the replacements, in order, to every string of a value, rich text included. */
+function replaceInStrings<T>(value: T, replacements: ReadonlyArray<Replacement>): T {
   if (typeof value === 'string') {
-    return FORMER_FACTS.reduce(
+    return replacements.reduce(
       (text, [former, current]) => text.split(former).join(current),
       value as string
     ) as unknown as T
   }
-  if (Array.isArray(value)) return value.map((item) => correctFormerFacts(item)) as unknown as T
+  if (Array.isArray(value)) {
+    return value.map((item) => replaceInStrings(item, replacements)) as unknown as T
+  }
   // Plain objects only: leave dates and SDK class instances untouched.
   if (value && Object.getPrototypeOf(value) === Object.prototype) {
     return Object.fromEntries(
-      Object.entries(value).map(([key, item]) => [key, correctFormerFacts(item)])
+      Object.entries(value).map(([key, item]) => [key, replaceInStrings(item, replacements)])
     ) as T
   }
   return value
+}
+
+/** Replaces the former facts in every string of a value, rich text included. */
+export function correctFormerFacts<T>(value: T): T {
+  return replaceInStrings(value, FORMER_FACTS)
+}
+
+// These four articles link to each other through the path of their draft file.
+const DRAFT_LINKS: ReadonlyArray<Replacement> = [
+  ['## Internal Links', '## Related Resources'],
+  ...['doomscrolling', 'instagram-addiction', 'tiktok-addiction', 'youtube-addiction'].map(
+    (slug): Replacement => [
+      `(/sessions/zen-ecstatic-mayer/mnt/outputs/faithlock-seo/day24-glossary/${slug}.md)`,
+      `(/resources/${slug})`,
+    ]
+  ),
+]
+
+const DIGITAL_SABBATH_DEFINITION =
+  'A digital sabbath is a weekly, intentional break from digital devices—smartphones, computers, tablets, and social media—rooted in the biblical principle of Sabbath rest.'
+
+/** Broken links and working notes to replace in an article, by slug. */
+const ARTICLE_REPLACEMENTS: Record<string, ReadonlyArray<Replacement>> = {
+  doomscrolling: DRAFT_LINKS,
+  'instagram-addiction': DRAFT_LINKS,
+  'tiktok-addiction': DRAFT_LINKS,
+  'youtube-addiction': DRAFT_LINKS,
+  'social-media-addiction': [
+    [
+      '[How to Reduce Screen Time: A Faith-Based Approach](#)',
+      '[How to Break Phone Addiction](/resources/how-to-break-phone-addiction)',
+    ],
+    [
+      '[Bible Verses on Self-Control and Discipline](#)',
+      '[Bible Verses About Self-Control](/resources/bible-verses-about-self-control)',
+    ],
+    [
+      '[Digital Detox: Taking a Break from Social Media](#)',
+      '[Christian Digital Detox: A Faith-Based Guide to Unplugging](/resources/digital-detox-christian)',
+    ],
+    ['[FaithLock Premium Features: Accountability and Tracking](#)', '[FaithLock Features](/features)'],
+  ],
+  nomophobia: [
+    [
+      '[Screen Time: Finding Balance in a Digital World](#)',
+      '[Prayer for Technology Balance](/resources/prayer-for-technology-balance)',
+    ],
+    [
+      '[Digital Detox: A Christian Guide](#)',
+      '[Christian Digital Detox: A Faith-Based Guide to Unplugging](/resources/digital-detox-christian)',
+    ],
+    [
+      '[Anxiety and Scripture: Biblical Perspectives](#)',
+      '[Bible Verses About Anxiety](/resources/bible-verses-about-anxiety)',
+    ],
+    [
+      '[Building Healthy Tech Habits](#)',
+      '[How to Break Phone Addiction](/resources/how-to-break-phone-addiction)',
+    ],
+  ],
+  'digital-sabbath': [
+    [
+      `## Metadata
+- **Slug:** digital-sabbath
+- **Meta Title:** Digital Sabbath: Rest from Screens, Reconnect with God | Guide
+- **Meta Description:** What is a digital sabbath? Learn how taking a weekly break from technology honors God's commandment to rest and deepens your spiritual life.
+- **Primary Keyword:** digital sabbath
+
+`,
+      '',
+    ],
+    [
+      '- Understanding Digital Wellness and Scripture',
+      '- [Prayer for Sabbath Rest](/resources/prayer-for-sabbath-rest)',
+    ],
+    [
+      '- Screen Time and Spiritual Health',
+      '- [How to Do a Digital Fast as a Christian](/resources/digital-fast-christian-guide)',
+    ],
+    [
+      '- Building a Family Technology Plan',
+      '- [Screen Time Guide for Christian Parents](/resources/screen-time-christian-parents)',
+    ],
+    [
+      '- Prayer Practices for Modern Life',
+      '- [Prayer for Technology Balance](/resources/prayer-for-technology-balance)',
+    ],
+    [
+      `
+
+---
+
+**Word Count:** 1,287 words
+**Primary Keyword Frequency:** "digital sabbath" (6 instances)
+**Last Updated:** 2026-02-11`,
+      '',
+    ],
+  ],
+}
+
+/** Corrects a /resources entry: former facts, broken links and working notes. */
+export function correctGlossaryFields(fields: Record<string, unknown>): Record<string, unknown> {
+  const slug = fields.slug as string
+  const corrected = replaceInStrings(correctFormerFacts(fields), ARTICLE_REPLACEMENTS[slug] ?? [])
+  // This summary was cut from the top of the article, working notes included.
+  return slug === 'digital-sabbath'
+    ? { ...corrected, shortDefinition: DIGITAL_SABBATH_DEFINITION }
+    : corrected
 }
 
 const FEATURE_CORRECTIONS: Record<string, Record<string, unknown>> = {
