@@ -2,185 +2,146 @@
 slug: truple-review
 title: Truple Review (2026)
 category: Reviews
-meta_title: "Truple Review (2026): DNS Filter vs Accountability App Explained"
-meta_description: "Honest Truple review covering the DNS filter, the screenshot-based accountability app, pricing, and what each one actually does."
----
-
-## Quick Verdict
-
-Truple is really two separate products wearing one name. A DNS filter blocks over two million adult sites at the network level, and a separate accountability app takes random screenshots of your device and shares flagged ones with a trusted partner. Only one of those two actually blocks anything. This Truple review breaks down which is which, and what each one costs.
-
-## Key Takeaways
-
-- Truple is **two separate products**: a DNS filter that blocks adult sites, and a screenshot-based accountability app that blocks nothing
-- The **DNS filter blocks over two million adult sites** via a dedicated DNS server, including a configuration profile for iOS
-- The **accountability app captures random screenshots** of your device, analyzed by AI, and shares flagged ones with a chosen partner
-- **Subscription only for both products**, with **no permanent free tier**, though a 30-day money-back guarantee applies
-- On iOS, there's **no native Truple-branded app**; you use separate companion apps instead
-- The company itself acknowledges each **iOS solution is a workaround** for Apple's platform limitations
-
+meta_title: "Truple Review (2026): Price, iPhone Limits, and How It Works"
+meta_description: "What is Truple? An accountability app that shares screenshots with someone you trust. See the price, how it works on iPhone, and Truple vs Covenant Eyes."
 ---
 
 ## What Is Truple?
 
-Truple, from Truple LLC, is best understood as two distinct tools sold under one brand. The first is a DNS filter: it blocks access to more than two million adult sites by routing your device's traffic through a dedicated DNS server, installed via a configuration profile on iOS. The second is a screenshot-based accountability app: it captures random screenshots of your entire device, runs them through AI to flag sexual content, and shares the flagged images with a trusted partner you've chosen.
+Truple is an accountability app. It takes screenshots of your device at random moments and shares them with someone you trust, so that you are not alone with a temptation. It costs $16 a month or $160 a year for up to 15 devices in one household (truple.io, checked December 30, 2026).
 
-The DNS filter genuinely blocks something. The accountability app does not; its entire strength depends on a human being reviewing the screenshots it shares. On iOS specifically, there's no single native Truple app; you use separate companion apps (Best Accountability for individual use, ScreenKin for families) that the company describes as powered by Truple.
+It is mainly a tool for honesty between people. It is not mainly a blocker, although Truple does offer a free web filter that you can set up beside it.
 
-This Truple review keeps those two products separate throughout, since conflating them is the easiest way to misunderstand what you're actually buying.
+## Quick Verdict
 
----
+- **Choose Truple if** you have someone who will really look at the reports, and you want them to cover your whole screen and not only your browser.
+- **Look elsewhere if** you want something that simply blocks websites or apps, or if you use an iPhone and don't want a few extra taps each time you wake it.
 
-## Is Truple Free?
-
-**No. Both Truple products, the DNS filter and the accountability app, are subscription only with no permanent free tier.** A 30-day money-back guarantee applies, per truple.io, giving you a window to test either product before committing long-term.
-
-Pricing is billed monthly or annually with a discount for annual plans, but exact dollar figures for either product weren't independently verified with a dated source, so check truple.io directly for current rates.
+*We make FaithLock, an app blocker. It does a different job from Truple, and we explain the difference below. This review is based on Truple's website and help center and on store listings. We did not test the app.*
 
 ---
 
-## How It Works
+## How Much Does Truple Cost?
 
-**DNS Filter**
-1. **Sign up** and configure the DNS filter, using a configuration profile on iOS or DNS settings on other platforms
-2. Your device's **traffic routes through Truple's dedicated DNS server**
-3. Attempts to reach any of the **over two million flagged adult sites are blocked** at the network level
-4. Changing your device's DNS settings can bypass the filter, unless the device is supervised or locked
+| Plan | Price | Notes |
+|---|---|---|
+| Monthly | $16 per month | Billed each month |
+| Yearly | $160 per year | Works out to $13.33 per month |
 
-**Accountability App**
-1. **Install** the appropriate companion app: Best Accountability (individual) or ScreenKin (family) on iOS, or the native app on Android, Windows, macOS, ChromeOS, or Linux
-2. **Invite a trusted partner** to receive your reports
-3. The app **captures random screenshots** of your device in the background (via the screen-broadcast permission on iOS)
-4. **AI analyzes each screenshot** for sexual content
-5. **Flagged screenshots are shared** with your partner, along with email alerts when the filter itself is turned on or off
+Both plans cover up to 15 devices in one household, and you can ask support for more. If you subscribe on Truple's website, you have a 30-day money-back guarantee. If you subscribe inside a mobile app, the app store's refund rules apply. We did not see a free trial on the site.
+
+*Prices from truple.io, checked December 30, 2026.*
 
 ---
 
-## Features Breakdown
+## How Truple Works
 
-**Two Million Plus Site DNS Filter**
-Blocks access to a large, maintained list of adult sites at the network level, working even in private or incognito browsing modes since it operates below the browser.
+1. You create an account and add your devices.
+2. You invite people you trust. Reports can go to up to five people.
+3. Truple takes screenshots at random. You can set the average gap, from 30 seconds to 5 minutes.
+4. AI on the device flags nudity and sexual content. You choose whether to include categories such as revealing clothing.
+5. Your partners receive daily or weekly reports. They can also be alerted if someone turns monitoring off, tampers with it, or uninstalls it.
 
-**Random Screenshot Capture**
-The accountability app periodically screenshots your entire device, not just a single app, giving broader coverage than tools that only monitor one browser.
+You can blur screenshots, hide text, and use end-to-end encryption. Truple says it deletes the data after 15 days.
 
-**AI Content Flagging**
-Screenshots are analyzed by AI to detect sexual content before being shared, rather than sending every single screenshot to your partner.
-
-**End-to-End Encryption**
-Truple claims this as a differentiator in this market, protecting the screenshots in transit.
-
-**Device-Admin Locking (Android)**
-Makes the app harder to uninstall on Android by requiring device-admin permissions to be revoked first.
-
-**Email Alerts on Filter Toggle**
-Your partner is notified by email whenever the DNS filter is turned on or off, adding visibility beyond the screenshot reports.
+**Where it works:** iPhone, iPad, Android, Windows, Mac, Chromebook, Linux, and Kindle Fire. Features change from one device to another, and Truple itself recommends Android for solid accountability.
 
 ---
 
-## Pricing
+## Truple on iPhone: What You Should Know
 
-| Product | Cost | What You Get |
-|---------|------|---------------|
-| DNS filter | Subscription only, monthly or annual with a discount, exact figures not independently verified with a dated source | Network-level blocking of over two million adult sites |
-| Accountability app | Subscription only, monthly or annual with a discount, priced higher than the DNS filter per truple.io | Random screenshots analyzed by AI and shared with a trusted partner |
+This is the part to read before you pay. Apple does not let an app take screenshots quietly in the background, so Truple works in another way on an iPhone.
 
-Both products carry a 30-day money-back guarantee, per truple.io. Neither has a free tier you can use indefinitely.
+- **Your apps are blocked until monitoring is on.** You start a screen recording broadcast, and then your apps open.
+- **It stops when the screen turns off.** iOS ends the broadcast, your apps are blocked again, and you start it the next time you use the phone.
+- **It takes a few taps each time.** Truple says so openly. It offers a lock screen widget and shortcuts to make it faster, and it suggests setting your phone to stay awake for 3 to 5 minutes.
+
+On an iPhone, you don't install an app called Truple. You install **Best Accountability** if you are an adult monitoring your own phone, or **ScreenKin** if you are a parent monitoring a child's. Both work with a Truple account, and both need iOS 18 or later. On the App Store, Best Accountability has 3.5 out of 5 from 24 ratings (checked November 2026).
+
+Some people will find these taps annoying. Others will find that the small pause is part of what helps.
+
+---
+
+## Does Truple Block Websites?
+
+Truple offers a free DNS filter, which stops a device from connecting to known adult websites. You set it up separately from the screenshots. The company is frank about its limits: it says that filters do not reliably block content and work best against accidental exposure.
+
+If blocking is your main goal, start with a tool made for that. Our guide on [how to block adult content on iPhone](/resources/how-to-block-adult-content-on-iphone) begins with the free settings that are already on your phone.
+
+---
+
+## Truple vs Covenant Eyes
+
+| | Truple | Covenant Eyes |
+|---|---|---|
+| Main idea | Random screenshots shared with people you trust | Activity shared with an ally you choose, with some filtering |
+| Price | $16/month or $160/year | App Store plans listed at $19.99, $21.00, and $219.99 |
+| Covers | Up to 15 devices in one household | See the plan before you subscribe |
+| On iPhone | Covers all apps, but you restart it each time the screen turns off | Filters adult sites across the phone, but takes screenshots only in Safari |
+| Best for | People who want fuller coverage and accept more steps | People who want a simpler setup and a larger company behind it |
+
+*Truple's prices are from truple.io, checked December 30, 2026. Covenant Eyes' prices are from its US App Store listing, checked December 14, 2026, which does not say what each plan includes. Its iPhone coverage was checked in August 2026.*
+
+The real difference on an iPhone is effort against coverage. Read our [Covenant Eyes review](/resources/covenant-eyes-review) before you choose.
 
 ---
 
 ## Pros and Cons
 
-**Pros**
-- The DNS filter genuinely blocks a large, maintained list of adult sites at the network level
-- Screenshot coverage spans the whole device, not just one browser or app
-- AI flagging means your partner sees relevant screenshots, not your entire screen history unfiltered
-- End-to-end encryption claimed as a differentiator in this market
-- Email alerts when the filter is toggled add a layer of accountability beyond screenshots
-- Available across Android, Windows, macOS, ChromeOS, and Linux natively, plus iOS via companion apps
+**What we like**
 
-**Cons**
-- The accountability app blocks nothing at all; it only reports after the fact, and its strength depends entirely on a partner reviewing screenshots
-- The DNS filter can be bypassed by changing the device's DNS settings unless the device is supervised or locked
-- No native Truple-branded support on iOS itself, requiring separate companion apps (Best Accountability, ScreenKin)
-- Aggregated Google Play reviews mention occasional technical bugs requiring a reset or manual configuration, and note the accountability app has no custom site blocking of its own
-- The company itself acknowledges each iOS solution is only a workaround for Apple's platform limitations, meaning weaker coverage than on Android
+- It covers the whole screen, and not only one browser.
+- One plan covers a large household.
+- Screenshots can be blurred and encrypted.
+- The company explains its limits clearly, above all on iPhone.
+- There is a 30-day money-back guarantee on website purchases.
 
----
+**What to think about**
 
-## Truple Review: DNS Filter or Accountability App, Which One Do You Need?
-
-This is the single most useful thing any Truple review can clarify. If what you actually want is content made inaccessible, that's the DNS filter, and it's a real technical block, provided the device is locked or supervised so the DNS settings themselves can't be casually changed. If what you want is a trusted partner seeing your device activity, that's the accountability app, and it's a reporting tool, not a restriction. Buying one expecting the other's function is the most common way to end up disappointed with Truple.
+- It only helps if your partner reads the reports and talks with you about them.
+- On iPhone, you must restart monitoring every time you use your phone.
+- A screenshot can show private things, such as a message from a friend. Talk about this with your partner first, and use blurring if you need it.
+- There is no free plan.
 
 ---
 
 ## Who Is Truple Best For?
 
-**People who want both a technical filter and human accountability.** Since the two products can be used together, someone who wants a real DNS-level block plus a partner seeing screenshots gets more complete coverage than either product alone provides.
+**Adults who already have someone to walk with them.** Truple gives two people something concrete to talk about. "Therefore confess your sins to each other and pray for each other so that you may be healed," writes James (James 5:16, BSB). An app can't do that part for you.
 
-**Android and desktop users.** Truple's native coverage is strongest on Android, Windows, macOS, ChromeOS, and Linux, where it doesn't need a workaround companion app.
+**Families with many devices.** Fifteen devices on one plan is generous.
 
-**People already in an accountability relationship.** The screenshot-and-partner model works best when there's already a trusted person committed to actually reviewing what gets shared.
-
----
-
-## Who Should Look Elsewhere?
-
-**iOS users who want one clean, native app.** Without a single Truple-branded iOS app, you're relying on companion apps the company itself frames as workarounds for Apple's restrictions.
-
-**Anyone expecting the accountability app to block content.** It doesn't. If blocking is the goal, the DNS filter is the relevant product, not the screenshot app.
-
-**Budget-conscious users who want a permanent free tier.** Neither product offers one; both are subscription only.
+**People who mainly use Android or a computer.** Monitoring there needs fewer steps than on an iPhone.
 
 ---
 
-## Truple vs Similar Apps
+## When FaithLock Is the Better Fit
 
-| Feature | Truple | Covenant Eyes | Accountable2You |
-|---------|--------|---------------|-------------------|
-| Core Mechanism | Separate DNS filter plus screenshot-based accountability app | AI-blurred screenshots reported, plus a device-wide filtering VPN on iOS (screenshot capture is Safari-only) | Pure monitoring and reporting, logs browsing and app activity |
-| Blocks Content | Yes, via the DNS filter; the accountability app blocks nothing | Partial, via a device-wide filtering VPN on iOS | No, explicitly described by the company as not a blocking tool |
-| Free Tier | None on either product, 30-day money-back guarantee | None, 30-day trial with money-back guarantee | None, 10-day free trial only |
-| Native iOS App | No, uses companion apps (Best Accountability, ScreenKin) | Yes | Yes |
-| Reported Weakness | DNS filter bypassable via device DNS settings unless locked; iOS coverage called a workaround by the company itself | Screenshots only cover Safari on iOS, leaving other browsers and apps unmonitored | Easy to disable monitoring, per App Store reviewers |
+FaithLock does not take screenshots, send reports, or filter adult content. If you want accountability with another person, choose Truple or a similar tool.
+
+FaithLock helps with a different problem: opening Instagram or YouTube without thinking, many times a day. It locks the apps you choose on an iPhone or iPad, and you unlock them with a Bible verse quiz or a prayer. It is free to download, and Premium is $6.99 a week or $39.99 a year.
+
+If that is closer to what you need, compare the [best Christian app blockers](/resources/best-christian-app-blocker).
 
 ---
 
 ## Frequently Asked Questions
 
 **Is Truple free?**
-No. Both the DNS filter and the accountability app are subscription only, with no permanent free tier. A 30-day money-back guarantee applies to both, per truple.io.
-
-**Does Truple cost money?**
-Yes, for either product. Billing is monthly or annual with a discount for annual plans, though exact dollar figures weren't independently verified with a dated source, so check truple.io for current pricing.
-
-**Is Truple worth it?**
-The DNS filter is a genuine technical block worth considering if adult content is your specific concern. The accountability app is only worth it if you have a partner who will actually review the screenshots, since it blocks nothing on its own.
-
-**Is this Truple review based on real Truple users?**
-Yes. This Truple review draws on aggregated Google Play reviews describing technical bugs and feature gaps, plus Truple's own support documentation acknowledging the limitations of its iOS workaround apps.
+No. It costs $16 a month or $160 a year (truple.io, checked December 30, 2026). Purchases on its website have a 30-day money-back guarantee. The separate web filter is free.
 
 **Does Truple work on iPhone?**
-Yes, but not as a single native Truple app. iOS users go through separate companion apps, Best Accountability or ScreenKin, both described by the company as powered by Truple, plus a DNS filter configuration profile.
+Yes, through an app called Best Accountability for adults, or ScreenKin for children. Your apps stay blocked until you start a screen broadcast, and you need to start it again each time the screen turns off.
+
+**Can someone turn Truple off?**
+Yes, but it is designed so that it does not go unnoticed. Truple can alert your partners when monitoring stops, or when the app is tampered with or removed. On iPhone, your partner can also set the Screen Time passcode.
+
+**Does Truple see everything on my phone?**
+It takes random screenshots of the whole screen while it is running, so it can capture anything you have open. You can blur the images, hide text, and choose who receives them.
+
+**Is Truple worth it?**
+It can be, if you have a person who will read the reports and care for you well. If you don't have that person yet, begin there. Talk to a pastor or a close friend before you pay for any app.
 
 ---
 
-## Alternatives to Consider
-
-- **Covenant Eyes**: if you want a single company handling both screenshot review and iOS filtering, though its screenshot accountability is Safari-only on iOS, which leaves real gaps
-- **Accountable2You**: if you want pure activity reporting without a companion DNS filter, and don't need content actually blocked
-- **FaithLock**: if you want direct app blocking through Apple's Screen Time API instead of a DNS filter and a separate screenshot tool. FaithLock combines direct blocking with a Bible verse quiz or prayer unlock, natively on iOS, without a third party ever receiving screenshots of your device.
-
----
-
-## Final Verdict
-
-Truple's DNS filter does what it says: it blocks a large list of adult sites at the network level, and that's a real, useful tool on its own. I'd recommend it specifically to anyone whose main concern is adult content and who can lock the device so the DNS settings can't be quietly changed.
-
-The accountability app is a different story. It's well built for what it is, screenshots, AI flagging, encryption, but it blocks nothing, and the company itself is upfront that the iOS experience is a workaround, not a native product. Go in understanding you're evaluating two separate tools, not one.
-
-This Truple review's honest conclusion: buy the DNS filter for the block, and the accountability app only if you have someone committed to actually reviewing what it shares. If you want one native iOS app that both blocks distracting apps and asks something of you to unlock them, FaithLock is worth comparing before you split your subscription between two Truple products.
-
----
-
-*Sources: Truple official site, Truple FAQ, Truple Support, iPhone Setup Guide, Truple Support, Why the iPhone App Is Designed This Way, [AppGrooves, Truple Reviews](https://appgrooves.com/android/com.camhart.netcountable/truple-screenshot-accountability/truple)*
+*Sources: Truple official site and features page (checked December 30, 2026); Truple support, iPhone setup guide and iPhone app design; Best Accountability and Victory by Covenant Eyes on the US App Store. Prices change, so check them before you subscribe. Scripture from the [Berean Standard Bible](https://berean.bible/), which is in the public domain.*

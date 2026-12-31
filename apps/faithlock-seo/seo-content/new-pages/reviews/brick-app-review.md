@@ -33,7 +33,7 @@ This Brick app review looks at whether that physical ritual holds up under real 
 
 ## Is Brick Free?
 
-**The Brick companion app is free with no subscription, but using it requires buying the physical Brick hardware, a one time purchase.** The exact hardware price could not be independently verified with a dated source, so check Brick's official site for the current price before ordering.
+**The Brick companion app is free with no subscription, but using it requires buying the physical Brick hardware, a one time purchase.** Brick's official site lists one Brick at $59, or $47.20 on sale, and a pack of three at $177, or $141.60 on sale (checked December 30, 2026).
 
 There's no recurring subscription fee for the software itself. Once you own a Brick, locking and unlocking apps costs nothing extra.
 
@@ -46,8 +46,8 @@ There's no recurring subscription fee for the software itself. Once you own a Br
 3. **Choose a Mode**: Deep Work, Family Time, Sleep, Study, Social Time, or a custom setup
 4. **Select which apps** to block for that Mode
 5. **Tap your phone to the Brick** to start the blocking session
-6. Apps stay locked until you **tap the Brick again**
-7. If you lose the Brick, you get **five Emergency Unbrick uses** per account before needing a support request, typically processed in about 48 hours
+6. Apps stay locked until you **tap the Brick again**, or until a schedule reaches its end time
+7. If you lose the Brick, you get **five Emergency Unbrick uses**. At zero, you can request more in the app, and Brick says they reset within one business day
 
 The tap itself takes a couple of seconds. Getting up and walking to wherever you left the Brick is the actual point.
 
@@ -77,9 +77,9 @@ One Brick can pair with multiple phones, and one phone can pair with multiple Br
 | Tier | Cost | What You Get |
 |------|------|---------------|
 | App | Free | Full app functionality, no subscription |
-| Hardware | One time purchase, exact price not independently verified | The physical NFC Brick device required to use the app |
+| Hardware | $59 one time, $47.20 on sale (checked December 30, 2026) | The physical NFC Brick device required to use the app |
 
-The honest pricing takeaway of this Brick app review: you're not paying a monthly fee, but you can't use the core feature at all without first buying the physical device. Confirm the current hardware price on Brick's own site before ordering.
+The honest pricing takeaway of this Brick app review: you're not paying a monthly fee, but you can't use the core feature at all without first buying the physical device. Check the current price on Brick's own site before ordering, since it runs sales.
 
 ---
 
@@ -98,7 +98,7 @@ The honest pricing takeaway of this Brick app review: you're not paying a monthl
 - You have to carry or keep track of a physical object for the block to mean anything
 - A separate App Store reviewer reports scheduled unblocking sometimes fails to trigger, requiring a phone restart
 - Another reviewer reports the in app screen time timer randomly resets to 00:00:00
-- The scheduler can't auto end a session after a fixed duration, per an independent review
+- A session you start by hand has no timer: it ends when you tap the Brick. Only a schedule with an end time stops by itself
 - Website blocking isn't yet supported on Android
 - No home screen widget on Android, and activation requires opening the app plus a two second hold
 - Analytics are limited to daily usage duration, with no deeper habit tracking

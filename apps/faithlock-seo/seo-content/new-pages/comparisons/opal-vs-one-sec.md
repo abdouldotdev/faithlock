@@ -12,11 +12,11 @@ meta_description: "Opal offers AI analytics and Deep Focus blocking. One Sec use
 
 ## Opal in 30 Seconds
 
-Opal combines deep screen time analytics with strong blocking. AI-powered insights break down your phone usage — which apps, how often, at what times, and how your patterns shift. "Deep Focus" sessions create blocking that's extremely hard to bypass. Social features like Gem sessions let you challenge friends. Over 1 million users. iOS-only, freemium with premium at ~$9.99/month or $59.99/year.
+Opal combines deep screen time analytics with strong blocking. AI-powered insights break down your phone usage — which apps, how often, at what times, and how your patterns shift. "Deep Focus" sessions create blocking that's extremely hard to bypass. Social features like Gem sessions let you challenge friends. Opal's site lists iPhone, Mac, and Android versions. It is free to download, and the US App Store lists its plans at $19.99/month or $99.99/year (checked December 2026).
 
 ## One Sec in 30 Seconds
 
-One Sec takes one simple idea and executes it well: before you open a distracting app, you take a conscious breath. A breathing animation plays, then the app asks "Do you still want to open this?" One Sec reports that this pause alone reduces app-opens by 57%. Custom interventions, journaling options, and saved-time tracking add depth. iOS and Android, freemium with premium at ~$39.99/year.
+One Sec takes one simple idea and executes it well: before you open a distracting app, you take a conscious breath. A breathing animation plays, then the app asks "Do you still want to open this?" One Sec reports that this pause alone reduces app-opens by 57%. Custom interventions, journaling options, and saved-time tracking add depth. It runs on iOS and Android and is free to download. The US App Store lists one sec pro at $6.99/month, $19.99/year, or $99.99 for life (checked December 2026).
 
 ## Feature Comparison
 
@@ -28,10 +28,10 @@ One Sec takes one simple idea and executes it well: before you open a distractin
 | Social features | Gem sessions, team challenges | None |
 | Custom interventions | Limited | Yes — custom exercises, journaling |
 | Bypass difficulty | Very hard | Easy — choose to proceed |
-| Platforms | iOS only | iOS + Android |
-| Free tier | Yes (limited) | Yes |
-| Pricing | ~$59.99/year | ~$39.99/year |
-| User base | 1M+ | Growing |
+| Platforms | iPhone, Mac, Android | iOS, Mac, Android |
+| Free tier | Yes (limited) | Yes (one app) |
+| Pricing | $19.99/month or $99.99/year | $6.99/month or $19.99/year |
+| App Store rating | 4.7 (94K ratings) | 4.8 (24K ratings) |
 
 ## Key Differences
 
@@ -42,7 +42,7 @@ Opal locks you out. Deep Focus sessions make your blocked apps inaccessible, per
 Opal's analytics are in a different league. AI-driven insights about your usage patterns, app-by-app breakdowns, daily/weekly trends, comparison against your own goals. One Sec tracks time saved and reduction percentages but doesn't offer the same granular data. If understanding your phone habits in detail is a priority, Opal provides far more.
 
 ### Platform Coverage
-One Sec works on Android. Opal doesn't. For Android users, One Sec is the option.
+Both list an Android version. An independent review describes Opal's as weaker than the iPhone app, with ads on the free tier, so test it on your phone before you pay. One Sec on Android relies on the Accessibility Service, which some phones switch off to save battery.
 
 ### Effectiveness Approach
 Opal measures effectiveness by blocking: how many hours you stayed off blocked apps. One Sec measures by behavior change: how often you chose not to open an app after the pause. The 57% reduction metric is compelling because it reflects genuine decision-making, not forced restriction.
@@ -52,8 +52,11 @@ Opal measures effectiveness by blocking: how many hours you stayed off blocked a
 | | Opal | One Sec |
 |--|------|---------|
 | Free tier | Yes — limited features | Yes |
-| Annual | ~$59.99/year | ~$39.99/year |
-| Monthly | ~$9.99/month | Available |
+| Monthly | $19.99 | $6.99 |
+| Yearly | $99.99 | $19.99 |
+| Lifetime | See the listing | $99.99 |
+
+*Prices from the US App Store listings, checked December 2026.*
 
 ## Which Should You Choose?
 
@@ -63,9 +66,9 @@ Opal measures effectiveness by blocking: how many hours you stayed off blocked a
 
 **You want detailed analytics about your phone use**: Opal. Its AI insights are the best in the consumer market.
 
-**You're on Android**: One Sec.
+**You're on Android**: One Sec, since Opal's Android version is reported to be weaker than its iPhone app.
 
-**You want the cheaper option**: One Sec at ~$39.99/year vs Opal's ~$59.99/year.
+**You want the cheaper option**: One Sec at $19.99/year vs Opal's $99.99/year.
 
 **You respond better to data than restrictions**: Opal's analytics can motivate change through awareness. One Sec's saved-time metrics are simpler but effective.
 
@@ -81,10 +84,10 @@ Opal specifically designed Deep Focus to resist bypass attempts. It's one of the
 Both work well. Opal is better if you need social media completely blocked during certain periods. One Sec is better if your issue is reflexive, habitual checking — the pause breaks the autopilot loop without requiring total lockout.
 
 **Can I use both Opal and One Sec together?**
-Running two blocking apps on iOS creates API conflicts. On Android (where only One Sec is available), the question doesn't arise.
+It is better to choose one. Two apps that act on the same app launches can get in each other's way, and you would be paying twice for overlapping features.
 
 **Is there an app that combines Opal's analytics with One Sec's mindful approach?**
 Not exactly. ScreenZen comes closest by combining waiting periods with usage analytics. For users wanting a spiritual dimension, FaithLock adds Bible verse engagement to the blocking experience.
 
 ---
-*Sources: Opal on App Store, One Sec on App Store, One Sec on Google Play*
+*Sources: Opal on the App Store and one sec on the App Store, checked December 2026; Opal's official site; Blok.so reviews of Opal and one sec*

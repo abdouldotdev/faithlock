@@ -16,7 +16,7 @@ Bible Mode blocks distracting apps and unlocks them when you scan a page from yo
 
 ## Opal in 30 Seconds
 
-Opal is the analytics powerhouse of app blockers. It tracks your phone usage in granular detail with AI-driven insights, helps you set meaningful limits, and enforces them with "Deep Focus" sessions that are notoriously hard to bypass. Social features like Gem sessions add peer accountability. Over 1 million users. iOS-only, freemium with premium at ~$9.99/month or $59.99/year.
+Opal is the analytics powerhouse of app blockers. It tracks your phone usage in granular detail with AI-driven insights, helps you set meaningful limits, and enforces them with "Deep Focus" sessions that are notoriously hard to bypass. Social features like Gem sessions add peer accountability. Opal's site lists iPhone, Mac, and Android versions. It is free to download, and the US App Store lists its plans at $19.99/month or $99.99/year (checked December 2026).
 
 ## Feature Comparison
 
@@ -28,9 +28,9 @@ Opal is the analytics powerhouse of app blockers. It tracks your phone usage in 
 | Content during block | Bible verses, devotionals | Usage data, motivational prompts |
 | Social features | None | Gem sessions, team challenges |
 | Unique feature | Physical Bible scanning | AI usage insights |
-| Platforms | iOS only | iOS only |
+| Platforms | iPhone, iPad | iPhone, Mac, Android |
 | Free tier | Yes | Yes (limited) |
-| Pricing | IAP $4.99–$59.99 | ~$59.99/year |
+| Pricing | IAP $4.99–$59.99 | $19.99/month or $99.99/year |
 | App Store rating | 4.9 stars | 4.7 stars |
 
 ## Key Differences
@@ -45,15 +45,16 @@ Bible Mode's physical scanning is truly unique. No other app — faith-based or 
 Opal's Deep Focus is one of the hardest blocking modes to bypass on any consumer app. You set a session, and your apps are gone until it ends. Bible Mode's blocking is strong but designed with an intentional exit — scan your Bible, engage with the verse, and you're through. If maximum restriction is your goal, Opal is stricter.
 
 ### Cost Structure
-Bible Mode's free tier is more usable and its in-app purchases are one-time. Opal's $59.99/year subscription is a recurring commitment. For budget-conscious users, Bible Mode is cheaper long-term.
+Opal's yearly plan is $99.99, and it renews. The most expensive option on Bible Mode's App Store listing is $59.99, and its cheaper ones start at $4.99. For budget-conscious users, Bible Mode costs less.
 
 ## Pricing
 
 | | Bible Mode | Opal |
 |--|-----------|------|
 | Free tier | Yes — scanning + basic blocking | Yes — limited features |
-| Premium | IAP $4.99–$59.99 (one-time) | ~$59.99/year |
-| Monthly option | N/A | ~$9.99/month |
+| Paid options | In-app purchases from $4.99 to $59.99 | $99.99/year or $19.99/month |
+
+*Prices from the US App Store listings, checked December 2026. Bible Mode's listing does not say what each purchase includes, so read the terms in the app.*
 
 ## Which Should You Choose?
 
@@ -65,14 +66,14 @@ Bible Mode's free tier is more usable and its in-app purchases are one-time. Opa
 
 **You want the blocked time to have spiritual value**: Bible Mode.
 
-**Budget is a concern**: Bible Mode's one-time purchases vs Opal's annual subscription make Bible Mode significantly cheaper over time.
+**Budget is a concern**: Bible Mode. Its most expensive listed option is $59.99, against $99.99 a year for Opal.
 
 **You respond to social accountability and competition**: Opal's Gem sessions and team challenges offer peer motivation Bible Mode lacks.
 
 ## Frequently Asked Questions
 
 **Is Opal worth the price over Bible Mode?**
-If you use the analytics, yes. Opal's AI insights help users who want to understand and optimize their phone habits with data. If you just want apps blocked with a meaningful interruption, Bible Mode does that at a fraction of the cost.
+If you use the analytics, yes. Opal's AI insights help users who want to understand and optimize their phone habits with data. If you just want apps blocked with a meaningful interruption, Bible Mode does that for less.
 
 **Can Bible Mode's scanning be fooled with a photo of a Bible?**
 Bible Mode's text recognition is designed to detect actual printed Bible pages. Reports on whether photos of Bible pages work vary — the developers have worked to prevent this.
@@ -87,4 +88,4 @@ Bible Mode's scanning works offline since it uses on-device text recognition. Op
 Not currently. FaithLock offers streak tracking and structured scheduling but doesn't match Opal's AI-driven analytics. This remains a gap in the faith-based app market.
 
 ---
-*Sources: Bible Mode on App Store, Opal on App Store*
+*Sources: Bible Mode on the App Store and Opal on the App Store, checked December 2026; Opal's official site*

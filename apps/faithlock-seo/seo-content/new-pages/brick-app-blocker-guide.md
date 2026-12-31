@@ -3,137 +3,195 @@ slug: brick-app-blocker-guide
 title: Brick App Blocker Guide (2026)
 category: Guides
 meta_title: "Brick App Blocker Guide (2026): Setup, Modes, and Fixes"
-meta_description: "How to set up and actually live with the Brick app blocker: pairing, custom modes, Strict Mode, losing the device, and the bugs reviewers report."
+meta_description: "How to set up Brick on iPhone or Android, add apps to a mode, schedule a block that ends by itself, and fix a Brick that won't scan or unlock."
 ---
 
-## Quick Answer
+## Quick Answer: How to Set Up Brick
 
-The Brick app blocker pairs a physical NFC device with a free companion app. You tap your phone to the Brick to start a blocking session and tap it again to end one, so the barrier is where the device is rather than how you feel. Setup takes about five minutes: install the app, grant Screen Time access on iPhone, pair the Brick with a tap, then build modes for the situations you want covered. This guide walks through all of it, including what to do when the device is not in the room.
+To set up Brick, install the free Brick app, create an account with your email, allow the permissions it asks for, and choose the apps for your first mode. Then tap your phone to the Brick to start blocking, and tap it again to stop. You need an iPhone with iOS 18 or later, or an Android phone with Android 12 or later and NFC.
 
-*This page is a setup and troubleshooting guide, written for people who already own a Brick or have decided to buy one. If you are still deciding whether it is worth the money, that assessment lives in the [Brick app review](/resources/brick-app-review) instead.*
+Jump to what you need:
 
----
+- [Set up Brick on iPhone](#iphone-setup)
+- [Set up Brick on Android](#android-setup)
+- [Add apps to a Brick mode](#add-apps)
+- [Schedule Brick, with an end time](#schedule)
+- [Fix a Brick that won't scan](#wont-scan)
+- [Unlock your phone without your Brick](#emergency)
 
-## What You Get and What It Does
-
-Brick, from Brick LLC, is a battery-free magnetic NFC device plus a companion app for iOS and Android. On iPhone, blocking is layered on system-level restrictions consistent with Apple's Screen Time. The hardware is a one-time purchase and the companion app carries no subscription, which is unusual in this category.
-
-The premise is geographic rather than psychological. Software blockers ask you to resist a button. Brick asks you to walk back to wherever you left a small plastic object. If you leave it at home, the block holds for the entire workday whether or not you feel strong that afternoon.
-
-*Pricing note: the exact hardware price is not independently verified with a dated source here, so check it on the manufacturer's own site before ordering. What is confirmed is that the app is free and there is no subscription fee.*
-
----
-
-## Setting Up the Brick App Blocker
-
-### 1. Install the companion app and grant permissions
-
-Download the Brick app on iOS or Android. On iPhone it will ask for Screen Time access, which is how it enforces blocking through Apple's Family Controls framework. Without this, nothing else works.
-
-### 2. Pair the device
-
-Hold your phone against the Brick to pair over NFC. One Brick can pair with several phones, and one phone can pair with several Bricks, which matters for households or for keeping a second device at the office.
-
-### 3. Choose where the Brick physically lives
-
-This is the step people skip, and it is the entire product. A Brick on your desk is a mild inconvenience. A Brick in a kitchen drawer downstairs, or in a car, or at a friend's house, is a real barrier. Decide this before you build any modes.
-
-### 4. Build your modes
-
-Brick uses custom modes rather than a single on-off switch. Common ones people build:
-
-- **Deep Work**: social media, news, video, messaging apps that are not work-critical
-- **Family Time**: everything except phone, messages, and camera
-- **Sleep**: everything except alarm and phone
-- **Study**: games, social, video, leaving music and reference apps open
-- **Social Time**: the inverse, blocking work apps and email
-
-Keep the first mode narrower than you think you want. A mode that blocks too much gets abandoned in week one.
-
-### 5. Start a session
-
-Tap the phone to the Brick. Activation requires opening the app plus roughly a two-second hold, per an independent review, so it is deliberate rather than instant. The session runs until you tap the Brick again.
+*This page is an independent guide. It is written by the makers of FaithLock, another app blocker, and Brick has no part in it. The steps come from Brick's help center, checked December 30, 2026. For help with an order or an account, write to Brick at hello@getbrick.com.*
 
 ---
 
-## Strict Mode, and What It Does Not Do
+## What Brick Costs and What It Does
 
-Brick includes an optional Strict Mode intended to prevent app deletion or setting changes while a session is running. Turn it on if you are the sort of person who would otherwise uninstall the app at 11pm.
+Brick is a small magnetic device that works with a free app. On Brick's official site, one Brick is listed at $59, or $47.20 on sale. A pack of three is $177, or $141.60 on sale (checked December 30, 2026). The app has no subscription.
 
-Be realistic about its ceiling. App Store reviewer C Parlee reports that Strict Mode can be defeated in one tap by disabling the restriction directly in iOS Screen Time settings. That is not unique to Brick; AppBlock's developer said the same thing in a public reply about their own iOS Strict Mode, calling it an Apple restriction they cannot close.
+You choose which apps to block. When you tap your phone to the Brick, those apps lock. To open them again, you go back to the Brick and tap it. If you leave it in another room, or at home, the distance does the work that willpower usually has to do.
 
-The practical fix is the same for every blocker on iPhone: set a Screen Time passcode you do not know. Ask a spouse, a roommate, or a friend to enter it. Once someone else holds that passcode, the Settings route stops being an option and Brick's hardware barrier becomes the real one.
-
----
-
-## What Happens If You Lose the Brick
-
-This is the first question most people ask, and the answer is reassuring. Each account gets five "Emergency Unbrick" uses. Burn through those and unlocking requires an email or form request, typically processed within about 48 hours.
-
-Two things follow from that. First, losing the device is annoying rather than catastrophic. Second, those five uses are a finite resource, so do not spend them on ordinary impatience. If you are using an Emergency Unbrick more than once a month, the Brick is living too far away for your actual life, and you should move it closer rather than exhaust the safety net.
+If you have not bought one yet, our [Brick app review](/resources/brick-app-review) covers whether it is worth the money.
 
 ---
 
-## Known Issues Worth Knowing Before You Buy
+<h2 id="iphone-setup">How to Set Up Brick on iPhone</h2>
 
-These come from named App Store reviewers and independent reviews, not from guesswork:
+Before you start, make sure your iPhone has a passcode. Apple requires one for Screen Time access. Brick says you can remove it after your first session.
 
-- **Scheduled unblocking sometimes fails to trigger.** Reviewer unique_physique_13 reports needing a phone restart as a workaround.
-- **The in-app screen time timer randomly resets to 00:00:00**, per reviewer Busy Cal Fan.
-- **The scheduler cannot auto-end a session after a fixed duration**, per an independent review. If you want a block that expires on its own after two hours, Brick is the wrong tool and a software scheduler like Jomo or Freedom will serve you better.
-- **Analytics are limited** to daily usage duration, with no habit tracking.
-- **Android gaps**: no home screen widget, and website blocking is not yet supported there according to review coverage.
+1. Install the Brick app from the App Store and open it.
+2. Tap **Continue with email** and enter your address. It can be different from the one you ordered with.
+3. Enter the code Brick emails you, then tap **Verify**.
+4. When the Screen Time request appears, tap **Continue**, then **Allow access**. Brick cannot block anything without it.
+5. Choose what your first mode is for, then tap **Continue**.
+6. Tap **Choose apps** and select the apps you want to block.
+7. Keep the Brick app open and hold the top of your iPhone's back against the Brick. Your apps are now blocked.
 
-None of these are reasons to avoid Brick outright. They are reasons to buy it for the physical ritual, which is what it does well, rather than for scheduling or reporting, which it does not.
-
----
-
-## Getting the Most Out of It
-
-**Pick one distance and keep it.** Moving the Brick around defeats the design. The value comes from knowing, without deliberating, that the device is not within reach.
-
-**Pair it with a Screen Time passcode you do not hold.** This closes the one-tap Settings route a reviewer documented, and it costs nothing.
-
-**Do not run a second blocker at the same time.** Jomo's own troubleshooting documentation names conflicts with other Screen Time apps as a common cause of blocks failing to engage or release. Pick one enforcement layer and stay with it.
-
-**Decide what fills the gap.** The first week with a Brick is quieter than people expect. If you have not decided in advance what the reclaimed time is for, the device tends to drift back onto the desk.
+To unblock them, open the Brick app and tap the Brick again.
 
 ---
 
-## If You Would Rather Not Carry Hardware
+<h2 id="android-setup">How to Set Up Brick on Android</h2>
 
-Brick's strength is also its constraint: there is an object, and it has to be somewhere. Three alternatives, depending on what you actually want:
+First, turn on NFC. Search for "NFC" in your phone's settings if you can't find it.
 
-**Opal**, if you want the same kind of hard stop in software. Its Deep Focus mode cannot be cancelled once a timer starts, though an independent review published March 2026, checked 2026-08-15 calls the $99.99 per year Pro price steep and notes the free plan excludes Deep Focus almost entirely. See the [Brick vs Opal comparison](/resources/brick-vs-opal).
+1. Install the Brick app from the Play Store, then sign in with your email and the code you receive.
+2. Tap **Accessibility**, choose **Brick App Blocker**, turn it on, and tap **Allow**.
+3. Go back to Brick, tap **Alarms & reminders**, and allow it.
+4. Go back again, tap **Notification access**, choose **Brick**, and allow it.
+5. Tap **Continue**, choose what your first mode is for, and tap **Choose apps**.
+6. Select your apps, then tap **Finish setup**.
+7. Keep the app open and hold your phone against the Brick to start.
 
-**Unpluq**, if you like the NFC tap but want a keychain tag rather than a standalone device. Be aware that an independent review calls it "not a hard lock," precisely because the tag normally travels with you. See [Brick vs Unpluq](/resources/brick-vs-unpluq).
+---
 
-**FaithLock**, if the friction you want is a moment rather than an object. It blocks apps through Apple's Family Controls (Screen Time) API with no hardware to buy, carry, or lose, and getting back into a blocked app means answering a Bible verse quiz or praying. It is iOS only, and it is a self-accountability tool rather than a parental control. If the reason you want a Brick is that you need something outside yourself to hold the line, and you would rather that something be Scripture than a plastic tile, it is worth a look.
+<h2 id="add-apps">How to Add Apps to Brick</h2>
 
-[Download FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209)
+You can only change a mode while your phone is **unbricked**, so end your session first.
+
+1. Tap the mode's name under the Brick icon.
+2. Tap **Edit** next to the mode you want to change, or **Create mode** for a new one.
+3. Choose **Block** or **Allow**.
+4. Open **Apps** and select what you want. Open **Websites** to add sites.
+5. Tap **Save mode**.
+
+**Block or Allow?** A Block mode locks only what you select. An Allow mode locks everything except what you select. Allow is stricter, and it suits a mode for sleep or deep work, when you need only a few apps.
+
+**The 50 limit.** One mode holds up to 50 apps and websites together. On iPhone, that limit comes from Apple's app picker. If you reach it, switch to an Allow mode and list the few apps you want to keep.
+
+**Start small.** Put your two or three worst apps in the first mode. You can add more next week, once tapping the Brick feels normal. If you want ideas, you could build one mode for work, one for family time, and one for sleep. Brick allows up to 10 modes.
+
+---
+
+<h2 id="schedule">How to Schedule Brick (and Make It Stop by Itself)</h2>
+
+A Brick session does not always need a tap to end. If you set a schedule with an end time, Brick starts and stops at the times you chose.
+
+1. Make sure your phone is unbricked.
+2. Open the **Schedule** tab and tap the plus sign.
+3. Name the schedule and choose a start time.
+4. Add an **end time**. It is optional, so don't skip it if you want the block to stop without the Brick.
+5. Choose the mode and the days of the week, then tap **Save Schedule**.
+
+You can still end a scheduled session early by tapping your Brick.
+
+**A session you start by hand is different.** It has no timer. It runs until you tap the Brick or use an Emergency Unbrick.
+
+### Brick schedule not working? Check these four things
+
+- **Your phone stayed blocked past the end time.** Did you unbrick and brick again during the schedule? The second session counts as a normal one, so the end time no longer applies. Tap your Brick to end it.
+- **The schedule crosses midnight or several days and does not end.** Split it in two. End the first at 11:59 PM and start the second at 12:00 AM.
+- **Two schedules overlap.** Only one can be active at a time. Let one finish before the next begins.
+- **It never starts on Android.** Update the Brick app in the Play Store.
+
+Some App Store reviewers also say that restarting the phone helped when a schedule did not unblock their apps.
+
+---
+
+<h2 id="wont-scan">Brick Won't Scan: How to Fix It</h2>
+
+Work through these in order.
+
+1. **Open the Brick app first.** It has to be open to brick or unbrick your phone. Tap the center icon and wait for the **Ready to Scan** message.
+2. **Aim for the NFC reader.** On iPhone, the reader is near the top center of the back. On most Samsung and Pixel phones it is near the camera.
+3. **Turn on NFC** if you use Android.
+4. **Update the Brick app** and restart your phone.
+5. **On Android, take off a thick case.** You can also hold the phone just above the Brick, use its thin side, or take it off the fridge.
+6. **Test the Brick itself.** Install the free app NFC Tools, tap **Read**, and scan the Brick. It can take up to three tries.
+7. **Write to Brick** at hello@getbrick.com. Tell them whether NFC Tools could read the Brick, and whether "Writable" says Yes or No.
+
+---
+
+<h2 id="emergency">How to Unbrick Your Phone Without Your Brick</h2>
+
+Your account comes with five Emergency Unbricks. Each one unlocks your phone without the device.
+
+1. Open the Brick app and go to **Settings**.
+2. Tap **Emergency Unbrick**, then **Use Emergency Unbrick**.
+
+You can't top up early. Once you have used all five, tap the same button again, confirm the request, and answer a short survey. Brick says your five uses come back within one business day.
+
+You can also use someone else's Brick. Your settings live on your phone, so any Brick will work.
+
+If you use an Emergency Unbrick every week, your Brick probably lives too far away. Move it closer rather than spend them all.
+
+---
+
+## How to Make Brick Harder to Get Around
+
+**Turn on Strict Mode.** You will find it in Brick's settings. It stops you from deleting the Brick app while a session is running.
+
+**Lock your Screen Time settings on iPhone.** Go to **Settings > Screen Time > Lock Screen Time Settings** and ask someone you trust to choose the passcode. This step matters. One App Store reviewer reports getting past Strict Mode by turning off Brick's access in Screen Time, and a passcode you don't know closes that door.
+
+**Choose the place before you need it.** A Brick on your desk is easy to tap. A Brick in a kitchen drawer or the car asks you to stand up and think.
+
+**Use one blocker at a time.** Two apps that both use Screen Time can get in each other's way.
+
+---
+
+## Sharing a Brick With Your Family
+
+One Brick works with as many phones as you like. Brick recommends that each person create their own account with their own email address, so that everyone keeps their own modes and emergency uses.
+
+Brick was designed for people who choose to use it. If you are setting limits for a child, read our guide to [Christian parental control apps](/resources/best-christian-parental-control-apps) first.
+
+---
+
+## If You Would Rather Not Use a Device
+
+Brick asks for a physical step, and some people do better with something else.
+
+- **Opal** keeps everything in software and adds detailed reports. Its yearly plan is $99.99 on the US App Store (checked December 2026). See [Brick vs Opal](/resources/brick-vs-opal).
+- **Freedom** blocks the same sites on your phone and your computer. See [Brick vs Freedom](/resources/brick-vs-freedom).
+- **Unpluq** uses a small tag that you can carry on your keys. See [Brick vs Unpluq](/resources/brick-vs-unpluq).
+- **FaithLock** is the app we make. It locks the apps you choose on an iPhone or iPad, and you unlock them with a short Bible verse quiz or a prayer. It suits you if you want those moments to turn you toward God. If you want a barrier that you have to walk to, Brick is the better choice. See [FaithLock vs Brick](/resources/faithlock-vs-brick).
 
 ---
 
 ## Frequently Asked Questions
 
-**How does the Brick app blocker work without a subscription?**
-You buy the physical Brick once and the companion app is free with no recurring fee. Blocking is enforced by the app through system-level restrictions on your phone; the Brick itself is the NFC key that starts and ends a session.
+**Can a Brick session end automatically?**
+Yes, if you use a schedule with an end time. Brick then unblocks your apps at the time you set. A session you start by tapping the Brick has no timer, and it runs until you tap the Brick again.
 
-**Can the Brick app blocker be bypassed?**
-On iPhone, App Store reviewer C Parlee reports Strict Mode can be disabled in one tap through iOS Screen Time settings. This limitation applies to third-party blockers generally, and AppBlock's developer confirmed the same thing about their own app in a public reply. Setting a Screen Time passcode held by someone else closes that route.
+**Does Brick require a subscription?**
+No. You buy the device once, and the app is free. Brick's official site lists one Brick at $59, or $47.20 on sale (checked December 30, 2026).
 
-**What if I lose my Brick or leave it somewhere?**
-You get five Emergency Unbrick uses per account. After those, unlocking goes through an email or form request, typically processed within about 48 hours.
+**What if I lose my Brick?**
+Use one of your five Emergency Unbricks in the app's settings. When you have none left, you can request more there, and Brick says they reset within one business day. Another person's Brick will also unlock your phone.
+
+**Can two people use the same Brick?**
+Yes. Brick sets no limit on the number of phones. Each person should create their own account.
+
+**Can I start Brick when I'm not near it?**
+Yes. Press and hold the Brick icon in the app for five seconds, and confirm if you use Android. You will still need a Brick or an Emergency Unbrick to unlock your apps.
 
 **Does Brick work on Android?**
-Yes, there is an Android companion app, with two known gaps: no home screen widget, and website blocking not yet supported on that platform according to review coverage.
+Yes, on Android 12 or later, if your phone has NFC. Brick does not support iPads or computers.
 
-**Can I set a Brick session to end automatically after an hour?**
-No. An independent review specifically notes the scheduler cannot auto-end a session after a fixed duration. A session ends when you tap the Brick again. If automatic expiry is what you need, look at the [best time blocker apps](/resources/best-time-blocker-apps) instead.
+**Does Brick block websites?**
+Yes. You add websites inside a mode, next to your apps. Brick's FAQ describes this for Safari on iPhone and does not mention it for Android, so test it on your Android phone before you count on it.
 
-**Is Brick worth it compared to a software blocker?**
-It depends on whether your failure mode is a weak lock or a weak moment. Our full assessment is in the [Brick app review](/resources/brick-app-review), and the [Brick vs Freedom comparison](/resources/brick-vs-freedom) covers hardware against cross-device software directly.
+**Can Brick be bypassed?**
+Sometimes. The app includes five emergency unlocks, and one App Store reviewer reports turning off Brick's access in the iPhone's Screen Time settings. A Screen Time passcode chosen by someone else makes that much harder.
 
 ---
 
-*Sources: Brick official site, Brick for Android, Brick on the App Store, reviews, [Digital Reviews, Brick Phone Distraction Device Review](https://www.digitalreviews.net/reviews/mobile/brick-phone-distraction-device-review/), [Cybernews, Brick Phone Blocker Review](https://cybernews.com/reviews/brick-phone-blocker-review/), AppBlock on the App Store, developer reply, Jomo help center*
+*Sources: Brick help center, articles on iPhone and Android setup, modes, schedules, schedule troubleshooting, scanning problems, Emergency Unbricks, and sharing; Brick official site and FAQ; Brick on the App Store, customer reviews. Help center and prices checked December 30, 2026.*

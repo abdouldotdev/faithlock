@@ -7,16 +7,16 @@ meta_description: "ScreenZen adds waiting periods with per-app customization. Op
 ---
 
 ## Quick Verdict
-- **Choose ScreenZen if**: You want customizable waiting periods per app, cross-platform support, and a nudge-based approach at a lower price
+- **Choose ScreenZen if**: You want customizable waiting periods per app, iPhone, Mac, and Android support, and a nudge-based approach in an app that is free with optional tips
 - **Choose Opal if**: You want the deepest AI analytics, hardest blocking on iOS, and social accountability features
 
 ## ScreenZen in 30 Seconds
 
-ScreenZen adds a deliberate waiting period before you can open distracting apps. Set different delays for different apps — 5 seconds for email, 30 seconds for TikTok. After waiting, you can proceed, but the app tracks how often you do. Detailed analytics show daily open counts, time per app, and trends over weeks. Available on iOS and Android, freemium.
+ScreenZen adds a deliberate waiting period before you can open distracting apps. Set different delays for different apps — 5 seconds for email, 30 seconds for TikTok. After waiting, you can proceed, but the app tracks how often you do. Detailed analytics show daily open counts, time per app, and trends over weeks. It runs on iPhone, iPad, Mac, and Android. The App Store lists no subscription, only optional tips from $5 to $40.
 
 ## Opal in 30 Seconds
 
-Opal is the premium tier of screen time management. AI-powered analytics dissect your phone habits — which apps, how often, at what times, how patterns shift. "Deep Focus" sessions create the hardest block to bypass on iOS. Social features include Gem sessions and team challenges. Over 1 million users. iOS-only, freemium at ~$59.99/year.
+Opal is the premium tier of screen time management. AI-powered analytics dissect your phone habits — which apps, how often, at what times, how patterns shift. "Deep Focus" sessions create the hardest block to bypass on iOS. Social features include Gem sessions and team challenges. Opal's site lists iPhone, Mac, and Android versions. It is free to download, and the US App Store lists its yearly plan at $99.99 and its monthly plan at $19.99 (checked December 2026).
 
 ## Feature Comparison
 
@@ -27,10 +27,10 @@ Opal is the premium tier of screen time management. AI-powered analytics dissect
 | Analytics | Detailed — opens, time, trends | Advanced AI-powered insights |
 | Blocking approach | Nudge — wait, then choose | Hard — no access until session ends |
 | Social features | None | Gem sessions, team challenges |
-| Platforms | iOS + Android | iOS only |
-| Free tier | Yes (functional) | Yes (limited) |
-| Pricing | Freemium | ~$59.99/year |
-| App Store rating | 4.7+ stars | 4.7 stars |
+| Platforms | iPhone, iPad, Mac, Android | iPhone, Mac, Android |
+| Free tier | The whole app, with optional tips | Yes (limited) |
+| Pricing | Free, optional tips from $5 to $40 | $19.99/month or $99.99/year |
+| App Store rating | 4.9 (57K ratings) | 4.7 (94K ratings) |
 
 ## Key Differences
 
@@ -44,15 +44,18 @@ Both offer analytics, but at different levels. ScreenZen tracks opens, time, and
 ScreenZen's per-app delay customization is a standout feature. You might want zero friction on your calendar, 5 seconds on email, 15 on news, and 30 on social media. Opal blocks apps in groups during sessions — more of an all-or-nothing approach within a session.
 
 ### Platform and Price
-ScreenZen works on Android and is significantly cheaper. Opal is iOS-only and premium-priced. For Android users or budget-conscious iPhone users, ScreenZen is the practical choice.
+Both apps list iPhone, Mac, and Android versions, so price is the real gap. ScreenZen charges no subscription. Opal's yearly plan is $99.99. An independent review also describes Opal's Android version as weaker than the iPhone one, with ads on the free tier. If you use Android or want to spend nothing, ScreenZen is the practical choice.
 
 ## Pricing
 
 | | ScreenZen | Opal |
 |--|-----------|------|
-| Free tier | Yes — functional | Yes — limited |
-| Premium | Freemium | ~$59.99/year |
-| Platforms | iOS + Android | iOS only |
+| Free tier | The whole app | Yes, limited |
+| Monthly | None | $19.99 |
+| Yearly | None | $99.99 |
+| Optional extras | Tips from $5 to $40 | Weekly plans from $4.99 |
+
+*Prices from the US App Store listings, checked December 2026. Apps change their prices, so look at the listing before you subscribe.*
 
 ## Which Should You Choose?
 
@@ -64,13 +67,16 @@ ScreenZen works on Android and is significantly cheaper. Opal is iOS-only and pr
 
 **You're on Android**: ScreenZen.
 
-**You want the most affordable option**: ScreenZen's free tier is more functional than Opal's, and its premium is cheaper.
+**You want the most affordable option**: ScreenZen. It has no subscription, while Opal's yearly plan is $99.99.
 
 **You want social accountability**: Opal. ScreenZen is a solo tool.
 
 **Your autopilot app-checking is the main issue**: ScreenZen. Its waiting periods are specifically designed for habitual, reflexive checking.
 
 ## Frequently Asked Questions
+
+**Is ScreenZen or Opal cheaper?**
+ScreenZen is cheaper. It is free, with optional tips from $5 to $40. Opal is free to download, but its paid plans are listed at $19.99 a month or $99.99 a year on the US App Store (checked December 2026).
 
 **Is ScreenZen effective enough, or do I need Opal's hard blocking?**
 Depends on your self-control after the delay. If a 15-30 second wait typically makes you reconsider, ScreenZen is enough. If you'll wait through any delay and open the app anyway, Opal's hard block removes the choice entirely.
@@ -88,4 +94,6 @@ FaithLock uses a Bible verse quiz or a prayer as its friction mechanism, replaci
 Both work alongside Apple Screen Time but can create conflicts if both are actively blocking the same apps. Most users choose one or the other rather than running both simultaneously.
 
 ---
-*Sources: ScreenZen on App Store, ScreenZen on Google Play, Opal on App Store*
+For one app at a time, read our [ScreenZen review](/resources/screenzen-review) and [Opal app review](/resources/opal-app-review). If faith is part of the reason you want to scroll less, see [FaithLock vs Opal](/resources/faithlock-vs-opal).
+
+*Sources: ScreenZen on the App Store and Opal on the App Store, checked December 2026; Opal's official site; Blok.so Opal review (March 2026)*

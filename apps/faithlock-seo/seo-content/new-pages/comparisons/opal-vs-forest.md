@@ -12,11 +12,11 @@ meta_description: "Opal uses AI analytics with hard blocking. Forest gamifies fo
 
 ## Opal in 30 Seconds
 
-Opal is a premium screen time management app with AI-driven analytics and one of the hardest blocking systems available. "Deep Focus" sessions lock you out of selected apps with virtually no bypass option. The AI analyzes your usage patterns, identifies trends, and helps you set meaningful goals. Social features include Gem sessions and team challenges. iOS-only, over 1 million users, freemium at ~$59.99/year.
+Opal is a premium screen time management app with AI-driven analytics and one of the hardest blocking systems available. "Deep Focus" sessions lock you out of selected apps with virtually no bypass option. The AI analyzes your usage patterns, identifies trends, and helps you set meaningful goals. Social features include Gem sessions and team challenges. Opal's site lists iPhone, Mac, and Android versions. It is free to download, and the US App Store lists its plans at $19.99/month or $99.99/year (checked December 2026).
 
 ## Forest in 30 Seconds
 
-Forest turns focus into a visual reward. Start a session, and a tree grows on your screen. Leave the app or open a distraction, and the tree dies. Complete sessions to earn coins, unlock 60+ tree species, and fund real tree planting. Over 50 million downloads make it one of the world's most popular focus apps. iOS ($3.99), Android (free with ads), Chrome extension available.
+Forest turns focus into a visual reward. Start a session, and a tree grows on your screen. Leave the app or open a distraction, and the tree dies. Complete sessions to earn coins, unlock 60+ tree species, and fund real tree planting. It is free to download on iPhone and Android, with a browser extension. The old one-time price on iPhone is gone: the US App Store now lists a yearly plan at $35.99 and a monthly plan at $5.99 (checked December 2026).
 
 ## Feature Comparison
 
@@ -28,10 +28,10 @@ Forest turns focus into a visual reward. Start a session, and a tree grows on yo
 | Gamification | Minimal | Core — trees, coins, species |
 | Real-world impact | None | Real trees planted |
 | Social features | Gem sessions, team challenges | Friend planting |
-| Cross-platform | iOS only | iOS, Android, Chrome |
-| Free tier | Yes (limited) | Android (with ads) |
-| Pricing | ~$59.99/year | ~$3.99 one-time (iOS) |
-| User base | 1M+ | 50M+ |
+| Platforms | iPhone, Mac, Android | iOS, Android, Chrome |
+| Free tier | Yes (limited) | Yes (basic timer) |
+| Pricing | $19.99/month or $99.99/year | $5.99/month or $35.99/year |
+| App Store rating | 4.7 (94K ratings) | 4.8 (50K ratings) |
 
 ## Key Differences
 
@@ -42,24 +42,26 @@ Opal treats screen time like a problem to solve with data and hard boundaries. F
 Opal blocks specific apps and can run all day or during scheduled sessions. Forest only blocks during timed sessions — you set 25 or 60 minutes, and the tree grows. Outside of active sessions, Forest doesn't block anything. For always-on protection against specific apps, Opal. For session-based focus during work or study, Forest.
 
 ### Price Gap
-Forest costs $3.99 once on iOS. Opal costs ~$59.99/year. That's a 15x price difference in year one alone. Opal's analytics and hard blocking justify the premium for some users, but Forest's value proposition at $3.99 is exceptional.
+Both apps are free to download and sell a subscription. Opal's yearly plan is $99.99. Forest's is $35.99, so Opal costs almost three times as much. Forest used to be a one-time $3.99 purchase on iPhone, and many older articles still quote that price.
 
 ### Platform Coverage
-Forest works on iOS, Android, and Chrome. Opal is iOS-only. Forest covers more devices and more users globally.
+Forest works on iOS, Android, and in Chrome. Opal's site lists iPhone, Mac, and Android. An independent review describes Opal's Android version as weaker than the iPhone app, so Forest is the safer pick on Android.
 
 ## Pricing
 
 | | Opal | Forest |
 |--|------|--------|
-| iOS | ~$59.99/year | ~$3.99 one-time |
-| Android | Not available | Free with ads |
-| Chrome | Not available | Extension available |
+| Download | Free | Free |
+| Monthly | $19.99 | $5.99 |
+| Yearly | $99.99 | $35.99 |
+
+*Prices from the US App Store listings, checked December 2026. Forest labels its plans "Early Bird," so they may change.*
 
 ## Which Should You Choose?
 
 **You want hard blocking for specific apps all day**: Opal. Forest doesn't block apps outside of timed sessions.
 
-**You want the cheapest effective focus tool**: Forest at $3.99.
+**You want the cheapest effective focus tool**: Forest. The basic timer is free, and its yearly plan is $35.99.
 
 **You want AI-driven analytics about your phone habits**: Opal. Forest offers basic session history only.
 
@@ -76,17 +78,17 @@ Forest works on iOS, Android, and Chrome. Opal is iOS-only. Forest covers more d
 **Can Forest replace Opal for screen time management?**
 Only partially. Forest is great for timed focus sessions but doesn't block specific apps outside of sessions. If you need always-on social media blocking, you need Opal (or a similar dedicated blocker) alongside Forest.
 
-**Is Opal worth 15x the price of Forest?**
+**Is Opal worth the higher price?**
 If you use the analytics and hard blocking, potentially yes. Opal solves a different problem — chronic phone overuse across the entire day. Forest solves focused work sessions. The value depends on which problem you actually have.
 
 **Can I use both?**
 Yes, and many people do. Forest for timed focus sessions during work/study, Opal for always-on app blocking. Since Forest is session-based and Opal is app-based, they serve complementary roles.
 
 **Which app is more popular?**
-Forest by a wide margin — 50 million+ downloads vs Opal's 1 million+. Forest's lower price, cross-platform availability, and gamification appeal explain the gap.
+On the US App Store, Opal has more ratings: about 94,000 against 50,000 for Forest (checked December 2026). Both score well, with 4.7 for Opal and 4.8 for Forest.
 
 **Are there faith-based alternatives to either of these?**
 FaithLock offers always-on app blocking with Bible verse engagement (similar to Opal's scope but with Scripture). Sanctum and Pray Screen Time are faith-based options that work on Android.
 
 ---
-*Sources: Opal on App Store, Forest on App Store, Forest on Google Play*
+*Sources: Opal on the App Store and Forest on the App Store, checked December 2026; Opal's official site; Blok.so Opal review (March 2026)*

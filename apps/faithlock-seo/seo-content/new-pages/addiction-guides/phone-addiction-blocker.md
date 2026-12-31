@@ -57,7 +57,7 @@ That is not a knock on one product. It is the structural reality of the platform
 
 ### 4. Hardware-gated blockers
 
-These require a physical object to unlock. Brick uses an NFC device you must tap to start or end a session, with a limited set of Emergency Unbrick uses that you restock through a form, typically restored within about 48 hours. Unpluq uses an NFC tag or keychain.
+These require a physical object to unlock. Brick uses an NFC device you must tap to start or end a session, with a limited set of Emergency Unbrick uses that you restock through a form, which Brick says it restores within one business day. Unpluq uses an NFC tag or keychain.
 
 The idea is distance: leave the object at home and the phone stays locked. The weakness is that people carry the object. One independent review concludes Unpluq is "not a hard lock" precisely because the tag travels with the user, and that it is "significantly less effective on Apple devices" given iOS restrictions on third-party interception ([screenfreezone.com](https://screenfreezone.com/reviews/unpluq/)). Brick's Strict Mode has been reported by at least one App Store reviewer as defeatable through iOS Screen Time settings.
 
