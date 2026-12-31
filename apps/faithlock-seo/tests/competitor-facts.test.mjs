@@ -13,6 +13,11 @@ const slugsRewritten = [
   'bible-verses-about-hearing-gods-voice',
   'bible-verses-about-gods-promises',
   'truple-review',
+  'bible-verses-about-change',
+  'bible-verses-about-disappointment',
+  'bible-verses-about-letting-go',
+  'brick-vs-opal',
+  'roblox',
 ]
 
 function pages(directory = contentRoot) {
@@ -70,5 +75,29 @@ test('in-page links on rewritten pages point to an existing anchor', () => {
     for (const [, anchor] of text.matchAll(/\]\(#([a-z0-9-]+)\)/g)) {
       assert.ok(text.includes(`id="${anchor}"`), `#${anchor} missing in ${slug}`)
     }
+  }
+})
+
+// US App Store listing for Roblox, checked 2026-12-31. Apple retired its 12+ rating.
+test('no page gives Roblox its former age rating', () => {
+  for (const { slug, text } of published) {
+    for (const line of text.split('\n')) {
+      if (line.includes('Roblox')) assert.doesNotMatch(line, /rated \**12\+/i, slug)
+    }
+  }
+})
+
+// Two verses that were published with wording the NIV does not have.
+test('no page repeats a known misquotation of the NIV', () => {
+  for (const { slug, text } of published) {
+    assert.doesNotMatch(text, /though his compassions never fail/i, slug)
+  }
+})
+
+test('a rewritten verse page never reuses one explanation under several verses', () => {
+  for (const slug of slugsRewritten.filter((candidate) => candidate.startsWith('bible-verses-'))) {
+    const { text } = published.find((candidate) => candidate.slug === slug)
+    const notes = text.split('\n').filter((line) => /^\*\*(?:What it means|How to apply it):\*\*/.test(line))
+    assert.equal(new Set(notes).size, notes.length, slug)
   }
 })

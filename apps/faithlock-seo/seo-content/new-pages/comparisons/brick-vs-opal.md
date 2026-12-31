@@ -3,123 +3,133 @@ slug: brick-vs-opal
 title: "Brick vs Opal: Which Is Better?"
 category: Comparisons
 meta_title: "Brick vs Opal (2026): Honest Side-by-Side Comparison"
-meta_description: "Brick uses a physical NFC device and Opal uses Screen Time controls with focus sessions. Compare blocking, bypass resistance, platforms, cost model, and fit."
+meta_description: "Brick costs $59 once and needs a physical tap to unlock. Opal is an app with a free plan or $99.99 a year. Compare price, strictness, and platforms."
 ---
 
 ## Short answer
 
-Choose Brick if you want a physical NFC device to start or end blocking sessions and you are willing to manage hardware. Choose Opal if you want an app-first blocker with scheduled sessions, Deep Focus, usage reports, and no separate device. Neither is universally best: the right choice depends on whether physical separation or flexible software scheduling matters more.
+Choose Brick if you want to put real distance between you and your apps: you pay $59 once, and you tap a small device to unlock them. Choose Opal if you want schedules, limits, and reports in an app: it has a free plan, and its paid plan is $99.99 a year in the US App Store.
 
-## Quick verdict
+Neither one is impossible to get around. The better choice is the one you will still be using in two months.
 
-- **Choose Brick if** you want a hardware-based ritual, a one-time hardware purchase model, and the option to keep the device away from the phone during a block.
-- **Choose Opal if** you want recurring sessions, focus reports, Focus Score, and a broader app-and-device software workflow.
-- **Choose neither by default if** you need a feature that the official sources do not confirm. Compare the current store listing and help documentation before buying.
+## Brick vs Opal price and features at a glance
 
-## Brick vs Opal at a glance
-
-| Use case | Better fit | Why |
+| | Brick | Opal |
 |---|---|---|
-| You want a physical unlock action | Brick | A Brick device is tapped to start or end a blocking session. |
-| You want scheduled recurring sessions | Opal | Opal documents scheduled and recurring Focus Sessions. |
-| You want usage reporting and a Focus Score | Opal | Opal documents Focus Reports and Focus Score. |
-| You do not want another device to carry or manage | Opal | The workflow is app-based rather than dependent on a physical NFC device. |
-| You want a hardware purchase rather than a recurring subscription | Brick | Brick documents a one-time hardware purchase model; confirm current terms before purchase. |
-| You need Android coverage | Brick | Brick documents an Android companion app; confirm current feature parity. |
+| **What it is** | A physical device plus a free app | An app |
+| **Price** | $59 once, or $47.20 on sale | Free plan, or Pro at $99.99/year or $19.99/month |
+| **Subscription** | None | Yes, for Pro |
+| **How you unlock** | Tap your phone on the Brick | Wait through a pause, or wait for the end in Hard Mode |
+| **Strictest setting** | Strict Mode | Hard Mode (Pro) |
+| **Emergency exit** | 5 Emergency Unbricks, then more on request | 1 Emergency Pass a week, for one hour |
+| **Schedules** | Yes, with an optional end time | Yes, 3 recurring rules on the free plan |
+| **Reports** | Basic usage tracking | Opal Score, screen time, and focus reports |
+| **Works on** | iPhone (iOS 18 or later), Android 12 or later | iPhone (iOS 18 or later), iPad, Android, Mac |
+| **App Store rating** | 4.9 (65K ratings) | 4.7 (94K ratings) |
 
-## What the official sources support
+*Prices, ratings, and requirements checked in December 2026 on Brick's site, Opal's help center, and the US App Store.*
 
-| Feature | Brick | Opal |
-|---|---|---|
-| Core mechanism | Physical NFC device paired with a companion app | Apple Screen Time controls on supported devices, plus browser extension coverage |
-| Session model | Modes and sessions started or ended with the device | Focus Sessions, Deep Focus, and recurring sessions |
-| Anti-bypass options | Optional Strict Mode | Deep Focus, with optional Screen Time Passcode and App Uninstall Protection |
-| Analytics | Usage tracking | Focus Score and Focus Reports |
-| Platforms | iOS and Android companion apps | iOS, Mac, Chrome extension, and Android with a different feature set |
-| Pricing model | One-time hardware purchase; exact price is not stated here | Free tier plus paid subscription; current price varies by plan and region |
-| Separate hardware | Yes | No |
+## Opal vs Brick: what each one costs over time
 
-The table describes documented mechanisms and options. It does not prove that either product is impossible to bypass, improves health outcomes, or will work identically on every operating system.
+| | Brick | Opal Pro, yearly plan | Opal, free plan |
+|---|---|---|---|
+| First year | $59 | $99.99 | $0 |
+| Two years | $59 | $199.98 | $0 |
+| Three years | $59 | $299.97 | $0 |
 
-## Brick in 30 seconds
+Brick's site sells one Brick at $59, on sale at $47.20, and a pack of three at $177, on sale at $141.60. The app is included, and nothing renews. Brick also advertises a 30-day money-back guarantee.
 
-Brick pairs a physical NFC device with a companion app. The device is used to start or end a blocking session, and Brick offers configurable Modes such as Deep Work, Family Time, Sleep, Study, and Social Time. An optional Strict Mode is intended to resist tampering. Brick also documents pairing one device with multiple phones and a battery-free magnetic hardware design.
+Opal's App Store listing shows a yearly plan at $99.99, a monthly plan at $19.99, and weekly plans from $4.99. The price can change with your country. If you subscribe through the App Store, only Apple can refund you. If you pay on Opal's own site, Opal says you can get a refund within 30 days.
 
-The trade-off is logistics. You must buy, keep track of, and physically access the device when you want to change the session. Brick is a good fit for someone who wants distance from the phone to be part of the blocking routine. It is a poor fit if losing or carrying hardware would make the routine harder to follow.
+**Winner on price:** Opal if its free plan is enough for you. Brick if you would pay for Opal Pro.
 
-Brick's official materials describe a one-time hardware purchase and a companion app. The exact current price, feature availability, and platform parity should be checked before purchase.
+## How Brick works
 
-## Opal in 30 seconds
+You choose the apps and websites to block, and you group them into modes, such as work, family, or sleep. You tap your phone on the Brick to start, and you tap it again to stop. Many people leave the Brick on the fridge or in another room, so that opening an app means getting up.
 
-Opal is an app-first screen-time tool. Its documented features include Focus Sessions, scheduled and recurring sessions, Deep Focus, Focus Score, Focus Reports, Screen Time Passcode, App Uninstall Protection, and a community leaderboard with friend invitations. Opal also offers a free tier with limited features and paid plans for the fuller feature set.
+A session you start by hand has no timer. It lasts until you tap again. A schedule can have an end time, and then Brick unblocks your apps by itself. The device has no battery, and one Brick can work with several phones.
 
-The trade-off is that Opal remains software running within platform limits. Opal's own help documentation explains that stronger settings such as a Screen Time Passcode and App Uninstall Protection affect how difficult it is to disable or remove the app. Confirm the current plan and supported features for your device before subscribing.
+The weak point is the object itself. You have to buy it, keep it, and be near it when you truly need an app. If you can't reach it, the app gives you five Emergency Unbricks.
 
-## Key differences
+If you already own one, our [Brick setup guide](/resources/brick-app-blocker-guide) covers modes, schedules, and what to do when it won't unlock. For more on daily use, read our [Brick app review](/resources/brick-app-review).
 
-### Hardware separation vs software scheduling
+## How Opal works
 
-Brick makes physical access part of the routine: the NFC device is used to start or end a session. Opal keeps the workflow in software and emphasizes scheduled, recurring, and timed focus sessions. Pick Brick when putting distance between yourself and the unlock device is useful. Pick Opal when scheduling and changing sessions in one app is more important.
+Opal blocks apps with rules. A Schedule blocks them at set hours, a Time Limit caps the minutes, and an Open Limit caps how often you open them. You can also start a session right away.
 
-### Blocking and bypass resistance
+For each rule, you choose how hard it is to give in:
 
-Both products document stronger modes intended to make distraction harder to access. Brick offers Strict Mode and a physical NFC device. Opal offers Deep Focus, plus optional settings intended to prevent changes or removal. These features do not justify an absolute claim that either product is unbypassable. Platform settings, permissions, device configuration, and current product behavior matter.
+- **Easy:** you can unblock after a short pause.
+- **Increasing:** the pause gets longer each time.
+- **Hard Mode:** you can't unblock until the rule ends. This one needs Opal Pro.
 
-### Analytics
+If you used Opal before 2026, you may remember "Deep Focus." Opal's current help center describes Hard Mode instead.
 
-Opal documents Focus Score and Focus Reports. Brick documents usage tracking, but the available source set does not establish comparable habit analytics. If measurement and trend reporting are central to your decision, Opal is the clearer fit from the documented feature set.
+The free plan includes three recurring rules, unlimited immediate timers, weekly focus reports, and your daily Opal Score. Pro adds Hard Mode, more rules, an allow list, and your history.
 
-### Cost model
+Our [Opal app review](/resources/opal-app-review) looks at the app in more detail.
 
-Brick uses a one-time hardware purchase model, with the current exact price not stated in this page. Opal has a free tier and paid subscription plans. Compare the current official pricing and included features at the time of purchase; do not treat an old price as a current offer.
+## Which one is harder to bypass?
 
-### Device coverage
+**Winner: Brick, if you leave the device somewhere else.** The effort is physical, and your thumb can't talk you out of it. Strict Mode also stops you from deleting the app during a session.
 
-Brick documents iOS and Android companion apps. Opal documents iOS, Mac, Chrome extension, and Android, while noting a different feature set on Android. Check the exact device support you need before choosing a product.
+It is still not perfect. One App Store reviewer reports getting past Strict Mode by turning off Brick's access in the iPhone's Screen Time settings.
+
+Opal has the same weak spot, because it also relies on Apple's Screen Time on iPhone. Its help center suggests a Screen Time passcode, which "prevents Opal's access to Screen Time from being disabled," along with a setting that blocks uninstalling the app. Turn both on, and ask someone you trust to choose the passcode.
+
+That last tip helps with Brick too.
+
+## Which one is better for schedules and reports?
+
+**Winner: Opal.** You can combine schedules, time limits, and open limits, and you can see how your week went. Brick has schedules and basic tracking, but reports are not why people buy it.
+
+## Which one is better for Android?
+
+Both have an Android app. Brick needs Android 12 or later, and a phone with NFC. Opal's Android app uses Opal's own way of blocking, because Apple's Screen Time exists only on Apple devices. A review published in March 2026 found it less solid than the iPhone version. If blocking on Android has to be strict, start with Brick.
 
 ## Which should you choose?
 
-**Choose Brick** if physical separation is the point of the intervention, you want a device-based start/end action, and you accept the responsibility of keeping the hardware available.
+- **You keep tapping "ignore" on every app limit:** choose Brick, and leave it in another room.
+- **You want to try something today for free:** choose Opal's free plan.
+- **You want the same rules on a Mac or an iPad:** choose Opal. Brick is for phones.
+- **You dislike subscriptions:** choose Brick.
+- **You lose small things:** choose Opal.
+- **You share with your family:** one Brick can work with several phones.
 
-**Choose Opal** if you want recurring schedules, Focus Reports, Focus Score, or an app-first workflow without a separate device.
+## What if you want the pause to mean something?
 
-**Compare current terms first** if price, Android feature parity, strict-mode behavior, or support for a specific device is decisive. Those details can change and are not all equivalent across platforms.
+Brick makes you get up. Opal makes you wait. Some people would like that moment to turn them toward God.
 
-**Consider FaithLock** if you want a faith-based alternative that keeps the comparison grounded in the official App Store listing and adds Scripture engagement to the unlock experience. Download the official FaithLock app: https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209
+That is why we make FaithLock. It locks the apps you choose on your iPhone or iPad, and it asks you to pray or answer a short Bible verse quiz before they open. It is free to download, and Premium is $6.99/week or $39.99/year in the US App Store. It has no physical device like Brick, and it doesn't replace Opal's reports. You can see a direct comparison in [FaithLock vs Brick](/resources/faithlock-vs-brick) and [FaithLock vs Opal](/resources/faithlock-vs-opal).
+
+<a href="https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209" data-store-location="brick_vs_opal_cta">See FaithLock on the App Store</a>
 
 ## Frequently asked questions
 
-**Is Brick harder to bypass than Opal?**
-
-They use different mechanisms. Brick adds a physical NFC device and an optional Strict Mode. Opal offers Deep Focus and optional Screen Time Passcode and App Uninstall Protection. The official sources support comparing those mechanisms, not declaring either product impossible to bypass in every configuration.
+**Is Brick better than Opal?**
+Brick is better if you need physical distance and want to pay once. Opal is better if you want flexible schedules, reports, and a free plan. They solve the same problem in two different ways.
 
 **Does Brick require a subscription?**
-
-Brick documents a one-time hardware purchase model and a companion app. Check Brick's current official terms for the device and any optional features before buying.
+No. You buy the device once, for $59 or $47.20 on sale, and the app is included (checked in December 2026).
 
 **Does Opal have a free version?**
+Yes. The free plan includes three recurring rules, unlimited immediate timers, and weekly focus reports. Hard Mode, which stops you from unblocking early, needs Opal Pro.
 
-Opal documents a free tier with limited features and paid plans for the fuller feature set. Current pricing and plan limits should be checked in the official listing or pricing page.
+**How much does Opal Pro cost?**
+The US App Store lists it at $99.99 a year or $19.99 a month (checked in December 2026). Prices vary by country.
 
-**Which app has better analytics?**
+**Is Brick harder to bypass than Opal?**
+Usually, yes, as long as the Brick is out of reach. Both can be weakened in the iPhone's Screen Time settings, so set a Screen Time passcode with either one.
 
-Opal is the clearer choice based on its documented Focus Score and Focus Reports. Brick documents usage tracking, but this comparison does not establish equivalent reporting depth.
+**What happens if I lose my Brick?**
+You can use one of the five Emergency Unbricks in the app. After that, you can ask Brick for more. Any other Brick also works with your phone.
 
-**Which is better for Android?**
+**Can I use Brick and Opal together?**
+You can install both, but two blockers on the same apps can make it hard to tell which one is locking you out. Try one for two weeks before you add the other.
 
-Brick documents an Android companion app. Opal also documents Android, but with a different feature set from its iOS experience. Check the current Android listings for the exact features you need.
-
-**Is there a faith-based alternative to Brick and Opal?**
-
-FaithLock is a faith-based iOS app listed on the App Store. Its official listing is the source for the product details and the download link above; this page does not claim that it offers Brick's hardware or Opal's analytics.
+**Is there a Christian alternative to Brick and Opal?**
+FaithLock, which we make, uses prayer or a Bible verse quiz to unlock your apps. Our guide to the [best Christian app blockers](/resources/best-christian-app-blocker) compares it with others.
 
 ---
 
-Sources checked for this comparison:
-
-- Brick: https://getbrick.com/
-- Brick App Store listing and reviews: https://apps.apple.com/us/app/brick-ditch-distractions/id6448794069
-- Opal: https://opalapp.com/screentime
-- Opal help center: https://opalapp.com/help/how-can-i-make-opal-foolproof
-- Opal App Store listing: https://apps.apple.com/us/app/opal-screen-time-control/id1497465230
-- FaithLock App Store listing: https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209
+*Sources: Brick official site, FAQ, and help center; Opal help center (plans, sessions, schedules, Emergency Pass, and protection settings); Brick and Opal on the US App Store; Blok's review of Opal, March 2026. Checked December 28 to 31, 2026. We make FaithLock, and we earn nothing from Brick or Opal.*

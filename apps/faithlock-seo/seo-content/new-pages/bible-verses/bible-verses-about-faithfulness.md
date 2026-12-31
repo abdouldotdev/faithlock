@@ -15,7 +15,7 @@ meta_description: "Scripture on being faithful in small things and big things, w
 ## God's Call to Faithfulness
 
 ### Lamentations 3:22-23 (NIV)
-> Because of the Lord's great love we are not consumed, though his compassions never fail. They are new every morning; great is your faithfulness.
+> Because of the Lord's great love we are not consumed, for his compassions never fail. They are new every morning; great is your faithfulness.
 
 **Why this matters:** This verse reveals God's heart for faithfulness and calls us to embody it. It's not about perfection — it's about direction. Each step of faithfulness reflects God's character through you.
 
