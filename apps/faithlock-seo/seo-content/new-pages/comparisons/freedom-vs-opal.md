@@ -3,87 +3,70 @@ slug: freedom-vs-opal
 title: "Freedom vs Opal: Which Is Better?"
 category: Comparisons
 meta_title: "Freedom vs Opal (2026): Honest Side-by-Side Comparison"
-meta_description: "Freedom is the broader cross-device option; Opal focuses on focus sessions across iPhone, Mac, and Android. See where FaithLock fits on iPhone."
+meta_description: "Freedom blocks sites and apps on your phone and computer. Opal goes deeper on iPhone. Compare prices, free plans, and strict modes, and choose the right one."
 ---
 
 ## Short answer
 
-Choose **Freedom** when you want one blocker that covers your phone, computer, browser, and recurring focus schedules. Choose **Opal** when you want a focus app available on iPhone, Mac, and Android and prefer timed focus sessions. **FaithLock** is a different fit: it is an iOS app that combines app blocking with a Bible verse quiz or a prayer before you return to a blocked app.
+Choose **Freedom** if your distractions follow you from your phone to your computer. It blocks apps and websites on iPhone, Android, Mac, and Windows, and its yearly plan costs less. Choose **Opal** if your phone is the main problem, and you want limits, reports, and a block that is hard to undo.
 
-There is no responsible universal winner. The right choice depends on whether your distraction problem is cross-device coverage, a timed focus routine, or a faith-based unlock step.
+## Freedom vs Opal at a glance
 
-## What the official sources support
-
-| Best fit | What the official source supports | What it does not prove |
+| | Freedom | Opal |
 |---|---|---|
-| Freedom | Blocking apps, websites, or the internet; iOS, Android, Mac, Windows, and Chrome coverage; advanced and recurring schedules; Locked Mode | A claim that Freedom is harder to bypass than Opal on every device |
-| Opal | Focus sessions with a chosen length; availability on iPhone, Mac, and Android; focus milestones and rewards | A claim that Opal has the strongest blocking, the best analytics, or a specific current price |
-| FaithLock | iOS app blocking; a Bible verse quiz or a prayer at the unlock step; scheduled lock times and prayer-focused features | Cross-platform coverage, Android support, or a claim that it replaces a desktop blocker |
+| **Best for** | Blocking on all your devices | Changing your habits on your phone |
+| **Works on** | iPhone, iPad, Android, Mac, Windows, and Chromebook | iPhone, iPad, Android, and Mac |
+| **Free plan** | Blocking sessions, without schedules | 3 recurring rules, and unlimited immediate timers |
+| **Monthly price** | $8.99 | $19.99 |
+| **Yearly price** | $3.33 a month, billed once a year | $99.99 |
+| **One-time price** | $99.50, shown as a sale price | See the listing |
+| **Strict mode** | Locked Mode (Premium) | Hard Mode (Pro) |
+| **Reports** | Not its focus | Opal Score, screen time, and focus reports |
 
-## Freedom: the cross-device choice
+*Prices from Freedom's site and the US App Store, read in December 2026 and January 2027. We did not test the two side by side.*
 
-Freedom's official site describes blocking for apps, websites, and the entire internet across iOS, Android, Mac, Windows, and Chrome. It also documents advanced and recurring schedules, blocklists, and Locked Mode. That makes Freedom the more natural starting point when the same distraction follows you from your phone to your laptop or browser.
+## Freedom: for your phone and your computer
 
-## Opal: the focus-session choice
+You make a list of sites and apps, and you start a session. Freedom can block that list on all your devices at once, or even close the whole internet. With Premium, you can plan sessions ahead and repeat them each week.
 
-Opal's official site describes focus sessions where you choose what to focus on and how long to focus. It lists availability on iPhone, Mac, and Android and shows milestone-style rewards. That supports recommending Opal for people who want a timed focus routine across those platforms.
+**Its weak point:** on iPhone, you can still remove Freedom's Screen Time permission in Settings. Freedom says so in its own help pages, and it suggests a separate Screen Time passcode.
 
-This comparison does not rank Opal's blocking strength, analytics, or pricing. Those claims require a current, feature-specific source or a reproducible test; the official pages checked for this page do not establish a fair head-to-head ranking.
+## Opal: for your phone habits
 
-## FaithLock: a faith-based iPhone alternative
+Opal works with rules. A schedule closes your apps at set hours, a time limit caps your minutes, and an open limit counts how often you go in. Hard Mode holds until the end, apart from one Emergency Pass a week.
 
-FaithLock is an iOS app that blocks distracting apps using Apple's Family Controls (Screen Time) API. When you try to open a blocked app, FaithLock asks for a Bible verse quiz or a prayer before unlocking. The official App Store listing also describes scheduled lock times, prayer reminders, and Scripture-focused tracking.
-
-FaithLock is not a cross-platform replacement for Freedom or Opal. Its differentiator is the prayer-and-Scripture unlock workflow on iPhone. If you want that workflow, verify current iOS capabilities and App Store terms before choosing.
-
-[See FaithLock features](/features)
-
-[Read the best Christian app blocker guide](/resources/best-christian-app-blocker)
-
-[Compare iPhone app blockers](/resources/best-app-blockers-iphone)
+**Its weak point:** the price. Pro costs $99.99 a year in the US, and there is no Windows version.
 
 ## Which should you choose?
 
-**Choose Freedom** if your work, sleep, or study setup spans iPhone, Android, Mac, Windows, or a browser and recurring schedules matter.
+- **You work on a laptop and get lost in websites:** Freedom.
+- **You use Windows:** Freedom.
+- **You scroll on your phone at night:** Opal.
+- **You like numbers and progress:** Opal.
+- **You want to pay as little as possible:** try both free plans, and look at [ScreenZen](/resources/screenzen-review) too.
 
-**Choose Opal** if you want timed focus sessions and the official platform list matches your devices.
+## A third option, if you want to pray first
 
-**Choose FaithLock** if you use iPhone and want an app-blocking step that asks you to engage with Scripture before returning to a blocked app.
+We make FaithLock, and it does something different. You choose the apps to lock on your iPhone or iPad, and you pray or answer a short Bible verse quiz before they open. It doesn't block your computer, and it isn't as strict as Hard Mode. Premium is $6.99 a week or $39.99 a year.
 
-**Do not choose from an unsupported superlative.** The official sources checked here do not justify saying that one product is universally the strongest, has the best analytics, or is always the hardest to bypass.
+<a href="https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209" data-store-location="freedom_vs_opal_cta">See FaithLock on the App Store</a>
+
+You can also compare the [best app blockers for iPhone](/resources/best-app-blockers-iphone) and the [best Christian app blockers](/resources/best-christian-app-blocker).
 
 ## Frequently asked questions
 
 **Is Freedom better than Opal?**
+It is for blocking the same sites on your phone and your computer. For limits and reports on your phone alone, Opal does more.
 
-Freedom is the clearer fit for cross-device app, website, and internet blocking with recurring schedules. Opal is the clearer fit if timed focus sessions and its listed iPhone, Mac, and Android availability match your needs. This is a use-case recommendation, not a universal performance ranking.
+**Is Freedom free?**
+It has a free plan with blocking sessions. Schedules, repeated sessions, and Locked Mode need Premium.
 
-**Does Opal work on iPhone, Mac, and Android?**
+**Does Opal work on Windows?**
+No. Opal runs on iPhone, iPad, Android, and Mac.
 
-Opal's official homepage lists iPhone, Mac, and Android. Check the current platform-specific listing before installing because availability and features can change.
-
-**Does Freedom block websites as well as apps?**
-
-Freedom's official site says it blocks apps, websites, or the entire internet and lists iOS, Android, Mac, Windows, and Chrome coverage.
-
-**How is FaithLock different?**
-
-FaithLock is an iOS app that combines app blocking with a Bible verse quiz or a prayer at the unlock step. It is designed for a prayer-and-Scripture workflow, not cross-device blocking.
-
-**Where can I verify these claims?**
-
-The primary sources checked for this page are Freedom's official product site at freedom.to, Opal's official product site at opal.so, and the official FaithLock App Store listing for app ID 6754208209. Prices, availability, and feature details can change; verify them at the source before purchase.
-
-<!--
-Internal evidence and measurement contract; keep out of visible copy if the renderer exposes comments.
-
-Allowed claims: Freedom cross-device app/site/internet blocking, listed platforms, advanced/recurring schedules, blocklists, and Locked Mode from freedom.to; Opal focus sessions, listed iPhone/Mac/Android availability, and focus milestones from opal.so; FaithLock iOS app blocking, Scripture/quiz unlock, and scheduled prayer-focused features from the official App Store listing plus the versioned FaithLock facts.
-Disallowed without new primary evidence: universal winner, hardest/strongest blocking, AI analytics superiority, exact prices, user counts, Android or desktop support for FaithLock, and any claim that a web click proves an install or purchase.
-
-Measurement path: AI referrer/session -> faithlock_store_click -> AppsFlyer install or re-engagement -> AppsFlyer purchase. Scope the query to App ID 6754208209, state the reporting period and timezone, retain source/campaign dimensions, and name the event plus attribution windows. AI-referrer/session is an upstream proxy; faithlock_store_click is a web-click event; install/re-engagement and purchase must be read from AppsFlyer and must not be inferred from PostHog or GSC. Keep PostHog activation separate unless an approved, proven join exists. Do not claim ROI: attributable payers, attributable revenue, and cost are not available (ROI NON CALCULABLE).
-
-CTA measurement: the single FaithLock CTA is contextual and must resolve through the approved official-store redirect. Emit faithlock_store_click only after the click receipt is available; do not emit for competitor or non-store links.
--->
+**Can you bypass Freedom or Opal?**
+On an iPhone, you can weaken either one through the phone's own settings. A Screen Time passcode that someone else keeps makes that much harder.
 
 ---
-*Sources checked: Freedom official site (freedom.to); Opal official site (opal.so); Faith Lock: Bible Prayer Focus, official App Store listing, app ID 6754208209. Claims are intentionally limited to the evidence available on 2026-10-22.*
+
+*Sources: Freedom's pricing page and help center, Opal's help center, and the US App Store listings.*

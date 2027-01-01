@@ -2,70 +2,76 @@
 slug: faithlock-vs-one-sec
 title: "FaithLock vs One Sec: Which Approach Fits Your Screen-Time Goals?"
 category: Comparisons
-meta_title: "FaithLock vs One Sec (2026): An Evidence-Bounded Comparison"
-meta_description: "Compare FaithLock's Bible-verse unlock challenge with one sec's breathing and reflection interventions, optional blocking mode, and cross-device options."
+meta_title: "FaithLock vs One Sec (2026): Prayer or a Deep Breath?"
+meta_description: "FaithLock asks you to pray or answer a Bible verse quiz before an app opens. one sec asks you to breathe. Compare prices, devices, and who each one suits."
 ---
 
 ## Quick Verdict
 
-- **Choose FaithLock if** you want an iOS app that uses a Bible verse quiz or a prayer as the unlock step for blocked apps.
-- **Choose one sec if** you want a pause or reflection before opening a distracting app, with optional blocking mode and support across iOS, Android, and desktop browsers.
+- **Choose FaithLock if** you want to turn to God before you open an app. You pray or answer a short Bible verse quiz, and then the app opens.
+- **Choose one sec if** you want a neutral pause, such as a deep breath, or if you need it on Android or your computer.
 
-Neither approach proves an installation, subscription, or revenue outcome. They change the moment before an app opens in different ways.
+*We make FaithLock, so we have an interest here. We haven't tested the two side by side.*
 
-## FaithLock in 30 Seconds
+## FaithLock vs one sec at a glance
 
-FaithLock is an iOS app that uses Apple's Family Controls (Screen Time) API to shield distracting apps. When you try to open a blocked app, you choose between a Bible verse quiz and a guided audio or written prayer. FaithLock also supports scheduled lock times and prayer reminders. It requires iOS 13.0 or later and is free to download, with Premium at $6.99/week or $39.99/year in the US App Store.
-
-## one sec in 30 Seconds
-
-one sec describes itself as a screen-time app that interrupts or blocks social media, apps, and websites. Its interventions include breathing, reflection, phone rotation, and other configurable exercises. The iOS listing describes a short pause that delays access rather than blocking apps completely by default; the official site also documents an optional blocking mode and scheduled blocks.
-
-The official one sec site reports 57% fewer app openings on average and links to the PNAS study behind that figure. That is an average study result, not a promise for every user and not evidence of installs or purchases. The official site documents iOS, Android, and a browser extension for desktop use. Feature availability can vary by platform.
-
-## Feature Comparison
-
-| Feature | FaithLock | one sec |
+| | FaithLock | one sec |
 |---|---|---|
-| Intervention | Bible verse quiz or prayer (your choice) | Breathing, reflection, and other configurable interventions |
-| Default access model | Shielded app remains unavailable until the challenge is completed | Pause before access; official iOS listing says access is delayed rather than blocked completely by default |
-| Optional stronger control | Apple Family Controls app shields and schedules | Official site documents blocking mode and scheduled blocks |
-| Platforms verified in official sources | iOS | iOS, Android, and desktop browser extension |
-| Evidence claim | Product behavior is documented in FaithLock's code and App Store listing | Official one sec site reports 57% fewer app openings on average and cites peer-reviewed research |
-| Pricing | Free to download; Premium $6.99/week or $39.99/year | Not stated here; current offers vary by platform and listing |
+| **What you do before the app opens** | Pray, or answer a Bible verse quiz | Breathe, or do another short exercise |
+| **Works on** | iPhone, iPad | iPhone, iPad, Mac, Android, and browsers |
+| **Schedules** | Yes | Yes |
+| **Without paying** | Free to download, with Premium for more | One app of your choice |
+| **Price** | $6.99/week or $39.99/year | $6.99/month, $19.99/year, or $99.99 for life |
+| **App Store rating** | 4.2 (fewer than 20 ratings) | 4.8 (24K ratings) |
 
-## Key Differences
+*US App Store listings, read in December 2026 and January 2027.*
 
-### Scripture challenge vs intentional pause
+## How FaithLock Works
 
-FaithLock turns the unlock moment into a short moment of Scripture or prayer: answer a verse quiz, or pray with guided audio or in writing. one sec inserts an interruption such as breathing or reflection and then lets the user decide whether to continue, unless a blocking mode or schedule is configured.
+You choose the apps that pull you in. When you open one, it stays locked until you pray, with a guided audio or written prayer, or answer a short Bible verse quiz. You can set lock times for prayer, work, or family, and the app keeps a prayer streak.
 
-### Stronger barrier vs lower-friction intervention
+It's a young app with few ratings. Its weekly plan costs much more over a year than the yearly one, so choose the yearly plan if you mean to stay.
 
-FaithLock's documented unlock flow is a challenge attached to an Apple Screen Time shield. one sec's official iOS listing distinguishes its default delay from complete blocking, while the official site documents blocking mode as an available option. Do not describe one sec as always soft or always hard: the configured mode matters.
+## How one sec Works
 
-### Platform coverage
+You open Instagram, and one sec asks you to breathe first. Then it asks whether you still want to go in. You can change the exercise, and you can also block apps or sites completely for a while.
 
-FaithLock is available on iPhone and iPad. one sec's official site documents iOS and Android apps plus a browser extension for desktop browsers. This is a platform comparison, not a claim that every feature is identical across devices.
+The company says that people open their target apps 57% less often, on average. That figure comes from a study published in the journal PNAS. It's an average, so yours may be different.
 
-### Research claim and limits
+## The Real Difference
 
-one sec's official site reports a 57% average reduction in app openings and links to a PNAS publication. The figure is attributable to the cited research context; it is not a guarantee, a conversion rate, or a FaithLock-vs-one-sec head-to-head result. No independent head-to-head test was found for this comparison.
+Both apps use the same idea: they stop you for a moment, before you scroll. The question is what you'd like to do with that moment.
+
+one sec calms you down and lets you choose. FaithLock gives you something to turn to: a verse or a prayer. If you've been meaning to pray more, those small moments add up during the day.
+
+**Winner on price:** one sec. **Winner for Android and computers:** one sec. **Winner if you want Scripture and prayer:** FaithLock.
 
 ## Which Should You Choose?
 
-**Choose FaithLock** if a Bible verse quiz or a prayer is the kind of intentional friction you want, and you use iOS.
+**Choose one sec** if you have one problem app, since it's free for one app, or if you use Android.
 
-**Choose one sec** if you prefer breathing or reflection interventions, need Android or browser coverage, or want the option to configure either a pause or a stronger block.
+**Choose FaithLock** if you're a Christian with an iPhone or iPad, and you'd like the pause to bring you back to God.
 
-**Compare the claims carefully**: one sec's published 57% figure is an average app-opening result, not evidence of installation, retention, subscription, or revenue. FaithLock's `faithlock_store_click` event records an outbound click to the official FaithLock App Store listing; it does not represent an install or purchase.
+Pick only one. Two pauses before the same app would only annoy you.
 
-## FaithLock CTA
+<a href="https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209" data-store-location="faithlock_vs_one_sec_cta">See FaithLock on the App Store</a>
 
-[Download FaithLock on the Apple App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209)
+## Frequently Asked Questions
 
-The destination is the official FaithLock listing, App Store ID `6754208209`. At render time, this link is routed through the site's tracked store destination and the `faithlock_store_click` contract. The event is a web click only; it must not be reported as an installation, subscription, or revenue event.
+**Is one sec free?**
+Yes, for one app of your choice. To cover more apps, you need one sec pro, at $6.99 a month or $19.99 a year in the US App Store.
+
+**Is FaithLock free?**
+It's free to download. Premium costs $6.99 a week or $39.99 a year.
+
+**Does one sec have a Christian version?**
+We didn't find one in its App Store listing. If that matters to you, see our guide to the [best Christian app blockers](/resources/best-christian-app-blocker).
+
+**Does FaithLock work on Android?**
+No, only on iPhone and iPad.
+
+For more detail, read our [one sec review](/resources/one-sec-app-review), or compare [Opal and one sec](/resources/opal-vs-one-sec).
 
 ---
 
-Sources and claim decisions are versioned in `seo-content/rules/ONE_SEC_COMPARISON_EVIDENCE.md`. FaithLock facts are bounded by the versioned `FAITHLOCK_FACTS.md` source inventory and the official App Store listing above.
+*Sources: the US App Store listings of both apps, and one sec's site for the 57% figure (Grüning and others, PNAS, 2023).*

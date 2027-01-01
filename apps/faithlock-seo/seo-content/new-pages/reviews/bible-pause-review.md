@@ -72,7 +72,7 @@ Bible Pause uses a freemium model:
 | Tier | Price | What You Get |
 |------|-------|--------------|
 | Free | $0 | Basic pause functionality + limited content |
-| Premium | TBD (launching) | Full content library + all features |
+| Premium | See the App Store listing | Full content library + all features |
 
 As a newer app, the pricing model is still evolving. The free tier provides functional pause interruptions with a basic content library. Premium will expand the prayer and verse content, though details and pricing are still being finalized. Check the App Store listing for the most current information.
 

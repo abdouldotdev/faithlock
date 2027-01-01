@@ -4,82 +4,78 @@ title: How to Block Clash Royale on iPhone Without Willpower
 category: Guides
 author: FaithLock
 meta_title: "How to Block Clash Royale on iPhone Without Willpower"
-meta_description: "Compare Apple Screen Time, a Scripture pause, and scheduled lock times for a repeat-play problem on iPhone."
+meta_description: "Block Clash Royale on your own iPhone or your child's: steps for iOS 27 and iOS 26, how to stop in-app purchases, and what to do when limits fail."
 ---
 
-# How do I block Clash Royale on iPhone without relying on willpower?
+## How do I block Clash Royale on iPhone?
 
-The most practical way to reduce repeat Clash Royale play is to use a boundary that acts before you open the game, rather than relying on a promise to stop later. Apple Screen Time provides native limits, while FaithLock is a relevant fit when you want selected-app blocking with a Scripture and prayer pause, or scheduled lock times. The strongest fit for repeat play is the mechanism that places a boundary at the time you usually return to the game, not a claim that any method guarantees a result.
+Open **Settings > Screen Time**. On iOS 27, put Clash Royale in a category of its own and give it a short time allowance. On iOS 26 or earlier, use **App Limits**. Then ask someone else to set the Screen Time passcode, so that you can't undo it with one tap.
 
-## Quick comparison
+If it's your child's phone, you can [block the game completely](#child).
 
-| Method | What the official source supports | Best fit for repeat play | Boundary to keep in mind |
-|---|---|---|---|
-| Apple Screen Time | Apple documents Downtime and App Limits for iPhone. You can set a daily allowance or a recurring period when apps are restricted. | A native, general-purpose limit without adding a faith-based step. | A documented limit does not prove that the setting cannot be changed, and this page does not claim that it can. |
-| Scripture pause before access | The FaithLock App Store listing describes blocking selected distracting apps and asking you to read a Bible verse and pray before access to a locked app. | A deliberate interruption when you repeatedly reach for the game. | It is an access interaction, not proof of behavior change or permanent blocking. |
-| Scheduled lock times | The FaithLock App Store listing describes scheduled lock times for prayer, devotion, work, or family time. | A recurring boundary for the hours when repeat play is most likely. | The listing supports scheduled lock times, not a universal ranking or guaranteed adherence. |
+<h2 id="own">Block Clash Royale on Your Own iPhone</h2>
 
-For a repeat-play pattern, scheduled lock times are the clearest starting point when the problem happens during predictable hours. A Scripture pause is the stronger product fit when you want an intentional moment before access. If you want both kinds of boundary, FaithLock's public product description lists both selected-app blocking with Scripture and prayer and scheduled lock times. That is a mechanism match, not proof that it will work for every person.
+### On iOS 27
 
-## How to use Apple Screen Time
+1. Open **Settings > Screen Time > Time Allowances**.
+2. Tap **Manage Categories**, and create a category that holds only Clash Royale.
+3. Give that category the shortest time you can accept.
+4. To close the game at certain hours, use **Screen Time Schedule** and leave that category out.
 
-Apple's current iPhone guidance places the relevant controls under Screen Time:
+### On iOS 26 or earlier
 
-1. Open **Settings** and tap **Screen Time**.
-2. Use **Downtime** to set recurring periods when you want app access restricted, or use **App Limits** to set a daily allowance.
-3. Review **Always Allowed** so the apps you need remain available during Downtime.
-4. If you need a stronger boundary for your own routine, make the passcode a deliberate part of the plan rather than assuming the setting itself removes every possible choice.
+1. Open **Settings > Screen Time > App Limits > Add Limit**.
+2. Open **Games**, and choose **Clash Royale**.
+3. Set the time, and tap **Add**.
+4. For set hours, use **Downtime**.
 
-Apple's controls are useful when a native schedule or daily allowance is enough. They do not provide the Scripture pause described by FaithLock, and this comparison does not claim that one platform control is universally strongest.
+### Lock it
 
-## How a Scripture pause fits this use case
+Turn on a Screen Time passcode, and let a friend or your spouse type it. If you know the code, the limit is only a reminder.
 
-A Scripture pause changes the moment you open a selected app. Instead of describing it as Clash Royale integration, this page uses the narrower documented claim: FaithLock can be configured to block selected distracting apps, and its official listing describes a Bible verse and prayer interaction before access to a locked app.
+<h2 id="child">Block Clash Royale on Your Child's iPhone</h2>
 
-That can fit someone who wants an intentional pause before a repeat session. It does not establish extra supervision, a guaranteed result, or a clinical effect. The pause is a product mechanism, not a promise about what you will do next.
+On iOS 27, open **Settings > Family**, and tap your child's name. Then open **Apps & Websites > Allowed**, choose Clash Royale, and tap **Block App**. The game stays on the phone, but your child can't open it.
 
-## What to choose for repeat play
+The App Store rates Clash Royale **9+** (read in December 2026). If you allow only apps rated 4+, your child will need your approval to download it.
 
-Use Apple Screen Time if a native daily limit or recurring Downtime schedule is the boundary you want. Choose FaithLock when a scheduled lock time and a Scripture and prayer pause match your routine. My cautious recommendation for predictable repeat play is to start with the recurring schedule that covers your highest-risk hours, then choose the access mechanism you are willing to keep using. No source cited here proves a universal strongest method.
+Our [Roblox guide](/resources/how-to-block-roblox) shows the same family settings in more detail.
+
+<h2 id="purchases">Stop Clash Royale In-App Purchases</h2>
+
+The App Store lists purchases from $0.99 to $19.99, and a player can buy more than once.
+
+- **On your child's iPhone, iOS 27:** go to **Apps & Websites > Restrictions > Ask to Buy**, and turn on purchase approval.
+- **On iOS 26 or earlier:** go to **Screen Time > Content & Privacy Restrictions > iTunes & App Store Purchases**, and set **In-App Purchases** to **Don't Allow**.
+
+## When a limit isn't enough
+
+Clash Royale is made of short battles, so "one more" always sounds reasonable. Three things can help:
+
+1. **Tell your clan.** Say that you're taking a break. It removes the feeling that you're letting them down.
+2. **Delete the game for a week.** First link your account to a Supercell ID, so that you don't lose it if you return.
+3. **Put something before the game.** That is the idea behind FaithLock, the app we make. You choose Clash Royale as a locked app, and FaithLock asks you to pray or answer a short Bible verse quiz before it opens.
+
+FaithLock won't stop you from playing forever, and it isn't a parental control. It gives you a minute to ask whether you really want to play.
+
+<a href="https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209" data-store-location="clash_royale_answer">See FaithLock on the App Store</a>
+
+If the game is hurting your sleep, your work, or your family, read our guide to [Clash Royale addiction](/resources/clash-royale-addiction-christian).
 
 ## Frequently asked questions
 
-**Can I block Clash Royale on iPhone without relying on willpower?**
+**Can I block Clash Royale without deleting it?**
+Yes. A time allowance, an app limit, or an app blocker closes the game and keeps your progress.
 
-You can set an iPhone Screen Time limit or Downtime schedule, or use a product whose documented mechanism places a pause before access to selected apps. Those settings create a boundary, but they do not prove a behavioral result or an unchangeable block.
+**Will I lose my account if I delete Clash Royale?**
+Connect the game to a Supercell ID first. Supercell offers it so that players can get their progress back, for example on a new phone. Check that you can sign in before you delete the app.
 
-**Which method is strongest for repeat Clash Royale play?**
+**What age is Clash Royale for?**
+It is rated 9+ in the US App Store. The listing also says that the game has chat and in-app purchases.
 
-There is no universal ranking established by the sources used here. For predictable hours, a recurring scheduled boundary is the clearest fit. If you also want a Scripture and prayer interaction before access, FaithLock's documented feature set is a relevant match. Treat that as a recommendation for fit, not an efficacy claim.
+**Can I block the game only on school nights?**
+Yes. Use Screen Time Schedule on iOS 27, or Downtime on iOS 26, and choose the days.
 
-**Does FaithLock integrate with Clash Royale?**
+---
 
-This page does not claim a Clash Royale integration. The supported product description is narrower: FaithLock lists selected-app blocking, a Scripture and prayer interaction before access, and scheduled lock times. Check the current official listing for the product's present behavior.
-
-**Can Apple Screen Time guarantee that I will not reopen the game?**
-
-No guarantee is claimed here. Apple documents Screen Time controls, limits, and Downtime. The result still depends on the settings and access context you choose.
-
-**Does this page prove installs, purchases, or revenue?**
-
-No. A page citation, session, or App Store click is an upstream signal only. It does not prove an install, re-engagement, purchase, new payer, or revenue. `ROI NON CALCULABLE` while attributable cost, new payers, and recorded attributable revenue are missing.
-
-## Sources and measurement limits
-
-- Apple Support, [Screen Time on iPhone](https://support.apple.com/en-us/105121), checked 2026-10-26 UTC.
-- [FaithLock Features](/features), checked 2026-10-26 UTC.
-- FaithLock official App Store listing, linked in the single CTA below, checked 2026-10-26 UTC.
-
-<!--
-GEO measurement contract, versioned with this answer asset and not public copy:
-- Fixed prompt: "How do I block Clash Royale on iPhone without relying on willpower, and which method is strongest for repeat play?"
-- Replay the identical prompt in US, locale en-US, timezone UTC, on the same named AI surface and model/version over an explicit date range. Retain the cited target URL and count an exact citation no more than once per answer.
-- Record AI citation, identifiable referral/session, and impressions separately. A citation or session is not a conversion.
-- Landing measurement: read project 324483 for event faithlock_store_click. Preserve page path, cta_id clash_royale_answer, market en-US, source geo_answer, destination official_app_store, and the resolved source resource_page. This is a web-click proxy only.
-- Downstream attribution: query AppsFlyer App ID 6754208209 with explicit reporting period and timezone, media source, campaign, install, re-engagement, purchase events, and attribution windows. Report rolling-28-day attributable new payers and recorded attributable revenue separately from clicks and sessions.
-- ROI NON CALCULABLE while attributable cost, attributable new payers, and attributable recorded revenue are missing.
--->
-
-<a href="https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209" data-store-location="clash_royale_answer" data-track-cta="clash_royale_answer" data-cta-id="clash_royale_answer" data-market="en-US" data-source="geo_answer" data-destination="official_app_store">Check FaithLock on the official App Store listing</a>
-
-For current product behavior and supported device details, use the official App Store listing linked above.
+*Sources: the US App Store listing for Clash Royale, and Apple Support pages [105121](https://support.apple.com/en-us/105121) and [108806](https://support.apple.com/en-us/108806), read in December 2026. The iOS 27 steps for your own phone, and the iOS 26 steps, also come from independent guides.*

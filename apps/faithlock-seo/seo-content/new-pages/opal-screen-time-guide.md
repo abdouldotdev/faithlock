@@ -73,7 +73,7 @@ Everything above is a setting you can change. These are not, so plan around them
 
 - **Deep Focus is not unbeatable.** The same independent review that priced Pro found users can still delete the app, change phone settings, or find workarounds even with Deep Focus enabled, concluding the software can be bypassed by the person it is trying to help.
 - **The free tier is thin.** One recurring session and no Deep Focus, per that review, which calls the free plan almost useless for that reason.
-- **The price is high for the category.** The same review calls $99.99 per year steep for a screen time blocker. A lifetime purchase option exists, though the amount is not independently verified with a dated source here.
+- **The price is high for the category.** The same review calls $99.99 per year steep for a screen time blocker. Opal also sells a lifetime plan. Check its current price in the App Store.
 - **Android is the weaker build.** Ads on the free tier and blocking that is not as robust as iOS, due to platform limitations.
 - **Billing complaints exist.** A user on Opal's own community forum reported the app blocking apps they had not selected, an easy bypass through Screen Time settings, and three days of effort to get a refund after an unwanted renewal.
 

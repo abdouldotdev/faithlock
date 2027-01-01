@@ -2,67 +2,78 @@
 slug: how-to-block-adult-content-on-iphone
 title: How to Block Adult Content on iPhone
 category: Guides
-meta_title: "How to Block Adult Content on iPhone (Apple's Current Steps)"
-meta_description: "Start with Apple's documented Screen Time controls, then see where a focus app such as FaithLock fits—and where it does not."
+meta_title: "How to Block Adult Content on iPhone (iOS 27 and iOS 26)"
+meta_description: "Turn on Apple's adult website filter on your own iPhone or your child's, lock it with a passcode, and learn what the filter can't block."
 ---
 
 ## Quick answer
 
-For a child's iPhone managed through Family Sharing, Apple documents Screen Time controls for approving or blocking apps and websites and for filtering web content. Open Settings, tap Family, select the child's name, then use Apps & Websites and Restrictions to choose the relevant app, website, or website-filtering option. Apple describes Limit Adult Websites and Approved Websites as web-filtering choices; the exact menu availability depends on the device, account, software version, and region. See [Apple's current instructions](https://support.apple.com/en-us/105121) for the path that matches your setup.
+Your iPhone already has a filter for adult websites, and it's free. For your own phone, turn on **Limit Adult Websites** in the Screen Time settings. Then ask someone you trust to choose the Screen Time passcode, so that you can't switch it off alone. For your child's phone, use **Settings > Family**. Apple says the filter is on by default for children under 18.
 
-If you are managing your own iPhone, check the Screen Time and Content & Privacy Restrictions menus on that device and follow Apple's current labels. Do not treat a third-party focus app as an adult-content filter unless its official documentation explicitly supports that capability.
+<h2 id="child">On Your Child's iPhone</h2>
 
-## What Apple's controls are for
+You need Family Sharing, and your child needs their own Apple Account in your family group.
 
-Apple's documented controls can help a parent or guardian manage a child's apps and websites, approve requests, and apply content and privacy restrictions. Apple also notes that controls vary by device, software version, country or region, and the child's account setup.
+1. On your iPhone, open **Settings**, and tap **Family**.
+2. Tap your child's name, then **Apps & Websites**.
+3. Tap **Restrictions**, then **Filtering** under Websites.
+4. Choose **Limit Adult Websites**. For a young child who needs only a few sites, choose **Ask to Browse**, and set it to **Approved Websites Only**.
 
-| Need | Apple Screen Time controls | What this page does not claim |
-|---|---|---|
-| Manage websites | Use the documented website-filtering or approval setting for the account | That every app, message, or service is filtered identically |
-| Manage apps | Review, allow, or block apps and app downloads where the setting is available | That a web filter controls content inside every app |
-| Make a restriction durable | Use the account, Family Sharing, and passcode controls Apple provides | That any setting is impossible to change or bypass |
+In the same place, you can block an app and approve each new download. These menus are for iOS 27. On an older iPhone, look in **Screen Time**, under your child's name.
 
-If the menu shown on your device differs, use Apple's current support documentation rather than an older screenshot or an unverified workaround.
+<h2 id="own">On Your Own iPhone</h2>
 
-## Where FaithLock fits—and where it does not
+1. Open **Settings > Screen Time**.
+2. Open the restrictions. On iOS 26 or earlier, they are under **Content & Privacy Restrictions**, which you need to turn on.
+3. Find the setting that filters websites, and choose **Limit Adult Websites**.
+4. Add any site that still gets through to the list of sites that are never allowed.
+5. Set a Screen Time passcode, and let your spouse or a close friend type it.
 
-FaithLock's official [Features page](/features) describes app blocking, Scripture-based unlocks, scheduled lock times, and prayer-focused habit features. The official App Store listing describes it as a prayer lock that blocks selected distracting apps and asks for Scripture before access.
+Step 5 matters most. A filter that you can turn off in a weak moment won't help you in that moment.
 
-Those sources support positioning FaithLock as a faith-based focus and app-blocking aid. They do not support claiming that FaithLock filters adult content, provides parental controls, monitors messages, guarantees safety, or prevents every bypass. If the goal is device-level adult-content filtering, start with Apple's controls and verify the result on the relevant device.
+*Menu names can change from one version of iOS to another. If yours look different, type "websites" in the search bar of Settings. The steps for your child come from Apple. Those for your own phone may differ a little.*
 
-For the adjacent question of reducing distraction rather than filtering content, see [phone addiction and app focus](/resources/phone-addiction-blocker).
+## What Apple's filter can't do
 
-<a href="https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209">Try FaithLock on the App Store</a>
+- It doesn't check what is inside every app. Social media, messages, and video apps need their own settings.
+- It misses some sites, and it sometimes blocks harmless ones.
+- It doesn't tell anyone what you tried to open.
 
-## A bounded decision guide
+If you need more than that, compare the [porn blockers for iPhone](/resources/porn-blocker-iphone), or read about [accountability software](/resources/accountability-software), which sends a report to someone you trust.
 
-1. Use Apple's documented Screen Time controls when the requirement is parental management of apps or websites.
-2. Verify the setting on the actual iPhone, including the browsers and apps that matter to the household.
-3. Consider FaithLock only when the requirement is Scripture-based friction before selected distracting apps—not adult-content filtering or monitoring.
-4. Stop and do not make a stronger product claim if the official source does not describe the capability or if the exact downstream measurement signal is missing.
+## If you're doing this for yourself
+
+Wanting to close that door is already a good step. Three things make it easier to keep closed:
+
+1. **Tell one person.** James 5:16 says, "confess your sins to each other and pray for each other so that you may be healed" (BSB). Choose someone who will be kind and honest.
+2. **Know your hour.** Most people fall at the same time and in the same place. Leave your phone in another room then.
+3. **Begin again quickly.** If you fall, tell that person the same day. Shame grows when it's hidden.
+
+If it feels stronger than you, a counselor who knows this subject can help.
+
+## Where FaithLock fits
+
+We make FaithLock, and it isn't a porn blocker. It doesn't filter websites. It locks the apps you choose, and it asks you to pray or answer a short Bible verse quiz before they open. That can help if a certain app is where the trouble begins. Use Apple's filter for the web.
+
+<a href="https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209" data-store-location="block_adult_content_cta">See FaithLock on the App Store</a>
 
 ## Frequently asked questions
 
-**Can I block adult websites on an iPhone?**
+**Is there a free way to block adult websites on iPhone?**
+Yes. Apple's Limit Adult Websites setting is free and built in.
 
-Apple documents website filtering and approval controls through Screen Time for supported child-account and Family Sharing setups. Follow the current Apple Support path for the device and region rather than assuming an older menu name still applies.
+**Does Limit Adult Websites work in Chrome and other browsers?**
+Apple's filter is a setting of the iPhone and not only of Safari. Test it in each browser you have. If one gets around it, delete that browser or block it.
 
-**Does Apple's web setting filter content inside every app?**
+**Does it block adult content inside apps?**
+No, not in every app. Change the settings in each app, or remove the ones that show you what you don't want to see.
 
-Do not assume that a web-content setting is equivalent to monitoring or filtering every message and app. Confirm the scope in Apple's current documentation and test the specific apps that matter.
+**Can someone turn the filter off?**
+Yes, with the Screen Time passcode. That is why another person should choose it.
 
-**Does FaithLock block adult content?**
+**Does private browsing get around it?**
+Apple's filter is set for the whole phone, so a private tab shouldn't remove it. Try it once after you set it up.
 
-The official FaithLock sources support selected-app blocking and Scripture-based unlock friction. They do not establish FaithLock as an adult-content filter or parental-control product, so this page makes no such claim.
+---
 
-**Can I claim installs, subscriptions, or revenue from this page?**
-
-No. A page view or App Store click is an upstream proxy. The measurement chain must remain explicit: fixed US/en-US prompt or session → canonical URL → `faithlock_store_click` in PostHog landing project `324483` → AppsFlyer App ID `6754208209` with an explicit period, timezone, source/campaign, install/re-engagement/purchase events, and attribution windows → attributable new payers and recorded revenue over rolling 28 days. ROI NON CALCULABLE while attributable payers, revenue, or reliable cost are missing.
-
-## Sources and validation boundary
-
-- [Apple Support: Set up parental controls to manage your child's iPhone or iPad](https://support.apple.com/en-us/105121) — device/account-dependent app, website, and content-control documentation.
-- [FaithLock Features](https://www.getfaithlock.com/features) — official product capability source.
-- [FaithLock App Store listing](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209) — official listing identity and described app-blocking/prayer features.
-
-This is an internal answer-first variant. It is not published, merged, or deployed. No claim is made about installations, subscriptions, payers, revenue, or ROI.
+*Source: Apple Support, [Use parental controls to manage your child's iPhone or iPad](https://support.apple.com/en-us/105121), read in December 2026. Verses are from the [Berean Standard Bible](https://berean.bible/), which is in the public domain.*
