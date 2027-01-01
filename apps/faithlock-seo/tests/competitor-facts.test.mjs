@@ -18,6 +18,10 @@ const slugsRewritten = [
   'bible-verses-about-letting-go',
   'brick-vs-opal',
   'roblox',
+  'digital-fast-christian-guide',
+  'prayer-for-before-opening-my-phone',
+  'screen-time-youth-pastors',
+  'screenzen-vs-opal',
 ]
 
 function pages(directory = contentRoot) {
@@ -100,4 +104,33 @@ test('a rewritten verse page never reuses one explanation under several verses',
     const notes = text.split('\n').filter((line) => /^\*\*(?:What it means|How to apply it):\*\*/.test(line))
     assert.equal(new Set(notes).size, notes.length, slug)
   }
+})
+
+// Opal runs on iPhone, iPad, Android, and Mac (help.opalapp.com, checked 2026-12-31).
+test('no page says that Opal is only for Apple devices', () => {
+  for (const { slug, text } of published) {
+    assert.doesNotMatch(text, /Opal (?:is|runs|works) (?:only )?(?:on )?(?:iOS[- ]only|iPhone[- ]only|only on (?:iOS|iPhone))/i, slug)
+  }
+})
+
+// None of these figures could be traced to a publication (searched 2027-01-01).
+test('the youth pastors guide gives no untraceable statistic', () => {
+  const { text } = published.find((candidate) => candidate.slug === 'screen-time-youth-pastors')
+  assert.doesNotMatch(text, /4\.7 social|3\.2 hours|7\.8 hours|78% of youth|62% say|45% of youth|3\.9 years/i)
+})
+
+// Six Sundays are left out of the 46 days between Ash Wednesday and Easter 2027.
+test('the Lent 2027 plan covers 40 days', () => {
+  const { text } = published.find((candidate) => candidate.slug === 'digital-fast-christian-guide')
+  const day = (month, date) => Date.UTC(2027, month - 1, date) / 86400000
+  const rows = [...text.matchAll(/^\| (Feb|Mar) (\d+) to (\d+) \| (\d+) to (\d+) \|/gm)]
+  assert.equal(rows.length, 7)
+  let next = 1
+  for (const [, month, from, to, first, last] of rows) {
+    const number = month === 'Feb' ? 2 : 3
+    assert.equal(Number(first), next)
+    assert.equal(Number(last) - Number(first), day(number, Number(to)) - day(number, Number(from)))
+    next = Number(last) + 1
+  }
+  assert.equal(next, 41)
 })

@@ -3,7 +3,7 @@ slug: digital-fast-christian-guide
 title: How to Do a Digital Fast as a Christian
 category: Guides
 meta_title: "How to Do a Digital Fast: A Christian's Step-by-Step Guide"
-meta_description: "Complete guide to a faith-based digital fast. Includes 3-day, 7-day, and 21-day plans with Scripture, prayer guides, and what to expect each day."
+meta_description: "How to do a digital fast as a Christian, with 3-day, 7-day, and 21-day plans, plus a 40-day plan to give up your phone for Lent 2027."
 ---
 
 ## Key Takeaways
@@ -12,7 +12,8 @@ meta_description: "Complete guide to a faith-based digital fast. Includes 3-day,
 - Start with 24 hours if you've never done one. Work up to 3 days, then 7.
 - Plan ahead: tell people, set auto-replies, prepare physical alternatives
 - Expect discomfort days 1-2, then surprising clarity by day 3
-- This guide includes ready-to-use 3-day, 7-day, and 21-day plans
+- This guide includes ready-to-use [3-day](#three-days), [7-day](#seven-days), and [21-day](#twenty-one-days) plans
+- For Lent 2027 (February 10 to March 27), use the [40-day phone fast](#lent)
 
 ---
 
@@ -20,9 +21,9 @@ meta_description: "Complete guide to a faith-based digital fast. Includes 3-day,
 
 A digital fast is a period of voluntary abstinence from digital devices and media, done for spiritual purposes. It follows the same principle as food fasting: you give something up to create space for God.
 
-The Bible talks about fasting over 70 times. Jesus fasted 40 days in the wilderness (Matthew 4:1-2). Isaiah 58 describes fasting that pleases God. But fasting in Scripture was always about food, because food was the primary physical temptation of that era.
+Fasting runs through the whole Bible. Jesus fasted 40 days in the wilderness (Matthew 4:1-2). Isaiah 58 describes fasting that pleases God. But fasting in Scripture was always about food, because food was the primary physical temptation of that era.
 
-In 2026, your phone is a stronger pull than food. The average American checks their phone [96 times per day](https://www.asurion.com/press-releases/americans-check-their-phones-96-times-a-day/) (Asurion, 2019) and spends [nearly 7 hours daily](https://datareportal.com/reports/digital-2024-global-overview-report) on screens globally (DataReportal, 2024). If fasting means giving up what has power over you, a digital fast is the modern equivalent.
+For many of us, the phone now pulls harder than food. The average American checks their phone [96 times per day](https://www.asurion.com/press-releases/americans-check-their-phones-96-times-a-day/) (Asurion, 2019) and spends [nearly 7 hours daily](https://datareportal.com/reports/digital-2024-global-overview-report) on screens globally (DataReportal, 2024). If fasting means giving up what has power over you, a digital fast is the modern equivalent.
 
 ---
 
@@ -44,7 +45,7 @@ Both reduce screen time. But a digital fast has a spiritual destination. You're 
 
 ## Before You Start: Preparation Checklist
 
-The #1 reason digital fasts fail is poor preparation. You can't just put your phone down at 8pm on Friday and wing it.
+A little preparation makes a digital fast much easier to keep. Do these things before you put your phone down.
 
 **Practical prep:**
 - [ ] Tell your family, close friends, and boss that you'll be offline
@@ -62,7 +63,7 @@ The #1 reason digital fasts fail is poor preparation. You can't just put your ph
 
 ---
 
-## The 3-Day Digital Fast (Beginner)
+<h2 id="three-days">The 3-Day Digital Fast (Beginner)</h2>
 
 Best for your first attempt. Start Friday evening, end Monday morning. You miss no work days.
 
@@ -88,7 +89,7 @@ Best for your first attempt. Start Friday evening, end Monday morning. You miss 
 
 ### Day 3: Clarity (Monday Morning)
 
-**What to expect:** A surprising sense of peace. Colors seem brighter (not kidding, this is a common report). You feel present in a way you haven't in months.
+**What to expect:** Many people feel calmer and more present by now. If you don't, that's fine too. A fast is not measured by how you feel.
 
 **Scripture focus:** Lamentations 3:22-23 — "Because of the Lord's great love we are not consumed, for his compassions never fail. They are new every morning."
 
@@ -98,15 +99,15 @@ Best for your first attempt. Start Friday evening, end Monday morning. You miss 
 
 ---
 
-## The 7-Day Digital Fast (Intermediate)
+<h2 id="seven-days">The 7-Day Digital Fast (Intermediate)</h2>
 
 Same structure but extended. Days 1-3 follow the pattern above. Here's what happens next:
 
 ### Days 4-5: Boredom Becomes Creativity
 
-With no phone to fill empty moments, your brain starts generating ideas again. You might feel an urge to write, draw, build something with your hands. That's not random. That's your brain reclaiming bandwidth that TikTok was using.
+Without a phone to fill the empty moments, you may feel like writing, drawing, or building something with your hands. Say yes to it.
 
-**Scripture focus:** Genesis 1:27 — "God created mankind in his own image." You were made to create, not just consume.
+**Scripture focus:** Genesis 1:27 — "So God created mankind in his own image." You were made to create, not just consume.
 
 ### Days 6-7: New Normal
 
@@ -118,7 +119,7 @@ By day 6, the fast stops feeling like deprivation. It feels like freedom. You're
 
 ---
 
-## The 21-Day Digital Fast (January Church Fasts and Lent)
+<h2 id="twenty-one-days">The 21-Day Digital Fast (January Church Fasts)</h2>
 
 This is a serious commitment. Only attempt it if you've completed a 3-day or 7-day fast successfully.
 
@@ -135,7 +136,7 @@ If your church is fasting this January:
 - **Keep one door open.** If your church shares its daily prayer guide or livestream online, decide when you'll open it, then close the phone again. Better still, print the guide.
 - **Give the time a name.** Use the minutes you would have scrolled for the prayer focus of the day.
 
-The same three weeks also work inside Lent, as a digital fast within the 40 days.
+If you're looking ahead to Lent, the [40-day plan](#lent) below is gentler and longer.
 
 ### The three-week plan
 
@@ -149,6 +150,66 @@ The same three weeks also work inside Lent, as a digital fast within the 40 days
 - Days 15-21: Philippians (all 4 chapters, reading slowly)
 
 The three-week length follows the Daniel Fast, adapted here for digital media.
+
+---
+
+<h2 id="lent">Giving Up Your Phone for Lent 2027: A 40-Day Plan</h2>
+
+Lent 2027 begins on **Ash Wednesday, February 10**, and leads to **Easter Sunday, March 28**. If you leave out the six Sundays, that is 40 days. Most of us can't put a phone in a drawer for that long, so this plan gives up the scrolling and keeps the phone for what you truly need.
+
+### Step 1: Choose your fast
+
+Choose one line, and write it down before February 10.
+
+- **One app:** delete the app that takes most of your time until Easter.
+- **All the feeds:** no social media, short videos, or news feeds. Calls, messages, maps, and work stay.
+- **Phone-free evenings:** your phone sleeps in the kitchen from dinner until after your morning prayer.
+
+If you have never fasted from a screen, begin with one app. A small fast that you keep will teach you more than a big one that you drop in the second week.
+
+### Step 2: Decide what stays
+
+Write down what is **not** part of your fast: calls from family, work tools, maps, banking, medical apps, school messages. A fast should never put you or someone who depends on you at risk.
+
+Decide about Sundays too. They are not counted in the 40 days, and many Christians treat each one as a small Easter. You can keep your fast on Sundays or relax it. Just choose now, and not on the couch on February 14.
+
+### Step 3: Follow the seven stages
+
+| Dates in 2027 | Days | Focus | Read | This week |
+|---|---|---|---|---|
+| Feb 10 to 13 | 1 to 4 | Begin | Joel 2:12-13, Matthew 6:16-18 | Delete or lock the app. Tell one person. |
+| Feb 15 to 20 | 5 to 10 | Hunger | Matthew 4:1-11 | Notice when you reach for your phone. Pray one sentence each time. |
+| Feb 22 to 27 | 11 to 16 | Honesty | Psalm 51, Psalm 139 | Write down what you were avoiding when you scrolled. |
+| Mar 1 to 6 | 17 to 22 | Silence | Psalm 130, Mark 1:35 | Spend ten minutes a day with no sound and no screen. |
+| Mar 8 to 13 | 23 to 28 | Others | Isaiah 58:6-9 | Give the time away: a visit, a meal, a call, a few hours of service. |
+| Mar 15 to 20 | 29 to 34 | Staying | John 15:1-11 | The newness is gone. Keep going, and ask your friend how it's going for them. |
+| Mar 22 to 27 | 35 to 40 | Holy Week | John 13:1-17, Mark 14 and 15 | Keep Good Friday, March 26, as quiet as you can. |
+
+**Easter Sunday, March 28:** celebrate first. Open the app later in the week, if you still want it.
+
+### Step 4: Give each day a shape
+
+1. **Morning:** read the passage before you touch a screen. Our [prayers before opening your phone](/resources/prayer-for-before-opening-my-phone) can help.
+2. **Each time you reach for the app:** say, "Lord, I want you more than this."
+3. **Evening:** write one line about your day, and plug the phone in outside your bedroom.
+
+### What if you break the fast?
+
+Begin again the same day. Jesus found his friends asleep when he had asked them to pray, and he told them, "Watch and pray so that you will not enter into temptation. For the spirit is willing, but the body is weak" (Mark 14:38, BSB). He knew their weakness, and he didn't send them away.
+
+If you keep breaking it at the same hour, change something practical. Move the charger, take a walk, or ask a friend to call you then.
+
+### What to do after Easter
+
+Keep one habit. It could be a morning without your phone, a day each week as in our [Digital Sabbath guide](/resources/digital-sabbath), or one app that never comes back.
+
+If you're Catholic, read our [Catholic digital fast](/resources/catholic-digital-fast) as well, because the Church also asks for fasting and abstinence on certain days. Orthodox churches use another calendar: in 2027, their Lent begins on March 15, and Easter falls on May 2.
+
+### A little help with the app itself
+
+If deleting an app isn't realistic, you can lock it. FaithLock is the app we make. It locks the apps you choose on your iPhone or iPad, and it asks you to pray or answer a short Bible verse quiz before they open. You can also set lock times, such as every evening of Lent. It has no special Lent calendar, so keep the table above close by.
+
+<a href="https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209" data-store-location="lent_2027_plan_cta">See FaithLock on the App Store</a>
 
 ---
 
@@ -180,7 +241,7 @@ You'll have 3-7 extra hours per day. Here's what to fill them with:
 ## Common Objections (And Honest Answers)
 
 **"I can't do this, my job requires my phone."**
-A full digital fast works best on weekends or during vacation. If that's impossible, do a modified fast: work email and calls only, all social media and entertainment apps blocked. A faith-based app blocker like [FaithLock](/) or Sanctum can automate this with scheduled lock times.
+A full digital fast works best on weekends or during vacation. If that's impossible, do a modified fast: work email and calls only, all social media and entertainment apps blocked. An app blocker with scheduled lock times, such as FaithLock, which we make, can do this part for you.
 
 **"What about emergencies?"**
 Give one trusted person a way to reach you (landline, spouse's phone, neighbor). Emergencies are rare. The fear of missing one is what keeps most people tethered.
@@ -208,7 +269,7 @@ Yes, if you can. The more screens you remove, the more powerful the fast. Netfli
 That anxiety is information. It tells you how dependent you've become. Sit with it. Pray through it. If it becomes severe or panic-like, it's okay to end the fast early, but talk to someone about what you experienced.
 
 **Is there a best time of year to do a digital fast?**
-January is a natural start, because many churches hold 21 days of prayer and fasting then. Lent (the 40 days before Easter, not counting Sundays) is traditional for fasting. Advent (4 weeks before Christmas) works well too. But any time works. Some people do a monthly 24-hour digital fast on the first Saturday.
+January is a natural start, because many churches hold 21 days of prayer and fasting then. Lent (the 40 days before Easter, not counting Sundays) is traditional for fasting, and in 2027 it starts on February 10. Advent (4 weeks before Christmas) works well too. But any time works. Some people do a monthly 24-hour digital fast on the first Saturday.
 
 **How do I not go right back to old habits after?**
 The re-entry is the hardest part. Before you end the fast, write three rules you'll keep: a morning boundary, a bedtime boundary, and one app limit. Put them somewhere visible.
@@ -216,9 +277,20 @@ The re-entry is the hardest part. Before you end the fast, write three rules you
 **Can I do a digital fast with my small group?**
 This is the best way to do it. Shared fasting is biblical (Joel 2:15: "Declare a holy fast, call a sacred assembly") and the accountability makes completion much more likely.
 
+**When does Lent start in 2027?**
+Ash Wednesday is February 10, 2027, and Easter Sunday is March 28. Good Friday is March 26.
+
+**Can you give up your phone for Lent if you need it for work?**
+Yes. Give up the part that isn't work: one app, all feeds, or your phone after dinner. Write down what stays, so that you don't have to decide again each day.
+
+**Do Sundays count when you give something up for Lent?**
+The 40 days are counted without the six Sundays. Some Christians relax their fast on those days, and others keep it. Both are fine, as long as you decide before you begin.
+
 **What's the difference between this and just setting screen time limits?**
 Screen time limits are a boundary. A digital fast is a spiritual practice. Limits manage the problem. Fasting addresses the heart behind it.
 
 ---
 
-*Sources: [Asurion Phone Check Study (2019)](https://www.asurion.com/press-releases/americans-check-their-phones-96-times-a-day/), [DataReportal Digital 2024](https://datareportal.com/reports/digital-2024-global-overview-report), [Life.Church Technology Guide](https://finds.life.church/christian-technology-screen-time-guide/), [Desiring God](https://www.desiringgod.org/articles/smartphone-addiction-and-our-spiritual-add), [BibleGateway](https://www.biblegateway.com/)*
+*Sources: [Asurion Phone Check Study (2019)](https://www.asurion.com/press-releases/americans-check-their-phones-96-times-a-day/), [DataReportal Digital 2024](https://datareportal.com/reports/digital-2024-global-overview-report), [Life.Church Technology Guide](https://finds.life.church/christian-technology-screen-time-guide/), [Desiring God](https://www.desiringgod.org/articles/smartphone-addiction-and-our-spiritual-add), [BibleGateway](https://www.biblegateway.com/), [2027 church calendar](https://lectionarypage.net/CalndrsIndexes/Calendar2027.html)*
+
+*Scripture quotations are taken from the Holy Bible, New International Version®, NIV®. Copyright © 1973, 1978, 1984, 2011 by Biblica, Inc.™ Used by permission. All rights reserved worldwide. Verses marked BSB are from the [Berean Standard Bible](https://berean.bible/), which is in the public domain.*
