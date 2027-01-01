@@ -22,6 +22,11 @@ const slugsRewritten = [
   'prayer-for-before-opening-my-phone',
   'screen-time-youth-pastors',
   'screenzen-vs-opal',
+  'best-bible-verse-wallpaper-apps',
+  'pray-screen-time-review',
+  'best-christian-parental-control-apps',
+  'bible-verses-about-bitterness',
+  'brick-app-review',
 ]
 
 function pages(directory = contentRoot) {
@@ -91,10 +96,11 @@ test('no page gives Roblox its former age rating', () => {
   }
 })
 
-// Two verses that were published with wording the NIV does not have.
+// Verses that were published with wording the NIV does not have.
 test('no page repeats a known misquotation of the NIV', () => {
   for (const { slug, text } of published) {
     assert.doesNotMatch(text, /though his compassions never fail/i, slug)
+    assert.doesNotMatch(text, /For I can see that you are full of bitterness/i, slug)
   }
 })
 
@@ -133,4 +139,22 @@ test('the Lent 2027 plan covers 40 days', () => {
     next = Number(last) + 1
   }
   assert.equal(next, 41)
+})
+
+// Each company's own pricing page, read 2027-01-01.
+test('no page gives a former parental control price', () => {
+  for (const { slug, text } of published) {
+    for (const line of text.split('\n')) {
+      if (/Covenant Eyes/.test(line)) assert.doesNotMatch(line, /\$1[5-7]\.99/, slug)
+      if (/Canopy/.test(line)) assert.doesNotMatch(line, /\$7\.99/, slug)
+      if (/Qustodio/.test(line)) assert.doesNotMatch(line, /\$5[45]\.95|\$96\.95/, slug)
+    }
+  }
+})
+
+// US App Store and Google Play reviews of May and December 2025.
+test('the Pray Screen Time review tells readers about the ads', () => {
+  const { text } = published.find((candidate) => candidate.slug === 'pray-screen-time-review')
+  assert.match(text, /Free with ads/)
+  assert.doesNotMatch(text, /no ads|No scheduling/i)
 })
