@@ -16,7 +16,7 @@ Brick trades a software toggle for a physical object. Tap the little NFC brick t
 - The companion app is **free**, but you need to buy the physical Brick hardware separately
 - **Strict Mode** is meant to prevent tampering, though a named App Store reviewer reports it can be bypassed in one step via iOS Screen Time settings
 - Losing your Brick isn't fatal: you get **five Emergency Unbrick uses** per account before you need to contact support
-- Available on **iOS and Android**, though website blocking isn't supported on Android yet
+- Available on **iPhone (iOS 18 or later) and Android 12 or later**. You can't block single websites on Android
 - Best for people who respond to a **physical, tactile ritual**, not a screen based one
 
 ---
@@ -77,7 +77,11 @@ One Brick can pair with multiple phones, and one phone can pair with multiple Br
 | Tier | Cost | What You Get |
 |------|------|---------------|
 | App | Free | Full app functionality, no subscription |
-| Hardware | $59 one time, $47.20 on sale (checked December 30, 2026) | The physical NFC Brick device required to use the app |
+| One Brick | $59 one time, $47.20 on sale | The physical NFC Brick device required to use the app |
+| Brick 3-Pack | $177 one time, $141.60 on sale | Three Bricks, for several rooms or several people |
+| Brick Night | $129 one time, $103.20 on sale | A separate device that blocks your apps while you're in your bedroom, at the hours you set |
+
+*Prices read on Brick's site in December 2026 and January 2027. Brick advertises a 30-day money-back guarantee, and its app is rated 4.9 from 65,000 ratings in the US App Store.*
 
 The honest pricing takeaway of this Brick app review: you're not paying a monthly fee, but you can't use the core feature at all without first buying the physical device. Check the current price on Brick's own site before ordering, since it runs sales.
 
@@ -99,7 +103,7 @@ The honest pricing takeaway of this Brick app review: you're not paying a monthl
 - A separate App Store reviewer reports scheduled unblocking sometimes fails to trigger, requiring a phone restart
 - Another reviewer reports the in app screen time timer randomly resets to 00:00:00
 - A session you start by hand has no timer: it ends when you tap the Brick. Only a schedule with an end time stops by itself
-- Website blocking isn't yet supported on Android
+- On Android you can't block a single website. Brick's help page suggests blocking the whole browser. On iPhone, you can block Safari sites from Apple's list
 - No home screen widget on Android, and activation requires opening the app plus a two second hold
 - Analytics are limited to daily usage duration, with no deeper habit tracking
 
@@ -125,7 +129,7 @@ Here's where things play out in practice. The tap ritual works exactly as advert
 
 **Anyone who travels light or loses small objects easily.** The whole system depends on having the Brick with you, or intentionally leaving it somewhere, at the right moment.
 
-**Android users who need website blocking.** That feature isn't supported on Android yet, per review coverage.
+**Android users who need website blocking.** Brick's help page says, "You cannot block specific websites with Brick on Android." You would have to block the whole browser.
 
 **People who want the block to be truly unbreakable.** Strict Mode is a real deterrent, but it's been reported bypassable through iOS's own settings by at least one reviewer, so treat it as a strong nudge, not an unbeatable lock.
 
@@ -137,11 +141,12 @@ Here's where things play out in practice. The tap ritual works exactly as advert
 
 | Feature | Brick | Opal | Unpluq |
 |---------|-------|------|--------|
-| Unlock Mechanism | Physical NFC tap | Screen Time toggle plus Deep Focus mode | Physical NFC tag or keychain |
-| Cost Structure | One time hardware purchase, free app | Free tier plus paid subscription or lifetime option | Hardware purchase plus a required subscription to use the tag |
-| Platforms | iOS, Android | iOS, Mac, Chrome, Android (weaker feature set) | iOS, Android |
-| Reported Bypass | Strict Mode reported bypassable via Screen Time settings, per one reviewer | Deep Focus can still be worked around by deleting the app or changing settings, per an independent review | Not a hard lock, since the tag usually stays on the user, per an independent review |
-| Android Website Blocking | Not yet supported | Weaker feature set with ads on the free tier | Not confirmed |
+| Unlock Mechanism | Physical NFC tap | A pause you wait through, or Hard Mode on the paid plan | Physical NFC tag or keychain |
+| Cost Structure | One time hardware purchase, free app | Free plan, or Pro at $99.99/year | Hardware purchase plus a required subscription to use the tag |
+| Platforms | iOS, Android | iPhone, iPad, Android, Mac | iOS, Android |
+| Reported Bypass | Strict Mode reported bypassable via Screen Time settings, per one reviewer | Hard Mode allows one Emergency Pass a week, for one hour | Not a hard lock, since the tag usually stays on the user, per an independent review |
+
+For a closer look at the first two, read [Brick vs Opal](/resources/brick-vs-opal).
 
 ---
 
@@ -153,6 +158,15 @@ The app is free to download and use with no subscription. You do need to buy the
 **Does Brick cost money?**
 Yes, in the form of the physical hardware, which is a one time purchase. The app itself doesn't charge a subscription fee after that.
 
+**Does Brick require a subscription?**
+No. You buy the device once, and the app has no subscription. That is the main difference from Opal and Unpluq.
+
+**Can one Brick work with several phones?**
+Yes. One Brick can be paired with several phones, so a couple or a family can share it. The 3-Pack makes sense if you want one in each room.
+
+**How do I set up my Brick?**
+Download the app, create a mode, choose the apps to block, and tap your phone on the device. Our [Brick setup guide](/resources/brick-app-blocker-guide) covers each step, schedules, and what to do when it won't unlock.
+
 **Is Brick app worth it?**
 If a physical tap genuinely gets you to put your phone down where a software timer wouldn't, yes. If you're likely to misplace the device, or want a lock that can't be defeated by digging into iOS settings, weigh the reported Strict Mode bypass before buying.
 
@@ -160,13 +174,13 @@ If a physical tap genuinely gets you to put your phone down where a software tim
 Yes. The weaknesses cited in this Brick app review come from named App Store reviewers and independent review sites, not assumptions.
 
 **What's a Brick alternative that doesn't need hardware?**
-FaithLock blocks the same kind of distracting apps using Apple's Screen Time API alone, with no device to buy or carry, and asks you to answer a Bible verse and prayer to unlock instead of tapping an object.
+FaithLock blocks the same kind of distracting apps using Apple's Screen Time API alone, with no device to buy or carry, and asks you to pray or answer a short Bible verse quiz instead of tapping an object. It works on iPhone and iPad.
 
 ---
 
 ## Alternatives to Consider
 
-- **Opal**: if you'd rather keep everything in software, with a free tier plus a paid Deep Focus mode for stricter blocking
+- **Opal**: if you'd rather keep everything in software, with a free plan and a paid Hard Mode for stricter blocking
 - **Unpluq**: if you like the physical tap concept but want a smaller keychain tag instead of a standalone device
 - **FaithLock**: if you want apps blocked through Apple's Screen Time API without buying hardware, and you'd rather the way back in be a Bible verse quiz or a prayer than a tap. FaithLock uses the same Screen Time API foundation many blockers rely on, but instead of a hard lock you try to defeat, it turns the moment you reach for a blocked app into a moment of reflection.
 

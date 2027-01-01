@@ -64,7 +64,7 @@ Accountability / parental chrétien : Covenant Eyes · Bark · Canopy · Truple 
 - name: "Brick"
   owner: "Brick LLC"
   platforms: "iOS, Android (companion app paired with a physical NFC hardware device)"
-  pricingModel: "one-time hardware purchase (physical NFC device); companion app is free with no subscription. getbrick.com FAQ, checked 2026-12-30: $59 ($47.20 on sale), 3-Pack $177 ($141.60 on sale). Needs iOS 18+ or Android 12+ with NFC. The site advertises a 30-day money-back guarantee; US App Store rating 4.9 from 65K ratings (checked 2026-12-31)."
+  pricingModel: "one-time hardware purchase (physical NFC device); companion app is free with no subscription. getbrick.com FAQ, checked 2026-12-30: $59 ($47.20 on sale), 3-Pack $177 ($141.60 on sale), Brick Night $129 ($103.20 on sale). Needs iOS 18+ or Android 12+ with NFC. The site advertises a 30-day money-back guarantee; US App Store rating 4.9 from 65K ratings (checked 2026-12-31)."
   blockingMethod: "NFC-triggered device blocking: the phone must physically tap the Brick hardware to start or end a blocking session; on iOS this is layered on top of system-level restrictions consistent with Screen Time"
   strictness: "Has an optional Strict Mode meant to prevent app deletion or setting changes during a session. At least one App Store reviewer reports Strict Mode can be defeated by disabling the restriction directly in iOS Screen Time settings. Losing the physical Brick is mitigated by five 'Emergency Unbrick' uses; at zero, a request in the app resets them within 1 business day (support.getbrick.com article 7950209, checked 2026-12-30). A session started by hand ends only with a tap, but a schedule with an optional end time ends by itself (article 5966913, checked 2026-12-30)."
   keyFeatures:
@@ -79,7 +79,7 @@ Accountability / parental chrétien : Covenant Eyes · Bark · Canopy · Truple 
     - "App Store reviewer unique_physique_13 reports scheduled unblocking sometimes fails to trigger, requiring a phone restart as a workaround (https://apps.apple.com/us/app/brick-ditch-distractions/id6448794069?see-all=reviews)"
     - "App Store reviewer Busy Cal Fan reports the in-app screen time timer randomly resets to 00:00:00 (https://apps.apple.com/us/app/brick-ditch-distractions/id6448794069?see-all=reviews)"
     - "An independent review notes that Android has no home screen widget, activation requires opening the app plus a two-second hold, and analytics are limited to daily usage duration with no habit tracking (https://www.digitalreviews.net/reviews/mobile/brick-phone-distraction-device-review/)"
-    - "Website blocking is not yet supported on Android according to review coverage (https://cybernews.com/reviews/brick-phone-blocker-review/)"
+    - "Specific websites cannot be blocked on Android, per Brick's own help page, undated (https://support.getbrick.com/en/articles/7950913), read 2027-01-01. On iPhone, Safari sites from Apple's list only (https://getbrick.com/pages/faq)"
   faithlockAngle: "Brick requires buying and carrying a physical hardware device, and Strict Mode is reported bypassable in one tap through iOS Screen Time settings by at least one reviewer. FaithLock blocks apps purely in software via Apple's Screen Time API and requires answering a Bible quiz question to unlock, so there is no device to lose or ship, and regaining access is tied to a values-based challenge rather than a hardware tap."
   verifiedAt: "2026-08-15"
   sources:
@@ -398,7 +398,7 @@ Accountability / parental chrétien : Covenant Eyes · Bark · Canopy · Truple 
 - name: "Pray Screen Time - Bible Focus"
   owner: "Manifest Automation, Inc"
   platforms: "iOS, Android"
-  pricingModel: "free tier includes core app blocking, prayer prompts, and a daily verse; an optional subscription (Pray Screen Time Pro) adds extra content, customization, and ad removal"
+  pricingModel: "free tier includes core app blocking, prayer prompts, and a daily verse; an optional subscription (Pray Screen Time Pro) adds extra content, customization, and ad removal. US App Store copies read 2026-11-03 and 2026-12-02: ten purchases named Pray Screen Pro, $7.99 to $59.99, periods not labelled; 4.9 from about 9,700 ratings; iOS 17+; version 3.9.4 (2025-09-19). Google Play: 4.6, about 2,600 reviews. Reviews of May and December 2025 describe ads to watch before the apps unlock."
   blockingMethod: "iOS: Apple Screen Time API (Family Controls). Android: Accessibility Services. Reported by a third-party review, not independently confirmed by developer documentation."
   strictness: "the iOS version is described as system-level and hard to bypass via the Screen Time API; the Android version is reported as easier to circumvent and has reported bugs including users stuck in demo loops"
   keyFeatures:
@@ -465,7 +465,7 @@ Accountability / parental chrétien : Covenant Eyes · Bark · Canopy · Truple 
 - name: "Covenant Eyes"
   owner: "Covenant Eyes, Inc. (current flagship product marketed as Victory by Covenant Eyes)"
   platforms: "iOS, Android, Windows, macOS"
-  pricingModel: "Subscription only, no permanent free tier (30-day trial with a money-back guarantee); monthly, annual, and one-time lifetime tiers, each covering up to 10 users and unlimited devices per household (verified on covenanteyes.com/pricing)"
+  pricingModel: "Subscription only, no permanent free tier (7-day trial and a 30-day guarantee, read 2027-01-01); monthly, annual, and one-time lifetime tiers, each covering up to 10 users and unlimited devices per household (verified on covenanteyes.com/pricing). Read 2027-01-01: $19/month, $209/year, $950 lifetime; US App Store rating of Victory 4.7 from 1.5K."
   blockingMethod: "Dual mechanism. On Android, Windows, and macOS: regular AI-blurred screenshots analyzed to flag explicit content, then sent in a report to a chosen accountability partner (reporting, not direct blocking). On iOS: a filtering VPN that blocks adult content at the network level, combined with a Safari extension that captures screenshots only within Safari, not in other browsers or apps."
   strictness: "Easily bypassable on iOS: no Screen Time integration, simple app deletion, and screenshots only cover Safari, leaving other browsers and apps unmonitored. An independent tester was able to download a dating app and receive suggestive photos via message without triggering an alert. The tool's real strength comes from the report sent to the trusted partner, not from a strict technical block."
   keyFeatures:
@@ -490,7 +490,7 @@ Accountability / parental chrétien : Covenant Eyes · Bark · Canopy · Truple 
 - name: "Bark"
   owner: "Bark Technologies, Inc."
   platforms: "iOS, Android, Bark Sync hardware accessory (charger/analyzer) for iOS monitoring, Bark Home (Wi-Fi router)"
-  pricingModel: "Subscription only, no permanent free tier; main Bark Premium plan and entry-level Bark Jr plan, monthly or annual billing with a discount, a single subscription covering all children and devices in the household (verified on bark.us/pricing)"
+  pricingModel: "Subscription only, no permanent free tier; main Bark Premium plan and entry-level Bark Jr plan, monthly or annual billing with a discount, a single subscription covering all children and devices in the household (verified on bark.us/pricing). Read 2027-01-01: $14/month or $99/year, 7-day trial; Bark Sync $6/month or $49/year more; Bark Jr no longer on that page, still $5.99/month in the US App Store; rating 4.3 from 36K."
   blockingMethod: "Primarily monitoring: AI that scans messages, social media, web searches, and alerts parents to risky content (bullying, suicidal ideation, explicit content). Also offers screen time management and site/app blocking by category. On iOS, since Apple prevents a third-party app from directly reading messages/photos, Bark sells a physical accessory, the Bark Sync, a charger that scans the device each time it's plugged in."
   strictness: "Detection depends on AI alerts, and the company itself acknowledges false positives. On iOS, monitoring is not continuous but triggered when the Bark Sync is plugged in, leaving windows without coverage. The tool's strength comes from monitoring and parental alerts, not a strict Screen-Time-style block."
   keyFeatures:
@@ -516,7 +516,7 @@ Accountability / parental chrétien : Covenant Eyes · Bark · Canopy · Truple 
 - name: "Canopy"
   owner: "Netspark Inc. (founder and CEO Sean Clifford, per Focus on the Family)"
   platforms: "iOS, Android, Windows, macOS, ChromeOS"
-  pricingModel: "Subscription only, no permanent free tier; Essential/Plus/Premium tiers based on device count, annual billing on the plans observed, one-week free trial then a 30-day money-back guarantee (verified on canopy.us/pricing)"
+  pricingModel: "Subscription only, no permanent free tier; Essential/Plus/Premium tiers based on device count, annual billing on the plans observed, one-week free trial then a 30-day money-back guarantee (verified on canopy.us/pricing). Read 2027-01-01, billed yearly: $8.33/month for 1 device, $9.99 up to 3, $12.50 up to 10; 7-day trial; US App Store rating 3.9 from 1.9K. It also has internet downtime and location alerts."
   blockingMethod: "iOS-level VPN/Network Extension (VPN profile visible under Settings > VPN & Device Management), combined with AI that scans traffic in real time to blur specific images rather than block an entire site. Also includes standard category-based blocking and blocking of third-party VPNs to prevent bypass."
   strictness: "Closer to a genuine technical block than the other apps on this list, thanks to the VPN and its blocking of competing VPNs. But users report both overblocking (harmless content blocked) and loopholes found after a few weeks to access content via image search. The VPN connection also significantly slows the device according to several reviews."
   keyFeatures:
