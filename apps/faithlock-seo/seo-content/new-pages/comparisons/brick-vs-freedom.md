@@ -19,7 +19,7 @@ If you searched "freedom vs brick" instead, this is the same page. The two names
 
 ## Brick in 30 Seconds
 
-Brick, from Brick LLC, pairs a battery-free magnetic NFC device with a companion app for iOS and Android. Your phone must physically tap the Brick to start or end a blocking session, layered on iOS with system-level restrictions consistent with Screen Time. You build custom modes (Deep Work, Family Time, Sleep, Study, Social Time), one Brick can pair with several phones and vice versa, and an optional Strict Mode aims to prevent app deletion or setting changes during a session. The hardware is a one-time purchase and the companion app is free with no subscription; the exact hardware price is not independently verified with a dated source here. Losing the device is mitigated by five "Emergency Unbrick" uses per account, after which unlocking requires an email request typically processed within about 48 hours.
+Brick, from Brick LLC, pairs a battery-free magnetic NFC device with a companion app for iOS and Android. Your phone must physically tap the Brick to start or end a blocking session, layered on iOS with system-level restrictions consistent with Screen Time. You build custom modes (Deep Work, Family Time, Sleep, Study, Social Time), one Brick can pair with several phones and vice versa, and an optional Strict Mode aims to prevent app deletion or setting changes during a session. The hardware is a one-time purchase and the companion app is free with no subscription; Brick's site lists it at $59, or $47.20 on sale (checked December 30, 2026). If you lose the device, you have five "Emergency Unbrick" uses. Once you reach zero, you can request more in the app, and Brick says they reset within one business day.
 
 ## Freedom in 30 Seconds
 
@@ -29,12 +29,12 @@ Freedom, from Eighty Percent Solutions Corporation, syncs one block list across 
 
 | | Brick | Freedom |
 |---|---|---|
-| Price | One-time hardware purchase, amount not independently verified; free app, no subscription | Free plan $0; Premium $8.99/month, $3.33/month annual billed upfront, $99.50 lifetime, per freedom.to/pricing checked 2026-08-15 |
+| Price | $59 one time, $47.20 on sale (checked December 30, 2026); free app, no subscription | Free plan $0; Premium $8.99/month, $3.33/month annual billed upfront, $99.50 lifetime, per freedom.to/pricing checked 2026-08-15 |
 | Platforms | iOS, Android (companion app to the NFC device) | iOS, Android, macOS, Windows, browser extensions |
 | Mechanic | Physical NFC tap to start and end a session | Screen Time API plus local VPN on iOS; local agent and extensions on desktop |
-| Session control | Ends only when you tap the Brick again; an independent review notes the scheduler cannot auto-end after a fixed duration | Scheduled and recurring sessions, synced across devices |
+| Session control | A session you start by hand ends when you tap the Brick; a schedule with an end time ends by itself | Scheduled and recurring sessions, synced across devices |
 | Bypassability | An App Store reviewer reports Strict Mode is defeatable in one tap through iOS Screen Time settings | Freedom's own docs say Locked Mode does not stop disabling its Screen Time permission on iOS unless a separate passcode is set |
-| Recovery if it goes wrong | Five Emergency Unbrick uses, then a support request processed within about 48 hours | One early exit from Locked Mode every 7 days |
+| Recovery if it goes wrong | Five Emergency Unbrick uses, then a request in the app that resets them within one business day | One early exit from Locked Mode every 7 days |
 
 ## Key Differences
 
@@ -64,7 +64,7 @@ The difference is what remains once that route is closed. Set a Screen Time pass
 
 Brick asks for money once. Buy the hardware, and the companion app carries no subscription fee. Freedom is a subscription product with a lifetime escape hatch: $8.99 per month, $3.33 per month on annual billing paid upfront, or $99.50 once, all verified on freedom.to/pricing on 2026-08-15.
 
-Two caveats keep this from being a clean win. Brick's actual hardware price is not independently verified with a dated source here, so check the manufacturer's site before assuming it is cheaper over five years. And Freedom's Trustpilot reviews report refund difficulties and billing described as not transparent, which is a real cost if the trial converts on you.
+Two caveats keep this from being a clean win. Brick's price moves with its sales, so check the manufacturer's site before you order. And Freedom's Trustpilot reviews report refund difficulties and billing described as not transparent, which is a real cost if the trial converts on you.
 
 **Winner: Brick** on structure, since a one-time purchase with no recurring fee removes an entire category of problem. Freedom's lifetime option is the closest equivalent if you prefer software.
 
@@ -82,7 +82,7 @@ Freedom has its own. App Store reviews report a limited block accidentally block
 
 **You have uninstalled every software blocker you ever tried**: Brick, because uninstalling the app does not conjure the object back into your hand.
 
-**You want blocks that start and stop on a schedule without you touching anything**: Freedom. Brick's scheduler cannot auto-end a session after a fixed duration, per an independent review.
+**You want blocks that start and stop on a schedule without you touching anything**: either one. Brick's schedules can start and end by themselves on your phone. Freedom does the same and syncs the block to your computer too.
 
 **You hate subscriptions**: Brick, or Freedom's $99.50 lifetime option if you prefer software.
 
@@ -100,7 +100,7 @@ It is not recommended. Jomo's public troubleshooting documentation names conflic
 Not equivalently. Freedom's local VPN profile filters websites across every browser on iOS. Review coverage of Brick notes website blocking is not yet supported on Android, and Brick's overall design is oriented around app blocking rather than cross-browser web filtering.
 
 **Which is cheaper over time, Brick or Freedom?**
-Brick is a one-time hardware purchase with a free app and no subscription, which is structurally cheaper than a monthly plan. The exact hardware price is not independently verified here, so compare it against Freedom's $99.50 lifetime option rather than against the monthly rate.
+Brick is a one-time hardware purchase with a free app and no subscription, which is structurally cheaper than a monthly plan. At $59, or $47.20 on sale (checked December 30, 2026), it also costs less than Freedom's $99.50 lifetime option.
 
 **Is there an option with no hardware and no subscription lock-in?**
 [FaithLock](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209) blocks apps through Apple's Family Controls (Screen Time) API with nothing to buy or carry, and the way back into a blocked app is a Bible verse quiz or a prayer, whichever you choose. It is iOS only, so it does nothing for a laptop, and it is a self-accountability tool rather than a parental control. If you are weighing Brick and Freedom because neither a physical tap nor a synced schedule quite addresses why you pick the phone up, it is a different angle worth considering. See also the [Brick app blocker guide](/resources/brick-app-blocker-guide), the [Freedom app blocker guide](/resources/freedom-app-blocker-guide), and [Brick vs Opal](/resources/brick-vs-opal).

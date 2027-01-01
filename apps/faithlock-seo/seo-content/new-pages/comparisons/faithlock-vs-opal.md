@@ -16,7 +16,7 @@ FaithLock blocks distracting apps and asks for a moment of Scripture or prayer t
 
 ## Opal in 30 Seconds
 
-Opal is one of the most popular screen time management apps available, known for its deep analytics and AI-powered insights. It tracks your phone usage in granular detail — which apps, how often, at what times — and uses that data to help you set meaningful limits. The blocking is strong: Opal's "Deep Focus" sessions are notably difficult to bypass. The app also offers "Gem" sessions for social accountability and team-based screen time challenges. iOS-only, freemium with premium at roughly $9.99/month or $59.99/year.
+Opal is one of the most popular screen time management apps available, known for its deep analytics and AI-powered insights. It tracks your phone usage in granular detail — which apps, how often, at what times — and uses that data to help you set meaningful limits. The blocking is strong: Opal's "Deep Focus" sessions are notably difficult to bypass. The app also offers "Gem" sessions for social accountability and team-based screen time challenges. Opal's site lists iPhone, Mac, and Android versions. It is free to download, and the US App Store lists its plans at $19.99/month or $99.99/year (checked December 2026).
 
 ## Feature Comparison
 
@@ -30,8 +30,8 @@ Opal is one of the most popular screen time management apps available, known for
 | Social features | Covenant community (coming) | Gem sessions, team challenges |
 | Faith component | Core — Bible, prayer, covenant | None |
 | Free to download | Yes, with in-app purchases | Yes (limited free features) |
-| Platforms | iOS only | iOS only |
-| Pricing | $6.99/week or $39.99/year | ~$9.99/month or $59.99/year |
+| Platforms | iPhone and iPad | iPhone, Mac, Android |
+| Pricing | $6.99/week or $39.99/year | $19.99/month or $99.99/year |
 
 ## Key Differences
 
@@ -45,16 +45,18 @@ Opal's analytics are in a different league. AI-driven insights about your usage 
 Both use Apple's Family Controls API, but Opal's "Deep Focus" mode is specifically designed to resist bypass attempts. It's one of the hardest app blockers to circumvent on iOS. FaithLock's blocking is strong but offers the Bible verse quiz or a prayer as the intentional exit path. The question is whether you want maximum restriction or purposeful friction.
 
 ### Cost
-FaithLock's annual plan is $39.99, about a third less than Opal's ($59.99/year). The weekly option at $6.99 is expensive long-term but works for short commitments. Opal's pricing reflects its more sophisticated analytics platform.
+FaithLock's yearly plan is $39.99. Opal's is $99.99, so FaithLock costs $60 less over a year. FaithLock's weekly option at $6.99 is expensive long-term but works for short commitments. Opal's price covers deeper analytics and versions for Mac and Android.
 
 ## Pricing
 
 | | FaithLock | Opal |
 |--|----------|------|
 | Free to download | Yes, with in-app purchases | Yes — limited free features |
-| Monthly | N/A | ~$9.99/month |
-| Annual | $39.99/year | $59.99/year |
-| Weekly | $6.99/week | N/A |
+| Weekly | $6.99 | From $4.99 |
+| Monthly | N/A | $19.99/month |
+| Yearly | $39.99/year | $99.99/year |
+
+*Prices from the US App Store listings, checked December 2026.*
 
 ## Which Should You Choose?
 
@@ -64,7 +66,7 @@ FaithLock's annual plan is $39.99, about a third less than Opal's ($59.99/year).
 
 **You want the hardest-to-bypass blocking**: Opal's Deep Focus is harder to bypass. FaithLock's blocking is strong but includes an intentional unlock path through a quiz or a prayer.
 
-**You're on a budget**: FaithLock at $39.99/year costs about a third less than Opal's annual plan.
+**You're on a budget**: FaithLock at $39.99/year costs $60 less than Opal's $99.99 yearly plan. If you want to pay nothing at all, [ScreenZen](/resources/screenzen-review) is free with optional tips.
 
 **You want social accountability**: Opal's team challenges and Gem sessions offer peer-based motivation. FaithLock's community features are still developing.
 
@@ -76,7 +78,7 @@ FaithLock's annual plan is $39.99, about a third less than Opal's ($59.99/year).
 Not practically. Both use Apple's Screen Time API, and running two blockers simultaneously creates conflicts. Choose one based on whether the spiritual dimension or the analytics matter more to you.
 
 **Is Opal worth the higher price?**
-If you use the analytics, yes. Opal's AI insights genuinely help some users identify and change patterns they didn't realize they had. If you just want apps blocked, there are cheaper options.
+It can be, if you use the analytics every week. At $99.99 a year, Opal costs more than twice as much as FaithLock's yearly plan. If you just want apps blocked, there are cheaper options.
 
 **Does FaithLock's quiz actually prevent mindless tapping?**
 The quiz asks you to read a verse, reflect on it, and fill in the missing word before the app opens, so it takes more than one tap. If you'd rather pray, FaithLock also lets you unlock with an audio or written prayer.
@@ -88,4 +90,4 @@ Opal has a larger team and more established support channels. FaithLock is a new
 One Sec uses a "take a breath" pause before opening apps, which adds a mindfulness dimension to blocking. But nothing secular replicates the Scripture engagement that FaithLock provides.
 
 ---
-*Sources: [FaithLock on App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209), Opal on App Store*
+*Sources: [FaithLock on App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209), Opal on the App Store (checked December 2026), Opal's official site*

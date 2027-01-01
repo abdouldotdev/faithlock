@@ -1,0 +1,74 @@
+import assert from 'node:assert/strict'
+import fs from 'node:fs'
+import path from 'node:path'
+import test from 'node:test'
+import { fileURLToPath } from 'node:url'
+
+const contentRoot = fileURLToPath(new URL('../seo-content/new-pages/', import.meta.url))
+const slugsRewritten = [
+  'brick-app-blocker-guide',
+  'best-bible-verse-lock-screen-apps',
+  'best-christian-app-blocker',
+  'bible-verses-about-eternal-life',
+  'bible-verses-about-hearing-gods-voice',
+  'bible-verses-about-gods-promises',
+  'truple-review',
+]
+
+function pages(directory = contentRoot) {
+  return fs.readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
+    const absolute = path.join(directory, entry.name)
+    if (entry.isDirectory()) return pages(absolute)
+    return entry.name.endsWith('.md') ? [absolute] : []
+  })
+}
+
+const published = pages().map((file) => ({
+  slug: path.basename(file, '.md'),
+  text: fs.readFileSync(file, 'utf8'),
+}))
+
+// Opal's US App Store listing, read 2026-12-28: $99.99/year and $19.99/month.
+test('no page gives a former Opal price', () => {
+  for (const { slug, text } of published) {
+    for (const line of text.split('\n')) {
+      if (!line.includes('Opal')) continue
+      assert.doesNotMatch(line, /\$59\.99\s*(?:\/|per |a )(?:year|yr)|\$9\.99\s*(?:\/|per |a )mo/i, `former Opal price in ${slug}`)
+    }
+  }
+})
+
+// ScreenZen's privacy policy (last updated 2026-12-28) contradicts the single
+// 2024 Trustpilot review these pages used to repeat.
+test('no page repeats the screen recording allegation against ScreenZen', () => {
+  for (const { slug, text } of published) {
+    assert.doesNotMatch(text, /sends? (?:all )?screen recordings|screen recordings and third-party app activity/i, slug)
+  }
+})
+
+// support.getbrick.com articles 5966913 and 7950209, checked 2026-12-30.
+test('no page denies that a Brick schedule can end by itself', () => {
+  for (const { slug, text } of published) {
+    assert.doesNotMatch(text, /(?:cannot|can't) auto[- ]end/i, slug)
+    for (const line of text.split('\n')) {
+      if (/Emergency Unbrick/.test(line)) assert.doesNotMatch(line, /48 hours/, slug)
+    }
+  }
+})
+
+test('rewritten pages show no internal note to readers', () => {
+  for (const slug of slugsRewritten) {
+    const page = published.find((candidate) => candidate.slug === slug)
+    assert.ok(page, `${slug} is missing`)
+    assert.doesNotMatch(page.text, /ROI NON|cta_id|data-cta-id|AppsFlyer|PostHog|not independently verified/i, slug)
+  }
+})
+
+test('in-page links on rewritten pages point to an existing anchor', () => {
+  for (const slug of slugsRewritten) {
+    const { text } = published.find((candidate) => candidate.slug === slug)
+    for (const [, anchor] of text.matchAll(/\]\(#([a-z0-9-]+)\)/g)) {
+      assert.ok(text.includes(`id="${anchor}"`), `#${anchor} missing in ${slug}`)
+    }
+  }
+})

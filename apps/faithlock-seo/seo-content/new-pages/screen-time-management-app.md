@@ -137,9 +137,9 @@ Around that sit scheduled lock times for morning devotion, work hours, and bedti
 
 **Best for**: Managing screen time without paying anything
 
-Free with optional donations. ScreenZen puts a customizable, escalating delay in front of an app or website, caps session length to interrupt endless scrolling, sets per-app daily limits schedulable by day and time, and shows reflective prompts before access. It tracks activity and streaks.
+Free with optional tips. ScreenZen puts a customizable, escalating delay in front of an app or website, caps session length to interrupt endless scrolling, sets per-app daily limits schedulable by day and time, and shows reflective prompts before access. It tracks activity and streaks.
 
-**Where it falls short**: A Trustpilot reviewer states ScreenZen sends screen recordings and third-party app activity to its servers without this being mentioned in the privacy policy, and reports receiving no response from support. Another reports that forgetting the app passcode after enabling uninstall prevention locks you out of your own settings until a paid unlock request is processed. An independent review site lists "can be bypassed" as a weak point and notes the delay mechanic loses force once tapping through becomes habitual.
+**Where it falls short**: A Trustpilot reviewer reports that forgetting the app passcode after enabling uninstall prevention locks you out of your own settings until a paid unlock request is processed. An independent review site lists "can be bypassed" as a weak point and notes the delay mechanic loses force once tapping through becomes habitual.
 
 | Detail | Info |
 |---|---|
@@ -231,7 +231,7 @@ Apple's built-in Screen Time is free and is the foundation most paid apps use. S
 Yes. Opal's help center, Freedom's support documentation, and AppBlock's developer in an App Store reply all confirm that a user can disable or weaken their app through Settings, Screen Time. The standard fix is having someone else set your Screen Time passcode.
 
 **Do screen time apps track what I do on my phone?**
-It varies, and it is worth checking. Jomo states it keeps analytics on device and does not sell usage data. A Trustpilot reviewer alleges ScreenZen sends screen recordings and third-party app activity to its servers without this appearing in the privacy policy, and reports getting no answer from support. Read the privacy policy before granting Screen Time access.
+It varies, and it is worth checking. Jomo states it keeps analytics on device and does not sell usage data. ScreenZen's policy, last updated December 28, 2026, says it collects usage analytics and does not sell personal information. Read the privacy policy before granting Screen Time access.
 
 **Which screen time management app is best for families?**
 None of the self-accountability tools above, honestly. Clearspace and Jomo sell family plans, but they manage subscriptions rather than supervision. For monitoring a child's device, look at dedicated parental tools instead. See our guide to the [best Christian parental control apps](/resources/best-christian-parental-control-apps).

@@ -16,7 +16,7 @@ FaithLock blocks distracting apps and asks for a moment of Scripture or prayer t
 
 ## Brick in 30 Seconds
 
-Brick takes a radically different approach: it pairs a physical NFC token with an app to create the hardest blocking experience on the market. You set your blocked apps, and the only way to unlock them is to physically tap your Brick token — which you're supposed to leave at home, in your car, or somewhere inconvenient. No amount of tapping, resetting, or willpower bargaining can bypass it without the physical device. The starter kit costs $49.99 with the NFC device, iOS-only, with an optional subscription for premium features.
+Brick takes a radically different approach: it pairs a physical NFC token with an app so that ending a block takes a physical act. You choose your blocked apps, tap the Brick to lock them, and tap it again to get them back. The idea is to leave the Brick at home, in your car, or somewhere inconvenient. For emergencies, the app includes five unlocks that work without the device. Brick's site lists it at $59, or $47.20 on sale (checked December 30, 2026). The app is free, with no subscription, and runs on iPhone (iOS 18 or later) and Android (12 or later).
 
 ## Feature Comparison
 
@@ -29,9 +29,9 @@ Brick takes a radically different approach: it pairs a physical NFC token with a
 | Physical device | No | Yes — NFC token required |
 | Scheduling | Yes — lock times | Yes — session scheduling |
 | Analytics | Streak tracking | Usage tracking |
-| Platforms | iOS only | iOS only |
-| Upfront cost | Free to download | $49.99 (device + app) |
-| Ongoing cost | $6.99/week or $39.99/year | Optional subscription |
+| Platforms | iPhone and iPad | iPhone and Android |
+| Upfront cost | Free to download | $59, or $47.20 on sale |
+| Ongoing cost | $6.99/week or $39.99/year | None |
 
 ## Key Differences
 
@@ -42,18 +42,21 @@ FaithLock keeps everything in software — block apps, answer a verse quiz or pr
 FaithLock fills blocked moments with Scripture — you're engaging with God's Word. Brick fills them with nothing. You can't open the app, period. No prayer, no verse, no breathing exercise. Just a wall. FaithLock transforms the restriction into spiritual practice. Brick just restricts.
 
 ### Bypass Difficulty
-Brick is virtually impossible to bypass without the physical token. You can't delete the app, reset settings, or will yourself past it. FaithLock asks for a verse quiz or a prayer, which you can technically complete even when you don't feel like it (though you will spend a moment in Scripture or prayer in the process). For someone who has bypassed every software blocker, Brick is the answer.
+Brick is hard to get past without the device, though not impossible. Strict Mode stops you from deleting the app during a session, the app includes five emergency unlocks, and at least one App Store reviewer reports getting around Strict Mode in the iPhone's Screen Time settings. FaithLock asks for a verse quiz or a prayer, which you can technically complete even when you don't feel like it (though you will spend a moment in Scripture or prayer in the process). For someone who has bypassed every software blocker, Brick is the answer.
 
 ### Cost Structure
-Brick's $49.99 upfront for the physical device is a higher entry point than any app-only solution. FaithLock is free to download, with Premium at $6.99/week or $39.99/year. However, Brick's upfront cost may actually increase commitment — you've invested money in a physical device, so you're more likely to use it.
+Brick costs $59 once, or $47.20 on sale, and nothing after that. FaithLock is free to download, with Premium at $6.99/week or $39.99/year. If you plan to use a blocker for two years or more, Brick is the cheaper of the two.
 
 ## Pricing
 
 | | FaithLock | Brick |
 |--|----------|-------|
-| Upfront | Free to download | $49.99 (device + app) |
-| Annual | $39.99/year | Optional subscription |
-| Total Year 1 | $39.99 (annual plan) | $49.99+ |
+| Upfront | Free to download | $59, or $47.20 on sale |
+| Yearly | $39.99/year | None |
+| Total after 1 year | $39.99 | $59 |
+| Total after 2 years | $79.98 | $59 |
+
+*Brick's price is from its official site, checked December 30, 2026.*
 
 ## Which Should You Choose?
 
@@ -65,14 +68,14 @@ Brick's $49.99 upfront for the physical device is a higher entry point than any 
 
 **You need the absolute strictest blocking available**: Brick. Nothing on the consumer market is harder to bypass.
 
-**Budget is a concern**: FaithLock's annual plan is $39.99, against $49.99 upfront for Brick's hardware. FaithLock renews every year, so compare the total over the time you expect to use it.
+**Budget is a concern**: Brick costs less over time. It is $59 once, while FaithLock's yearly plan is $39.99 and renews each year.
 
 **You want to block without carrying extra hardware**: FaithLock. It's entirely app-based.
 
 ## Frequently Asked Questions
 
 **What happens if I lose my Brick token?**
-Brick offers replacement tokens and has emergency unlock procedures. But this is worth considering before buying — losing the token with apps locked creates real inconvenience.
+You can use one of the five Emergency Unbricks in the app's settings. Any other Brick works with your phone too. Once you have used all five, you can request more in the app, and Brick says they reset within one business day.
 
 **Can I use Brick and FaithLock together?**
 Not practically. Both use Apple's screen time APIs, and running two blockers simultaneously creates conflicts. Choose one approach.

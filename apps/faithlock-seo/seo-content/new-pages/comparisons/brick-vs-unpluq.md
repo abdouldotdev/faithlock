@@ -18,7 +18,7 @@ If you searched "unpluq vs brick" instead, you're in the right place. Both names
 
 ## Brick in 30 Seconds
 
-Brick, from Brick LLC, pairs a physical NFC device with an iOS and Android companion app. The phone must physically tap the Brick hardware to start or end a blocking session, layered on iOS with system-level restrictions consistent with Screen Time. It's a one-time hardware purchase; the exact device price isn't independently verified with a dated source as of this writing. The companion app itself is free with no subscription. An optional Strict Mode aims to prevent app deletion or setting changes during a session, and losing the physical Brick is mitigated by five "Emergency Unbrick" uses per account, after which unlocking requires an email request typically processed within about 48 hours.
+Brick, from Brick LLC, pairs a physical NFC device with an iOS and Android companion app. The phone must physically tap the Brick hardware to start or end a blocking session, layered on iOS with system-level restrictions consistent with Screen Time. It's a one-time hardware purchase, listed at $59, or $47.20 on sale (checked December 30, 2026). The companion app itself is free with no subscription. An optional Strict Mode aims to prevent app deletion or setting changes during a session, and losing the physical Brick is mitigated by five "Emergency Unbrick" uses. Once you reach zero, you can request more in the app, and Brick says they reset within one business day.
 
 ## Unpluq in 30 Seconds
 
@@ -28,7 +28,7 @@ Unpluq, based in Delft, Netherlands, pairs a physical NFC tag or keychain access
 
 | | Brick | Unpluq |
 |---|---|---|
-| Price | One-time hardware purchase, price not independently verified; free companion app | Freemium app; Tag sold separately, one-time purchase, requires a Premium subscription to function |
+| Price | $59 one time, $47.20 on sale (checked December 30, 2026); free companion app | Freemium app; Tag sold separately, one-time purchase, requires a Premium subscription to function |
 | Platforms | iOS, Android (companion app) | iOS, Android |
 | Mechanic | NFC device typically kept at a distance to start/end a session | NFC tag/keychain usually carried on your person, plus alternate barrier types |
 | Bypassability | Strict Mode reported bypassable via iOS Screen Time settings by at least one reviewer | Independent review calls it "not a hard lock" since the tag travels with the user |
@@ -53,7 +53,7 @@ Unpluq offers more ways to unlock than a single NFC tap: tap pattern, shake, scr
 
 ## Honest Concessions
 
-Brick has its own documented friction: reviewers report scheduled unblocking sometimes failing to trigger and requiring a phone restart, the in-app screen time timer randomly resetting to zero, and an independent review noting the scheduler can't auto-end a session after a fixed duration, with no home screen widget on Android and website blocking not yet supported there either.
+Brick has its own documented friction: reviewers report scheduled unblocking sometimes failing to trigger and requiring a phone restart, and the in-app screen time timer randomly resetting to zero. Review coverage also notes no home screen widget on Android and no website blocking there.
 
 Unpluq's own reviewers note the physical Tag stops working entirely without an active Premium subscription, and the app has no manual "lock now" button, relying on scheduling as a workaround instead.
 
@@ -83,7 +83,7 @@ Yes. Unpluq's Premium subscription is required for the physical Tag to function,
 Both have Android apps. Unpluq's independent review specifically notes it performs more reliably on Android than on iOS, due to fewer platform restrictions on third-party interception.
 
 **What happens if I lose the Brick device or the Unpluq tag?**
-Brick offers five "Emergency Unbrick" uses per account, after which unlocking requires an email request typically processed within about 48 hours. Sourcing on Unpluq's specific lost-tag recovery process wasn't independently verifiable at the time of writing.
+Brick gives you five "Emergency Unbrick" uses. Once you reach zero, you can request more in the app, and Brick says they reset within one business day. We could not confirm how Unpluq handles a lost tag, so ask its support before you buy.
 
 **Is there an option that doesn't require buying hardware at all?**
 [FaithLock](/) blocks apps purely in software through Apple's Screen Time API, so there's no physical device to buy, carry, or lose. Instead of tapping an NFC token, unlocking takes a Bible verse quiz or a prayer, tying the friction to Scripture engagement rather than a hardware tap. See the [Brick vs Opal comparison](/resources/brick-vs-opal) and the [FaithLock vs Brick comparison](/resources/faithlock-vs-brick) for how the software and hardware approaches stack up directly.

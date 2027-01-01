@@ -2,113 +2,138 @@
 slug: bible-verses-about-gods-promises
 title: Bible Verses About God's Promises
 category: Scripture
-meta_title: "10 Bible Verses About God's Promises (+ How to Apply Them)"
-meta_description: "Powerful Scripture about God's promises with practical ways to apply each verse to your daily life and walk with God."
+meta_title: "15 Bible Verses About God's Promises (He Keeps Them)"
+meta_description: "Bible verses that show God keeps his promises, from Joshua 21:45 to Hebrews 10:23, plus promises for fear, tiredness, and need, and how to pray them."
 ---
 
-## Key Takeaways
-- God has never broken a promise — not one, in all of history
-- Every promise in the Bible is backed by God's character, which cannot lie
-- Promises aren't automatic — many require faith, obedience, or patience to experience
-- When your phone feeds you bad news, God's promises feed you unbreakable truth
+## Does God Keep His Promises?
 
-## What the Bible Says About God's Promises
+Yes. The Bible says so again and again. Joshua 21:45 looks back over Israel's history and says, "Not one of all the LORD's good promises to Israel failed; every one was fulfilled." Hebrews 10:23 gives the reason we can trust him now: "he who promised is faithful."
 
-### 2 Corinthians 1:20 (NIV)
-> For no matter how many promises God has made, they are 'Yes' in Christ.
+Below are 15 verses about God's promises. The first group shows that he keeps them. The next group gives you [promises to hold on to](#promises-for-today) when you are afraid, tired, or in need.
 
-**Why this matters:** Paul makes a sweeping claim: every single promise God has ever made is confirmed in Christ. "Yes" means affirmed, guaranteed, delivered. Not "maybe." Not "we'll see." Yes. The number doesn't matter — every one is "yes." Jesus is the guarantee.
+## God Keeps His Promises: Bible Verses to Remember
 
-**How to apply it:** Claim one specific promise of God today. Look up a promise that addresses your situation — provision, protection, peace, guidance. Then say: "This promise is 'yes' in Christ." Promises unclaimed are like checks uncashed.
+### Joshua 21:45 (NIV)
+> Not one of all the LORD's good promises to Israel failed; every one was fulfilled.
+
+**What it means:** Israel had waited for this land for centuries, through slavery and forty years in the wilderness. Now they are home. Joshua looks back and finds that nothing God promised is missing.
+
+**How to apply it:** Look back at your own life. Write down two times when God was faithful to you, even if you saw it only later.
 
 ### Numbers 23:19 (NIV)
 > God is not human, that he should lie, not a human being, that he should change his mind. Does he speak and then not act? Does he promise and not fulfill?
 
-**Why this matters:** Balaam asks four rhetorical questions, and every answer is "no." God doesn't lie. He doesn't change His mind. He doesn't speak without acting. He doesn't promise without fulfilling. You doubt God's promises because humans break theirs. But God isn't human. He is constitutionally incapable of breaking a promise.
+**What it means:** These words come from Balaam, a prophet hired to curse Israel. He could only bless them, because God had already decided to. People break their word. God does not.
 
-**How to apply it:** When you doubt a promise of God, ask: "Am I projecting human unreliability onto God?" People break promises. God doesn't. If He said it, it's settled.
+**How to apply it:** If someone's broken promise makes it hard for you to trust God, tell him so. He is not that person.
 
 ### Hebrews 10:23 (NIV)
 > Let us hold unswervingly to the hope we profess, for he who promised is faithful.
 
-**Why this matters:** "Unswervingly" — without deviation or wavering. Your confidence should be steady, not fluctuating with circumstances. The basis isn't your strength of faith — it's God's faithfulness. "He who promised is faithful." Your grip might weaken. His reliability doesn't. The promise holds because the Promiser holds.
+**What it means:** The readers of this letter were tired and under pressure. The writer does not tell them to be stronger. He points them to the One who made the promise.
 
-**How to apply it:** Write down one promise you're tempted to give up on. Below it write: "He who promised is faithful." Tape it to your mirror. Read it every morning. Holding unswerving doesn't mean you never doubt. It means you keep holding even when doubt shows up.
-
-### 2 Peter 1:4 (NIV)
-> Through these he has given us his very great and precious promises, so that through them you may participate in the divine nature.
-
-**Why this matters:** Peter calls God's promises "very great and precious" and reveals their purpose: "participate in the divine nature." God's promises aren't just safety nets. They're transformation tools. When you believe and act on them, you begin to reflect His character. Promises change who you are, not just what you get.
-
-**How to apply it:** Pick one promise and ask: "How is this transforming me, not just helping me?" God's promise of provision develops trust. His promise of presence develops awareness. See promises as character-builders, not just safety blankets.
-
-### Joshua 21:45 (NIV)
-> Not one of all the Lord's good promises to Israel failed; every one was fulfilled.
-
-**Why this matters:** Joshua's testimony after decades of watching God work: zero broken promises. Not one failed. In a lifetime of battles, wilderness, doubt, and waiting — every single promise came true. God's fulfillment rate is 100%.
-
-**How to apply it:** Read this on days when you're waiting for a promise to be fulfilled. God's track record hasn't changed since Joshua's time. Your promise is in good hands.
-
-### Psalm 145:13 (NIV)
-> The Lord is trustworthy in all he promises and faithful in all he does.
-
-**Why this matters:** David says "all" twice — all promises, all actions. There's no category where God isn't trustworthy. This eliminates selective trust — believing God in some areas but doubting Him in others. All means all.
-
-**How to apply it:** Identify the one area where you trust God least. Pray: "God, you're trustworthy in ALL your promises, including this one." Apply "all" to your weakest area of trust.
-
-## Standing on God's Promises
-
-### Isaiah 40:8 (NIV)
-> The grass withers and the flowers fall, but the word of our God endures forever.
-
-**Why this matters:** Isaiah contrasts temporary things (grass, flowers) with eternal things (God's Word). Everything around you fades — health, beauty, wealth. But God's Word endures forever. His promises don't have expiration dates.
-
-**How to apply it:** When circumstances make a promise feel irrelevant, remember: circumstances are the grass. They wither. God's Word is eternal. Stand on the promise, not on the circumstance.
+**How to apply it:** Put this verse where you will see it when you feel like giving up.
 
 ### Deuteronomy 7:9 (NIV)
-> Know therefore that the Lord your God is God; he is the faithful God, keeping his covenant of love to a thousand generations.
+> Know therefore that the LORD your God is God; he is the faithful God, keeping his covenant of love to a thousand generations of those who love him and keep his commandments.
 
-**Why this matters:** Moses extends God's faithfulness across "a thousand generations" — roughly 25,000 years. God's promises aren't just for you. They extend to your children, grandchildren, and descendants you'll never meet. When you trust God's promises, you're depositing faithfulness into a family legacy.
+**What it means:** God's faithfulness is older than you, and it will outlast you. "A thousand generations" is a way of saying that it does not run out.
 
-**How to apply it:** Pray God's promises over your children or future children this week. Your faith today impacts generations you'll never see.
+**How to apply it:** Pray this verse over your children, or over a younger person in your church.
+
+### 2 Corinthians 1:20 (NIV)
+> For no matter how many promises God has made, they are "Yes" in Christ.
+
+**What it means:** Every promise of God leads to Jesus. In him, God has already shown that he means what he says.
+
+**How to apply it:** When you pray about a promise, thank God for Jesus first. He is the proof that God gives.
+
+### Psalm 145:13 (NIV)
+> The LORD is trustworthy in all he promises and faithful in all he does.
+
+**What it means:** David says "all" twice. God's words and his actions match.
+
+**How to apply it:** Name the one area of your life where it is hardest to trust him, and pray this verse about it.
+
+<h2 id="promises-for-today">Promises of God for Today</h2>
+
+These verses are from the Berean Standard Bible (BSB).
+
+**When you are afraid**
+
+- **Isaiah 41:10:** "Do not fear, for I am with you; do not be afraid, for I am your God. I will strengthen you; I will surely help you; I will uphold you with My right hand of righteousness."
+
+**When you are worn out**
+
+- **Matthew 11:28:** "Come to Me, all you who are weary and burdened, and I will give you rest."
+
+**When you have a need**
+
+- **Philippians 4:19:** "And my God will supply all your needs according to His glorious riches in Christ Jesus."
+
+**When you feel alone**
+
+- **Hebrews 13:5:** "Never will I leave you, never will I forsake you."
+
+**When you have sinned**
+
+- **1 John 1:9:** "If we confess our sins, He is faithful and just to forgive us our sins and to cleanse us from all unrighteousness."
+
+## When a Promise Takes Time
 
 ### Romans 4:20-21 (NIV)
 > Yet he did not waver through unbelief regarding the promise of God, but was strengthened in his faith and gave glory to God, being fully persuaded that God had power to do what he had promised.
 
-**Why this matters:** Paul describes Abraham: "fully persuaded." Not mostly. Not cautiously optimistic. Abraham was 100 with a 90-year-old wife — and believed God would give them a son. His faith wasn't based on probability. It was based on God's power. When God makes a promise, the only question is whether He's powerful enough. The answer is always yes.
+**What it means:** Paul is writing about Abraham, who waited 25 years for the son God had promised him. Abraham also laughed, doubted, and made mistakes along the way. His story is about God's power more than his own.
 
-**How to apply it:** Be "fully persuaded" about one promise today. Write it down: "I am fully persuaded that God has the power to ___." Let the declaration strengthen your faith the way it strengthened Abraham's.
+**How to apply it:** Tell God what you are waiting for. Then thank him for one thing he has already done.
+
+### 2 Peter 3:9 (BSB)
+> The Lord is not slow in keeping His promise as some understand slowness, but is patient with you, not wanting anyone to perish but everyone to come to repentance.
+
+**What it means:** Peter is answering people who ask why Jesus has not returned yet. What looks like delay to us is God's patience.
+
+### Isaiah 40:8 (NIV)
+> The grass withers and the flowers fall, but the word of our God endures forever.
+
+**What it means:** Isaiah speaks to people who will lose almost everything. God's word will still be standing.
 
 ### Philippians 1:6 (NIV)
 > Being confident of this, that he who began a good work in you will carry it on to completion until the day of Christ Jesus.
 
-**Why this matters:** Paul expresses confidence that God finishes what He starts. "Began a good work" means God initiated your transformation. "Carry it on to completion" means He won't abandon the project. You're a work in progress, and the Builder doesn't quit.
+**What it means:** You are not finished yet, and God has not stopped working. If waiting is hard right now, read our [Bible verses about waiting on God](/resources/bible-verses-about-waiting-on-god).
 
-**How to apply it:** On days when you feel like a spiritual failure, read this verse. You're not finished because God's not finished. Your incompleteness isn't failure. It's evidence God is still actively working on you.
+## How to Pray God's Promises
 
-## How to Use These Verses Daily
+1. **Read the verses around it.** Ask who God was speaking to, and why.
+2. **Say it back to him.** "Lord, you said you are with me. Help me remember that in this meeting."
+3. **Do the next right thing.** Abraham packed his bags. Trust often looks like a small step.
+4. **Come back to it.** Read the same promise every morning for a week.
 
-1. **Choose one verse and meditate on it for a week.** Depth matters more than breadth.
+If you reach for your phone before you remember to pray, FaithLock can give you a pause. It is the app we make. It locks the apps you choose on your iPhone or iPad until you pray or answer a short Bible verse quiz.
 
-2. **Read before you scroll.** Make Scripture your first input of the day.
+<a href="https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209" data-store-location="gods_promises_cta">See FaithLock on the App Store</a>
 
-3. **Build a Scripture habit.** Tools like [FaithLock](/) can put a Bible verse between you and your most-used apps, creating natural moments to encounter God's Word throughout the day.
-
-4. **Share what God is teaching you.** Text a promise to someone waiting on God.
+For more, see our Bible verses about [hope](/resources/bible-verses-about-hope), [God's faithfulness](/resources/bible-verses-about-faithfulness), and [eternal life](/resources/bible-verses-about-eternal-life).
 
 ## Frequently Asked Questions
 
-**Are all Bible promises for me personally?**
-Some promises are universal (salvation by grace). Some were given to specific people in specific situations. Understanding context helps. But God's character — faithful, good, powerful — applies to you always.
+**What Bible verse says God keeps his promises?**
+Joshua 21:45, Numbers 23:19, and Hebrews 10:23 all say it clearly. Hebrews 10:23 is the easiest to memorize: "Let us hold unswervingly to the hope we profess, for he who promised is faithful" (NIV).
 
-**Why do some promises seem unfulfilled?**
-Timing, conditions, or perspective might be factors. Some promises have conditions (obedience, faith). Some have timing you can't see. God always keeps His word — sometimes in surprising ways.
+**Are all the promises in the Bible for me?**
+Not in the same way. Some were made to one person or to Israel at a certain time, such as the promise of the land. Others are for everyone who trusts in Christ, such as forgiveness (1 John 1:9) and God's presence (Matthew 28:20). Even the promises made to someone else show you what God is like.
 
-**How do I claim God's promises?**
-By believing them, praying them, and acting on them. A promise believed changes your confidence. A promise prayed activates your faith. A promise acted on changes your life.
+**Why does it feel like God hasn't kept his promise?**
+Sometimes we are still waiting. Sometimes we were hoping for something that God did not promise, such as a life without pain. Both hurt, and you can tell God so. The Psalms are full of people who did. A pastor or a trusted friend can also help you look at the promise again.
 
-**Can negative phone content shake my trust in promises?**
-Yes. Constant bad news creates a narrative of doom that contradicts God's faithfulness. Balance your information diet: for every news article, read a promise.
+**How many promises are in the Bible?**
+No one agrees on a number, because it depends on what you count as a promise. You may see totals in the thousands online. It is more useful to know a few well than to count them all.
+
+**Does Romans 8:28 mean that everything will turn out fine?**
+It says that "God works all things together for the good of those who love Him" (BSB). It does not say that all things are good. The next verse explains the good that Paul has in mind: becoming like Jesus.
 
 ---
-*Sources: [BibleGateway](https://www.biblegateway.com/), [Desiring God](https://www.desiringgod.org/)*
+
+*Scripture marked NIV is taken from the Holy Bible, New International Version®, NIV®. Copyright © 1973, 1978, 1984, 2011 by Biblica, Inc.™ Used by permission. All rights reserved worldwide. Verses marked BSB are from the [Berean Standard Bible](https://berean.bible/), which is in the public domain.*

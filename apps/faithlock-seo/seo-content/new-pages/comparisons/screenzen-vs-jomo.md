@@ -19,7 +19,7 @@ If you searched "jomo vs screenzen" instead, this is the same page. Both names p
 
 ## ScreenZen in 30 Seconds
 
-ScreenZen, from ScreenZen LLC, is free with optional donations and runs on iOS, iPadOS, macOS, and Android. On iPhone it requires Screen Time and Shortcuts permissions, consistent with Apple's Family Controls framework; on Android it uses Accessibility Service permissions rather than VPN or DNS filtering. Its core mechanic is a customizable delay before an app or website opens, with wait times that escalate, plus per-app daily limits schedulable by day and time, session caps that interrupt endless scrolling, motivational prompts, activity tracking, and streaks. An optional passcode and lock mode aim to prevent uninstallation and setting changes.
+ScreenZen, from ScreenZen LLC, is free with optional tips from $5 to $40 and runs on iOS, iPadOS, macOS, and Android. On iPhone it requires Screen Time and Shortcuts permissions, consistent with Apple's Family Controls framework; on Android it uses Accessibility Service permissions rather than VPN or DNS filtering. Its core mechanic is a customizable delay before an app or website opens, with wait times that escalate, plus per-app daily limits schedulable by day and time, session caps that interrupt endless scrolling, motivational prompts, activity tracking, and streaks. An optional passcode and lock mode aim to prevent uninstallation and setting changes.
 
 ## Jomo in 30 Seconds
 
@@ -29,12 +29,12 @@ Jomo, from Jomo SAS, is a freemium blocker for iOS, iPad, and Mac built on Apple
 
 | | ScreenZen | Jomo |
 |---|---|---|
-| Price | Free with optional donations; a forgotten-passcode unlock request can carry a fee | Freemium; $5.99/month, $29.99/year, $99.99 lifetime per the App Store listing checked 2026-08-15 |
+| Price | Free with optional tips; a forgotten-passcode unlock request can carry a fee | Freemium; $5.99/month, $29.99/year, $99.99 lifetime per the App Store listing checked 2026-08-15 |
 | Platforms | iOS, iPadOS, macOS, Android (Windows listed on the official site, not cross-verified in an app store) | iOS, iPad, Mac |
 | Mechanic | Escalating delay before an app opens, session caps, daily limits | Blocking by schedule, usage limit, or action, with category groups |
 | Strictness | Optional passcode and lock mode; an independent review site lists "can be bypassed" as a weak point | Strict Mode with multi-day lockout and anti-uninstall protection |
 | Free tier usability | Fully usable, no mandatory paid tier | A published review found it too limited, with scheduled sessions and usage insights paywalled |
-| Privacy posture | A Trustpilot reviewer alleges screen recordings and third-party app activity are sent to servers without this appearing in the privacy policy | States analytics stay on device and usage data is not sold |
+| Privacy, per each company | Collects usage analytics; says it does not sell personal information (policy updated December 28, 2026) | States analytics stay on device and usage data is not sold |
 
 ## Key Differences
 
@@ -56,13 +56,11 @@ Jomo's Strict Mode is a different category of thing. It runs an adjustable multi
 
 ### Privacy and Reliability
 
-Neither app comes through this section clean, but for opposite reasons.
-
-On privacy, Jomo has the stronger position: it states analytics stay on device and that it does not sell usage data. ScreenZen carries an unresolved allegation from a Trustpilot reviewer that it sends screen recordings and third-party app activity to its servers without this being mentioned in the privacy policy, with the reviewer reporting no response from support after asking about it. That is one reviewer's account rather than a proven finding, but it is the kind of claim worth reading the current privacy policy over before granting Screen Time access.
+On privacy, both companies say they do not sell your data. Jomo goes further and states that its analytics stay on your device. ScreenZen's policy, last updated December 28, 2026, says it collects usage analytics without your name or email address, and that a screen recording is collected only if you choose to make or attach one, for example in a bug report. These are the companies' own statements, and we have not tested either app's network traffic.
 
 On reliability, Jomo is the one with the paper trail. It maintains a dedicated troubleshooting article for blocking that fails to engage or fails to release on schedule, opening by telling users "we understand your frustration and share it," and attributing the failures to conflicts with other Screen Time apps, Low Power Mode, and outdated iOS or app versions. A published review also notes Jomo cannot block Safari at the granular level Apple's own tools allow.
 
-**Winner: Jomo on privacy posture, neither on reliability.** Jomo publishing its failure modes is a point in its favor for honesty and a point against it for the product.
+**Winner: Jomo on privacy, by a small margin, because it says its analytics stay on the device. Neither wins on reliability.** Jomo publishing its failure modes is a point in its favor for honesty and a point against it for the product.
 
 ## Honest Concessions
 
@@ -82,7 +80,7 @@ Jomo's price is defensible but not trivial, its free tier is thin, and its own h
 
 **You want a Mac and iPhone setup**: either, since both cover macOS, though Jomo's Mac support is part of the core product rather than an extension.
 
-**Privacy is your first filter**: Jomo, based on its stated on-device analytics position and the unanswered allegation against ScreenZen.
+**Privacy is your first filter**: Jomo, because it states that its analytics stay on your device.
 
 ## Frequently Asked Questions
 
@@ -90,7 +88,7 @@ Jomo's price is defensible but not trivial, its free tier is thin, and its own h
 Jomo, by design. Its Strict Mode runs a multi-day lockout with anti-uninstall protection and no early opt-out. ScreenZen offers an optional passcode and lock mode, but an independent review site lists "can be bypassed" among its weak points. On iPhone, both are meaningfully stronger if you set a Screen Time passcode that someone else holds.
 
 **Is ScreenZen really free?**
-Yes, it is free with optional donations and no mandatory subscription. The one reported exception is narrow: a Trustpilot reviewer says that forgetting the app passcode after enabling uninstall prevention required a paid unlock request to resolve.
+Yes, it is free with optional tips and no subscription on its App Store listing (checked December 2026). The one reported exception is narrow: a Trustpilot reviewer says that forgetting the app passcode after enabling uninstall prevention required a paid unlock request to resolve.
 
 **Does Jomo work on Android?**
 No. Jomo covers iOS, iPad, and Mac only. If you need Android, ScreenZen is the one of these two that supports it, using Accessibility Service permissions on that platform.
@@ -103,4 +101,4 @@ Jomo maintains a public troubleshooting article about exactly this, attributing 
 
 ---
 
-*Sources: ScreenZen official site, ScreenZen on the App Store, [ScreenZen on Trustpilot](https://www.trustpilot.com/review/www.screenzen.co), Nibble ScreenZen review, Jomo, Jomo on the App Store, Jomo help center, blocking issues, [rtriv.io Jomo review](https://rtriv.io/en/blog/jomo-app-review)*
+*Sources: ScreenZen official site, ScreenZen on the App Store (checked December 2026), ScreenZen privacy policy (last updated December 28, 2026), [ScreenZen on Trustpilot](https://www.trustpilot.com/review/www.screenzen.co), Nibble ScreenZen review, Jomo, Jomo on the App Store, Jomo help center, blocking issues, [rtriv.io Jomo review](https://rtriv.io/en/blog/jomo-app-review)*
