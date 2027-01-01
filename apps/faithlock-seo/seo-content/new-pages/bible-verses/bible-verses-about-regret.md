@@ -68,7 +68,7 @@ meta_description: "Scripture for when past mistakes haunt you, with practical wa
 **How to apply it:** Pray this prayer when regret overwhelms you. Ask for something new, not just forgiveness for something old. Renewal is available.
 
 ### Lamentations 3:22-23 (NIV)
-> Because of the Lord's great love we are not consumed, though his compassions never fail. They are new every morning; great is your faithfulness.
+> Because of the Lord's great love we are not consumed, for his compassions never fail. They are new every morning; great is your faithfulness.
 
 **Why this matters:** Regret says yesterday's failure defines today. God says His compassion is new every morning. Fresh mercy, fresh start, fresh supply. You don't carry yesterday's regret into today's mercies.
 

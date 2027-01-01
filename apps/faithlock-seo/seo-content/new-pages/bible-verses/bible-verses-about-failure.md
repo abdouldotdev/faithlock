@@ -66,7 +66,7 @@ meta_description: "Powerful Scripture about failure with practical ways to apply
 **How to apply it:** If your failure has given ammunition to critics — or to the enemy's voice in your head — speak Micah's words: "Though I have fallen, I will rise." Failure is not your identity. Rising is your response. Don't let the enemy gloat over a temporary stumble.
 
 ### Lamentations 3:22-23 (NIV)
-> Because of the Lord's great love we are not consumed, though his compassions never fail. They are new every morning.
+> Because of the Lord's great love we are not consumed, for his compassions never fail. They are new every morning.
 
 **Why this matters:** After failure, Jeremiah's declaration hits differently. "We are not consumed" — your failure didn't destroy you. You're still here. "His compassions never fail" — God's compassion toward your failure is inexhaustible. "New every morning" — yesterday's failure receives today's fresh compassion. Every sunrise after a failure is God saying: "Try again. My mercy is fresh."
 

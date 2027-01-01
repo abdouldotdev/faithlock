@@ -38,7 +38,7 @@ meta_description: "Powerful Scripture passages about mercy with practical ways t
 ## Showing Mercy to Others
 
 ### Lamentations 3:22-23 (NIV)
-> Because of the Lord's great love we are not consumed, though his compassions never fail. They are new every morning; great is your faithfulness.
+> Because of the Lord's great love we are not consumed, for his compassions never fail. They are new every morning; great is your faithfulness.
 
 **Why this matters:** Jeremiah wrote this while watching Jerusalem burn. The city was destroyed, people were starving, everything was gone. And in the middle of that devastation, he writes "his compassions never fail." The word "consumed" is key — it means completely destroyed. Jeremiah is saying: given what we deserve, we should have been annihilated. But God's mercy intervened. And it's new EVERY morning — not once, not occasionally, but daily. Every day is a fresh supply of mercy.
 

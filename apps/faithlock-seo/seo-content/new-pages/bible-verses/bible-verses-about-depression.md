@@ -52,7 +52,7 @@ meta_description: "Scripture passages that meet you in the darkness of depressio
 **How to apply it:** Write "I will pass through this" on a note and put it on your bathroom mirror. Read it every morning. Depression lies and says this is forever. Scripture says you're passing through.
 
 ### Lamentations 3:22-23 (NIV)
-> Because of the Lord's great love we are not consumed, though his compassions never fail. They are new every morning; great is your faithfulness.
+> Because of the Lord's great love we are not consumed, for his compassions never fail. They are new every morning; great is your faithfulness.
 
 **Why this matters:** Jeremiah wrote this in the middle of watching his nation be destroyed. Everything was lost. And he found this: God's compassion is new every morning. Not recycled from yesterday. Fresh. You get a new supply of mercy every single day.
 

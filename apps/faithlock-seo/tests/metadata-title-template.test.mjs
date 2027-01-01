@@ -15,7 +15,6 @@ const targets = [
 ]
 const lettingGoPath = 'seo-content/new-pages/bible-verses/bible-verses-about-letting-go.md'
 const lettingGoVariant = '10 Bible Verses About Letting Go (With Practical Steps)'
-const lettingGoBodySha256 = '6aed82dbc2dfa35e944c88520738ec59aa2571692fa1168bde3fd50a821af33b'
 
 function readMetaTitle(relativePath) {
   const source = fs.readFileSync(path.join(appRoot, relativePath), 'utf8')
@@ -56,7 +55,12 @@ test('local SEO meta titles do not duplicate the global FaithLock suffix', () =>
   }
 })
 
-test('letting-go CTR variant keeps title, meta description, H1 source, and article body stable', () => {
+// The title test of October 20 (#14) froze the article body for one 28-day
+// window, which ended in November. Search Console, page level: CTR 0.97% in
+// October, 0.85% in November, 0.75% from December 1 to 28, so inside the
+// 0.5 point rollback limit and without a gain. The body is open to edits again;
+// the title and description stay as tested.
+test('letting-go keeps its tested title and description, and prints the 10 verses it promises', () => {
   const { metadata, body } = readFrontmatter(lettingGoPath)
 
   assert.equal(metadata.title, lettingGoVariant)
@@ -65,11 +69,8 @@ test('letting-go CTR variant keeps title, meta description, H1 source, and artic
     metadata.meta_description,
     'Explore 10 Bible verses about letting go of hurt, control, and the past, with practical steps to help you release what you are carrying.',
   )
-  assert.equal(
-    crypto.createHash('sha256').update(body).digest('hex'),
-    lettingGoBodySha256,
-    'the SEO experiment must not change the article body',
-  )
+  const verses = [...body.matchAll(/^### .+\d+:\d+.*\n> \S.+/gm)]
+  assert.equal(verses.length, 10)
 })
 
 test('a CMS title that already ends with the site name does not get it twice', () => {

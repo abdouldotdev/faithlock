@@ -38,7 +38,7 @@ meta_description: "Powerful Scripture passages about compassion with practical w
 ## Showing Compassion to Others
 
 ### Lamentations 3:22-23 (NIV)
-> Because of the Lord's great love we are not consumed, though his compassions never fail. They are new every morning; great is your faithfulness.
+> Because of the Lord's great love we are not consumed, for his compassions never fail. They are new every morning; great is your faithfulness.
 
 **Why this matters:** Jeremiah wrote this while looking at the smoldering ruins of Jerusalem. His city was destroyed. His people were devastated. And he writes: "his compassions never fail." The word "consumed" means totally destroyed — Jeremiah is saying they deserved annihilation but received compassion instead. And these compassions are "new every morning" — there's a daily reset. Yesterday's failures don't exhaust God's compassion. Today, right now, fresh compassion is available.
 

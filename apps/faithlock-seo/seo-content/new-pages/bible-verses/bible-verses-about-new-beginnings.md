@@ -29,7 +29,7 @@ meta_description: "Starting over? These 12 Bible verses about new beginnings off
 **How to apply it:** Identify what "former thing" you keep replaying. Is it a failed relationship? A career that ended? A sin you can't let go of? God says to stop dwelling there — not because the past doesn't matter, but because He's doing something new right now. Ask Him: "What's the new thing You're doing that I'm not perceiving?" Then pay attention.
 
 ### Lamentations 3:22-23 (NIV)
-> Because of the Lord's great love we are not consumed, though his compassions never fail. They are new every morning; great is your faithfulness.
+> Because of the Lord's great love we are not consumed, for his compassions never fail. They are new every morning; great is your faithfulness.
 
 **Why this matters:** Jeremiah wrote this while watching Jerusalem burn. Everything he loved was being destroyed. And in the middle of absolute devastation, he declares that God's compassions are "new every morning." The Hebrew word for "new" (*chadash*) means fresh, unused, never-before-experienced. Every single morning, regardless of what yesterday held, you receive a mercy supply that has never been used before.
 

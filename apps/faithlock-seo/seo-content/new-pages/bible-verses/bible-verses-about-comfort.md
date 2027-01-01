@@ -96,7 +96,7 @@ meta_description: "When you need real comfort — not platitudes — these 12 Sc
 **How to apply it:** When you need comfort, you don't have to generate it. The Comforter already lives in you. Practice acknowledging His presence: "Holy Spirit, You're in me right now. Comfort me from the inside out." This isn't a technique. It's recognizing a relationship that already exists.
 
 ### Lamentations 3:22-23 (NIV)
-> Because of the Lord's great love we are not consumed, though his compassions never fail. They are new every morning; great is your faithfulness.
+> Because of the Lord's great love we are not consumed, for his compassions never fail. They are new every morning; great is your faithfulness.
 
 **Why this matters:** Jeremiah wrote Lamentations while watching Jerusalem burn. His people were dead, enslaved, or starving. This isn't optimism. It's defiant faith in the darkest possible moment. "We are not consumed" is the baseline — things are terrible, but we're still alive. And then: "new every morning." God's compassion has a daily reset. Yesterday's comfort is not today's supply. Every morning, fresh mercy arrives.
 

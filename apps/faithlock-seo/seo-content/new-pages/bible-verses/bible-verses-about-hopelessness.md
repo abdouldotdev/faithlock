@@ -29,7 +29,7 @@ meta_description: "Scripture for when you've lost all hope, with honest ways to 
 **How to apply it:** Write this verse on a card and carry it with you. When hopelessness whispers "there's nothing ahead," pull it out and read God's declaration. He knows the plans. You don't have to.
 
 ### Lamentations 3:21-23 (NIV)
-> Yet this I call to mind and therefore I have hope: Because of the Lord's great love we are not consumed, though his compassions never fail. They are new every morning; great is your faithfulness.
+> Yet this I call to mind and therefore I have hope: Because of the Lord's great love we are not consumed, for his compassions never fail. They are new every morning; great is your faithfulness.
 
 **Why this matters:** Jeremiah wrote this while watching everything he loved be destroyed. And he found hope — not in circumstances, but in God's character. "New every morning" means today's supply of mercy is fresh. Yesterday's failures don't carry forward.
 
