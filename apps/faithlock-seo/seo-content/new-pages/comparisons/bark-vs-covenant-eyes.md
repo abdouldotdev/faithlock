@@ -22,7 +22,7 @@ Bark, from Bark Technologies, Inc., runs on iOS and Android, with two hardware a
 
 ## Covenant Eyes in 30 Seconds
 
-Covenant Eyes, marketed as Victory by Covenant Eyes, runs on iOS, Android, Windows, and macOS. Rather than monitoring communications, it takes regular AI-analyzed screenshots and sends a report to an accountability partner you select, on Android, Windows, and macOS. On iOS, it adds a content-filtering VPN plus a Safari-only screenshot extension. It's subscription-only, with a 30-day trial and money-back guarantee, and one plan covers up to 10 users and unlimited devices per household.
+Covenant Eyes, marketed as Victory by Covenant Eyes, runs on iOS, Android, Windows, and macOS. Rather than monitoring communications, it takes regular AI-analyzed screenshots and sends a report to an accountability partner you select, on Android, Windows, and macOS. On iOS, it adds a content-filtering VPN plus a Safari-only screenshot extension. It's subscription-only, with a 7-day trial and a 30-day money-back guarantee, and one plan covers up to 10 users and unlimited devices per household.
 
 ## Feature Comparison
 

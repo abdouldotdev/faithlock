@@ -54,6 +54,15 @@ test('no page promises a free trial of Accountable2You', () => {
   assert.doesNotMatch(review, /own partial filtering/i)
 })
 
+// covenanteyes.com/pricing, read 2027-01-02: 7 days free, then a 30-day guarantee.
+test('no page gives Covenant Eyes a 30-day trial', () => {
+  const pages = ['reviews/covenant-eyes-review.md', 'comparisons/canopy-vs-covenant-eyes.md', 'comparisons/bark-vs-covenant-eyes.md', 'content-blocking/free-porn-blocker.md', 'content-blocking/best-porn-blocker-apps.md']
+  for (const page of pages) {
+    assert.doesNotMatch(read(page), /30-day trial/i, page)
+    assert.match(read(page), /7-day trial/i, page)
+  }
+})
+
 test('the surrender page counts its verses and promises no return', () => {
   const page = read('bible-verses/bible-verses-about-surrendering-to-god.md')
   const verses = [...page.matchAll(/^### .+ \((?:NIV|BSB)\)$/gm)].length
