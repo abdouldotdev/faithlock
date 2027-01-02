@@ -10,7 +10,7 @@ meta_description: "Honest Covenant Eyes review: no free tier, an accountability 
 
 - Covenant Eyes is **not a blocking tool by default**: on Android, Windows, and macOS, it takes AI-analyzed screenshots and sends a report to an accountability partner you choose
 - On iOS, it adds a **content-filtering VPN** plus a **Safari-only screenshot extension**, a narrower setup than on other platforms
-- **No permanent free tier**: a 30-day trial with a money-back guarantee, then a required subscription
+- **No permanent free tier**: a 7-day trial, then a subscription, with a 30-day money-back guarantee
 - One subscription covers **up to 10 users and unlimited devices** in a household
 - Includes **Strive** (for men) and **Arise** (for women) recovery programs alongside the core monitoring product
 - **iOS coverage has a documented gap**: no Screen Time integration, and an independent tester bypassed it without triggering an alert
@@ -23,7 +23,7 @@ This Covenant Eyes review focuses on what the service actually does on each plat
 
 ## Is Covenant Eyes Free?
 
-No. Covenant Eyes has no permanent free tier. It offers a 30-day trial with a money-back guarantee, after which continued use requires a paid subscription, billed monthly, annually, or as a one-time lifetime purchase. One subscription covers up to 10 users and unlimited devices for a household, which changes the per-person math compared to services that charge per device.
+No. Covenant Eyes has no permanent free tier. It offers a 7-day trial and a 30-day money-back guarantee. After the trial, you pay $19 a month, $209 a year, or $950 once (company pricing page, January 2027). One subscription covers up to 10 users and unlimited devices for a household, which changes the per-person math compared to services that charge per device.
 
 ---
 
@@ -72,14 +72,14 @@ One subscription covers up to 10 users and unlimited devices in a household, whi
 
 ## Pricing
 
-Covenant Eyes has no permanent free tier. Pricing follows a 30-day trial with a money-back guarantee, then a required subscription:
+Covenant Eyes has no permanent free tier. These are the prices on the company's website, read in January 2027:
 
 | Tier | Structure | What You Get |
 |------|-----------|---------------|
-| Trial | 30 days | Full access, money-back guarantee if cancelled |
-| Monthly | Recurring subscription | Full monitoring and reporting, up to 10 users |
-| Annual | Recurring subscription, billed yearly | Same features, typically better per-month value than monthly |
-| Lifetime | One-time purchase | Same features, no recurring billing |
+| Trial | 7 days | Try it before the first payment |
+| Monthly | $19 a month, 30-day money-back guarantee | Full monitoring and reporting, up to 10 users |
+| Annual | $209 a year | Same features, about $17.42 a month |
+| Lifetime | $950 once | Same features, no recurring billing |
 
 Exact current pricing is published on covenanteyes.com/pricing and is worth checking directly, since subscription pricing changes over time. The household model, one plan covering up to 10 users and unlimited devices, is the detail that most changes whether Covenant Eyes is a good value for a given family or group compared to services priced per device.
 
@@ -119,7 +119,7 @@ Exact current pricing is published on covenanteyes.com/pricing and is worth chec
 
 **People without anyone willing to be their accountability partner.** The reporting model depends on an engaged person on the other end. Without one, you're paying for a screenshot service nobody is actually reviewing.
 
-**Budget-conscious users who want a free tier to start with.** Covenant Eyes offers a 30-day trial, not an ongoing free plan. If you want to test a concept before paying anything long-term, that trial window is your only free option.
+**Budget-conscious users who want a free tier to start with.** Covenant Eyes offers a 7-day trial, not an ongoing free plan. After that, you can still ask for a refund within 30 days of starting the trial.
 
 **People who want the content actually blocked, not just reported.** Outside its narrower iOS VPN filter, Covenant Eyes' Android, Windows, and macOS approach documents activity after the fact rather than preventing access to it in the moment.
 
@@ -139,10 +139,10 @@ Every Covenant Eyes review should be honest that the accountability-partner mode
 ## Frequently Asked Questions
 
 **How much does Covenant Eyes cost?**
-There's no permanent free tier. After a 30-day trial with a money-back guarantee, pricing runs monthly, annually, or as a one-time lifetime purchase, with one plan covering up to 10 users and unlimited devices per household. Check covenanteyes.com/pricing for current figures, since subscription pricing changes.
+There's no permanent free tier. After a 7-day trial, it costs $19 a month, $209 a year, or $950 once (January 2027), with one plan covering up to 10 users and unlimited devices per household. Check covenanteyes.com/pricing for current figures, since subscription pricing changes.
 
 **Does Covenant Eyes have a free trial?**
-Yes, 30 days, backed by a money-back guarantee if you cancel within that window.
+Yes, 7 days. You need a card to start it. There is also a 30-day money-back guarantee, and the 30 days are counted from the first day of the trial.
 
 **Is Covenant Eyes worth it for iPhone users specifically?**
 It depends on what you need. The iOS version's screenshot coverage is limited to Safari, and there's no Screen Time integration, which is a real gap compared to Android, Windows, or macOS. If your main concern is content encountered outside Safari, on other browsers or in other apps, Covenant Eyes' iOS coverage won't catch it the way its desktop and Android versions do.

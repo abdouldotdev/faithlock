@@ -43,7 +43,7 @@ Full breakdown: [Canopy porn blocker review](/resources/canopy-porn-blocker-revi
 
 ## 2. Covenant Eyes, Best Partner Reporting
 
-**Platforms:** iOS, Android, Windows, macOS. **Cost:** subscription only, no permanent free tier, 30-day trial with money-back guarantee, monthly, annual and lifetime tiers each covering up to 10 users and unlimited household devices.
+**Platforms:** iOS, Android, Windows, macOS. **Cost:** subscription only, no permanent free tier, 7-day trial and 30-day money-back guarantee, monthly, annual and lifetime tiers each covering up to 10 users and unlimited household devices.
 
 The premise is not blocking. On Android, Windows and macOS it takes regular screenshots, blurs and analyzes them with AI to flag explicit content, and sends a report to a partner you choose. On iOS it adds a filtering VPN that blocks adult content at the network level across the device, with the screenshot capture limited to Safari.
 

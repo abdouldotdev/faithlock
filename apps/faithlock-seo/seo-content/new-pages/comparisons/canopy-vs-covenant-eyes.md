@@ -22,7 +22,7 @@ Canopy, made by Netspark Inc., runs on iOS, Android, Windows, macOS, and ChromeO
 
 ## Covenant Eyes in 30 Seconds
 
-Covenant Eyes, now marketed under the Victory by Covenant Eyes name, runs on iOS, Android, Windows, and macOS. Its core mechanism is reporting, not blocking: on Android, Windows, and macOS, it takes regular AI-analyzed screenshots and sends a report to an accountability partner you choose. On iOS, it adds a filtering VPN that blocks adult content at the network level, plus a Safari extension that captures screenshots, but only inside Safari, not in other browsers or apps. It's subscription-only, with a 30-day trial and money-back guarantee, and one subscription covers up to 10 users and unlimited devices in a household.
+Covenant Eyes, now marketed under the Victory by Covenant Eyes name, runs on iOS, Android, Windows, and macOS. Its core mechanism is reporting, not blocking: on Android, Windows, and macOS, it takes regular AI-analyzed screenshots and sends a report to an accountability partner you choose. On iOS, it adds a filtering VPN that blocks adult content at the network level, plus a Safari extension that captures screenshots, but only inside Safari, not in other browsers or apps. It's subscription-only, with a 7-day trial and a 30-day money-back guarantee, and one subscription covers up to 10 users and unlimited devices in a household.
 
 ## Feature Comparison
 

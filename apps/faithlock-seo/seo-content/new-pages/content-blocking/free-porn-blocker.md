@@ -118,7 +118,7 @@ Yes, if you accept that it is settings rather than an app. Free public DNS resol
 The built-in Screen Time web content restriction, with the passcode held by somebody else, combined with a filtering DNS resolver. That reaches further than any free iPhone app, because Apple limits what third party apps can do that the system itself can do natively.
 
 **Is Covenant Eyes free?**
-No. Covenant Eyes is subscription only with no permanent free tier, offering a 30-day trial with a money-back guarantee (verified on the vendor's pricing page, checked 2026-08-16). The same is true of Canopy, Bark, Truple and Accountable2You.
+No. Covenant Eyes is subscription only with no permanent free tier, offering a 7-day trial and a 30-day money-back guarantee (company pricing page, January 2027). The same is true of Canopy, Bark, Truple and Accountable2You.
 
 **Do free porn blockers work as well as paid ones?**
 For blocking web content, often yes, because DNS filtering is the same mechanism whether it is free or paid. Paid products differ on reporting, tamper resistance, image level classification, and support, none of which the free options provide.
