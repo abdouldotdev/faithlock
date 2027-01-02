@@ -1,183 +1,154 @@
 ---
 slug: accountable2you-review
-title: Accountable2You Review (2026)
+title: Accountable2You Review (2027)
 category: Reviews
-meta_title: "Accountable2You Review (2026): Monitoring, Not a Blocker"
-meta_description: "Honest Accountable2You review covering how the accountability reports work, pricing, and why the app blocks nothing at all."
+meta_title: "Accountable2You Review (2027): Price, Reports, and Limits"
+meta_description: "Accountable2You costs $11 a month, or $16 for a family. What your partner sees, what it misses on an iPhone, and why it doesn't block anything."
 ---
 
-## Quick Verdict
+## Accountable2You: The Short Answer
 
-Accountable2You doesn't block anything, and the company says so itself. It logs your browsing and app activity, including private browsing, and sends reports to an accountability partner you choose. That's a genuinely different model from an app blocker, and this Accountable2You review is here to make sure you know exactly what you're signing up for before you subscribe.
+Accountable2You is a monitoring app. It sends a report of your device activity to people you trust, and it does not block or filter anything. It costs $11 a month for one person or $16 a month for a family. The company's pricing page lists a 30-day money-back guarantee and no free trial (January 2, 2027).
 
-## Key Takeaways
+It is a good choice if you have someone who will read the reports and talk with you about them. If you need websites or apps to be locked, it is the wrong kind of tool.
 
-- Accountable2You is **pure monitoring and reporting**, explicitly described by the company as not a blocking tool
-- Logs **browsing history, including private browsing, plus app usage and device activity**
-- **Subscription only, with no permanent free tier**, though a 10-day free trial is offered
-- Supports **unlimited accountability partners** per device, with real-time alerts or scheduled summaries
-- App Store reviewers report **false alerts** and say monitoring is **too easy to disable**
-- Available on **iOS, Android, Windows, macOS, Chromebook, and Linux**
+We make FaithLock, an app blocker for Christians, so we have an interest in this subject. We did not test Accountable2You ourselves. This review is based on the company's own pages and on public reviews.
 
----
+## Accountable2You Pricing
 
-## What Is Accountable2You?
+| Plan | Monthly | Yearly | What it covers |
+|------|---------|--------|----------------|
+| Personal | $11 | $121 (about $10.08 a month) | One person, up to 6 active installs |
+| Family | $16 | $176 (about $14.67 a month) | A household, up to 20 active installs |
 
-Accountable2You, from Accountable2You, LLC, is an accountability app built around a simple idea: instead of blocking content, it watches your activity and tells someone you trust about it. It logs browsing history (including private browsing sessions), app usage, and general device activity, then sends real-time alerts or periodic summaries to one or more accountability partners you choose.
+*Prices from the company's pricing page, read on January 2, 2027.*
 
-There's no attempt at a technical block here. The company itself describes the product as monitoring and reporting, not restriction. The entire mechanism depends on knowing someone else will see what you did.
+**Buying inside the iPhone app can cost more.** The US App Store lists a Personal monthly subscription at $14.99 (listing read from December 16, 2026).
 
-This Accountable2You review looks at whether that social-accountability model works as well as a technical block for the people who actually need one.
+### Is there a free trial?
 
----
+We found no free trial on the pricing page or in the refund policy. Some older search results still mention a 10-day trial. Look at the sign-up page before you enter a card, and go by what it says that day.
 
-## Is Accountable2You Free?
+### How do refunds work?
 
-**No. Accountable2You is subscription only, with no permanent free tier.** A 10-day free trial is offered so you can test it before committing. Personal and Family tiers are available with monthly or annual billing, with one month free when you pay annually, per accountable2you.com/pricing.
+These are the rules in the company's refund policy, updated on December 16, 2026:
 
-There's no way to use the core monitoring and reporting features long-term without paying.
+- **New members:** cancel within 30 days of your first payment, and ask for the refund within 60 days of it.
+- **Yearly renewals:** ask within 30 days. A $20 service fee is taken off the refund.
+- **Monthly renewals:** not refundable.
+- **Bought through Apple or Google:** the 30-day guarantee does not apply. You ask Apple or Google instead.
 
----
+If the guarantee matters to you, subscribe on the company's website and not inside the app.
 
-## How It Works
+## What Does Accountable2You Do?
 
-1. **Sign up** for the 10-day free trial or a paid plan
-2. **Install** Accountable2You on the device you want monitored: iOS, Android, Windows, macOS, Chromebook, or Linux
-3. **Invite one or more accountability partners** who will receive your activity reports
-4. The app **logs browsing history, including private browsing, plus app usage and device activity** in the background
-5. Choose **real-time alerts or daily/weekly summaries**, whichever fits how closely your partner wants to follow along
-6. Your accountability partner **reviews the reports** and follows up with you directly, outside the app
-7. The app can also flag **uninstall or tampering attempts** to your partner
+1. You install it on your phone, tablet, or computer. It runs on iPhone, iPad, Android, Windows, Mac, Chromebook, and Linux.
+2. You choose one or more accountability partners. There is no limit on the number.
+3. The app records the websites you visit and the apps you use, including in private browsing. It rates this activity by how questionable it looks.
+4. Your partners receive reports, and alerts when something looks wrong.
+5. They are also told if the app is removed or switched off.
 
-There's no in-app blocking step at any point in this flow. The entire mechanism is: activity happens, it gets logged, someone else sees it.
+It takes no screenshots. You can adjust how sensitive it is, and you can hide the details of private apps, such as a banking app.
 
----
+### What it sees on an iPhone
 
-## Features Breakdown
+On an iPhone, Accountable2You works through a VPN. It sees the pages you open in Safari, Chrome, and other browsers, and private mode is included.
 
-**Browsing and Activity Reports**
-Detailed logs of browsing history, including private browsing sessions, plus app usage and general device activity, compiled for your accountability partner to review.
+Inside most other apps, it sees much less. For Facebook, Instagram, or TikTok, your partner learns that you opened the app, but not what you looked at there. The company explains this in a help article updated in October 2026.
 
-**Unlimited Accountability Partners**
-You can add more than one partner per device, useful for people who want more than one person checking in.
+This is the limit to think about before you pay. If what worries you happens inside one of those apps, the report will show only its name.
 
-**Real-Time Alerts or Summaries**
-Choose whether your partner gets notified immediately or receives a daily or weekly digest instead.
+## Does Accountable2You Block Anything?
 
-**Tamper Detection**
-The app can detect and report attempts to uninstall it or interfere with its monitoring.
+No. The company says plainly that it doesn't block or filter content. Every site stays open. What changes is that someone will know.
 
-**Family Plan**
-Separate parent and child accounts are available on the Family tier for households monitoring multiple people.
-
----
-
-## Pricing
-
-| Tier | Cost | What You Get |
-|------|------|---------------|
-| Free trial | 10 days, no cost | Full access to test before committing |
-| Personal | Monthly or annual billing, one month free on annual, per accountable2you.com/pricing | Monitoring and reporting for one person |
-| Family | Monthly or annual billing, one month free on annual, per accountable2you.com/pricing | Separate parent and child accounts for a household |
-| Group/church/business | Pricing not published | Contact required for a quote |
-
-There's no permanent free tier here. After the 10-day trial, using Accountable2You long-term means an ongoing subscription.
-
----
+For some people, this is enough. For others, a report that arrives after the fact comes too late. Be honest with yourself about which one you are.
 
 ## Pros and Cons
 
-**Pros**
-- Detailed activity reports, including private browsing, give accountability partners real visibility
-- Unlimited accountability partners per device
-- Choice between real-time alerts and scheduled summaries fits different accountability styles
-- Tamper detection flags uninstall or interference attempts to your partner
-- Separate parent and child accounts available on the Family plan
-- Works across iOS, Android, Windows, macOS, Chromebook, and Linux
+**What we like**
+- The company is clear that it reports and does not block.
+- You can add as many partners as you want.
+- It works on almost every device, including Linux and Chromebook.
+- It takes no screenshots.
+- Partners are told when the app is removed.
 
-**Cons**
-- Blocks nothing at all: there is no technical restriction to bypass, since the content stays fully accessible
-- App Store reviewers report numerous false alerts, including beach photos flagged as suspicious
-- Reviewers say it's easy to disable monitoring and ask for this to be made harder
-- On the Chrome Web Store, one review reports having to uninstall and reinstall the extension daily without support resolving the issue
-- Tracking doesn't cover messaging apps well and reportedly works poorly on certain Apple products, per App Store reviews
-- No permanent free tier: the 10-day trial is your only no-cost window
+**What to know first**
+- It doesn't stop anything.
+- On an iPhone, it can't see inside most apps.
+- It needs a partner who reads the reports.
+- The 30-day guarantee doesn't cover a subscription bought through Apple or Google.
 
----
+## What Do Users Say?
 
-## Accountable2You Review: Does It Actually Stop Anything?
+Accountable2You had 3.7 stars out of 5 from 261 ratings on the US App Store (listing read from December 16, 2026). These complaints come up in the reviews:
 
-This is the single most important thing to understand before you subscribe, and any honest Accountable2You review has to lead with it: the app blocks nothing. There is no technical barrier between you and any app, site, or content. The entire model depends on a human being, your accountability partner, seeing the report and following up with you. That's a legitimate and, for some people, very effective approach. It's also a completely different tool than a blocker, and App Store reviewers specifically note that monitoring is easy to disable if you decide in the moment that you don't want it running.
+- **False alarms.** One reviewer wrote that it gives "a LOT of false alarms" (September 2024). The developer replied.
+- **A slow connection.** Another called it "Excellent protection but laggy VPN" (August 2022).
+- **Missing reports.** One person said that it failed to report for months.
 
----
+These are single opinions, and your experience may be different. Use the first 30 days to check that the reports really arrive.
 
-## Who Is Accountable2You Best For?
+## Who Is It For?
 
-**People who respond to relational accountability more than technical restriction.** If knowing a specific person will see your activity changes your behavior more than a locked app would, this model can genuinely work.
+**It fits you if** you have a friend, a spouse, a mentor, or a group leader who has agreed to read the reports. It also fits parents who want to talk about what happens online and who don't need a lock.
 
-**Recovery communities and mentorship relationships.** The unlimited accountability partners feature suits sponsor/sponsee or mentor/mentee setups where more than one person is involved in support.
+**Look elsewhere if** you have no partner yet, if you need sites to be blocked, or if your struggle is inside social apps on an iPhone.
 
-**Families who want visibility, not just restriction.** The Family plan with separate parent and child accounts fits households that want a paper trail alongside a conversation, not just a locked-down device.
+If you are looking for someone to walk with you, start with our guide to finding a [Christian accountability partner](/resources/christian-accountability-partner).
 
----
+## Accountable2You vs Covenant Eyes vs Truple
 
-## Who Should Look Elsewhere?
+| | Accountable2You | Covenant Eyes | Truple |
+|---|---|---|---|
+| **Your partner receives** | A list of sites and apps | Reports based on screenshots | Screenshots |
+| **Blocks content** | No | Yes, with a filter | No, but it offers a separate free filter |
+| **Monthly price** | $11 personal, $16 family | $19, up to 10 people | $16, up to 15 devices |
+| **Yearly price** | $121 personal, $176 family | $209 | $160 |
+| **Before you commit** | 30-day guarantee | 7-day trial and 30-day guarantee | 30-day guarantee |
 
-**Anyone who needs a technical block, not just a report.** Since Accountable2You restricts nothing, if your goal is to make certain apps or sites physically inaccessible, this isn't the right tool.
+*Prices from each company's website, read between December 30, 2026 and January 2, 2027.*
 
-**People without a reliable accountability partner.** The entire system depends on someone actually reading the reports and following up. Without that person, the reports go nowhere.
+- Choose **Accountable2You** if you want reports without screenshots.
+- Choose **Covenant Eyes** if you want a filter and reports together. Read our [Covenant Eyes review](/resources/covenant-eyes-review).
+- Choose **Truple** if your partner should see the screen itself. Read our [Truple review](/resources/truple-review).
 
-**Budget-conscious users who need a permanent free option.** There's no free tier past the 10-day trial.
+Our [guide to accountability software](/resources/accountability-software) compares more options.
 
----
+## If You Need a Lock and Not a Report
 
-## Accountable2You vs Similar Apps
+FaithLock does a different job. It locks the apps you choose on your iPhone or iPad. To open one, you pray or answer a short Bible verse quiz. It sends no report to anyone, so it does not replace an accountability partner. It is free to download, and Premium costs $6.99 a week or $39.99 a year.
 
-| Feature | Accountable2You | Covenant Eyes | Truple |
-|---------|------------------|---------------|--------|
-| Core Mechanism | Pure monitoring, logs and reports activity to a partner | AI-blurred screenshots analyzed and reported, plus a filtering VPN on iOS | Random screenshots analyzed by AI, plus a separate DNS filter |
-| Blocks Content | No, explicitly described by the company as not a blocking tool | Partial, via a device-wide filtering VPN on iOS (screenshot capture is Safari-only) | Partial, via a separate DNS filter; the accountability app itself blocks nothing |
-| Free Tier | None, 10-day free trial only | None, 30-day trial with money-back guarantee | None on either product, 30-day money-back guarantee |
-| Platforms | iOS, Android, Windows, macOS, Chromebook, Linux | iOS, Android, Windows, macOS | Android, Windows, macOS, ChromeOS, Linux, Chrome extension, iOS via companion apps |
-| Reported Weakness | Easy to disable monitoring, per App Store reviewers | Screenshots only cover Safari on iOS, leaving other apps unmonitored | Requires separate companion apps on iOS; DNS filter bypassable by changing DNS settings |
+Some people use both: a partner who knows, and a pause before the app opens.
 
----
+<a href="https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209" data-store-location="accountable2you_review_cta">See FaithLock on the App Store</a>
 
 ## Frequently Asked Questions
 
-**Is Accountable2You free?**
-No. There's no permanent free tier. A 10-day free trial is offered, after which Personal or Family subscription billing applies.
+**How much does Accountable2You cost?**
+It costs $11 a month or $121 a year for one person, and $16 a month or $176 a year for a family. These are the website prices on January 2, 2027.
 
-**Does Accountable2You cost money?**
-Yes, after the 10-day trial. Personal and Family tiers bill monthly or annually, with one month free on annual billing, per accountable2you.com/pricing.
+**Is Accountable2You free?**
+No. It is a paid subscription. New members who pay on the website have a 30-day money-back guarantee.
+
+**Does Accountable2You block websites?**
+No. It reports your activity to your partners and leaves every site open.
+
+**Does Accountable2You work on an iPhone?**
+Yes, through a VPN. It sees your browsing, private mode included. Inside most other apps, it only sees which app you opened.
+
+**Does Accountable2You take screenshots?**
+No. It sends page titles, site names, and app names, with a rating.
+
+**Can someone delete Accountable2You without being noticed?**
+The company says that partners are alerted when the app is removed or disabled. It can still be removed, even on a child's phone.
+
+**How many devices can I use?**
+Up to 6 active installs on the Personal plan and up to 20 on the Family plan.
 
 **Is Accountable2You worth it?**
-If you have a reliable accountability partner and respond to relational, not technical, pressure, yes. If you need content to actually be inaccessible, it's the wrong category of tool, since it blocks nothing.
-
-**Is this Accountable2You review based on real Accountable2You users?**
-Yes. This Accountable2You review draws on App Store reviews reporting false alerts and easy-to-disable monitoring, and a Chrome Web Store review describing a recurring extension bug.
-
-**Does Accountable2You actually block apps or websites?**
-No. The company itself describes it as monitoring and reporting, not a blocking tool. Content stays fully accessible; only the report to your accountability partner changes.
+It can be, if one person will truly read the reports and speak with you. Without that person, you would pay for reports that nobody opens.
 
 ---
 
-## Alternatives to Consider
-
-- **Covenant Eyes**: if you want some technical filtering alongside reporting, though its iOS screenshot coverage is limited to Safari
-- **Truple**: if you want screenshot-based accountability across the whole device, with a free web filter you can add
-- **FaithLock**: if you want an actual technical block instead of a report someone else has to act on. FaithLock blocks access via iOS's Screen Time API directly and replaces human oversight with an unlock gated on passing a Bible verse and prayer, without sending any activity data to a third party.
-
----
-
-## Final Verdict
-
-Accountable2You is honest about what it is: a reporting tool, not a blocker. For people who genuinely change their behavior when they know someone else is watching, that model has real value, and I'd recommend it to anyone in a recovery or mentorship relationship built on that kind of trust.
-
-What it can't do is stop anything technically. If your mental model going in is "this will block the content," you'll be disappointed, because that's explicitly not what it does, and App Store reviewers confirm monitoring itself is easy to turn off if you decide you don't want it running.
-
-This Accountable2You review's bottom line: it's a genuine tool for relational accountability, not a substitute for a technical block. If you want both, pair it with something that actually restricts access, whether that's Accountable2You's own partial filtering options or a dedicated blocker like FaithLock.
-
----
-
-*Sources: Accountable2You Pricing, Accountable2You on the App Store, Chrome Web Store, Accountable2You Reviews*
+*Sources: Accountable2You pricing page, read January 2, 2027; Accountable2You refund policy, updated December 16, 2026; Accountable2You FAQ and its help article on iPhone monitoring, updated October 7, 2026; US App Store listing, copy from December 16, 2026; Covenant Eyes pricing page, read January 1, 2027; Truple website, read December 30, 2026.*
