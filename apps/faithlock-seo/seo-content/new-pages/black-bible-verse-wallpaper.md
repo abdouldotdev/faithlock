@@ -2,155 +2,174 @@
 slug: black-bible-verse-wallpaper
 title: Bible Verse Wallpaper Black
 category: Guides
-meta_title: "Bible Verse Wallpaper Black: 15 Verses for Dark Screens (2026)"
-meta_description: "A Bible verse wallpaper black enough to switch OLED pixels off saves battery and makes short verses pop. 15 verses on light and darkness, plus design rules."
+meta_title: "Bible Verse Wallpaper Black: 8 Free Downloads (2027)"
+meta_description: "Save 8 free black Bible verse wallpapers for your phone, made on a pure black background. Plus 15 verses about light and darkness to make your own."
 ---
 
-## Key Takeaways
+## Free Black Bible Verse Wallpapers to Download
 
-- On an OLED screen, a pixel showing pure black is switched off rather than lit, so a true-black wallpaper draws less power than a bright one. On an LCD screen it makes no difference.
-- True black is `#000000`. Anything lighter, even `#0A0A0A`, keeps the pixels on and gives up the battery advantage.
-- Black backgrounds are the most forgiving canvas for text, which is why short verses read so cleanly on them.
-- Pure white text on pure black can glare at night. Off-white around `#E8E8E8` is easier on the eyes without losing contrast.
+Here are 8 black wallpapers with a Bible verse, free for your own phone. We drew them on a pure black background (`#000000`), with soft white text. The top is left empty, so the clock doesn't cover the verse.
 
----
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:20px;margin:24px 0">
+<figure style="margin:0;text-align:center">
+<a href="/wallpapers/black-bible-verse-wallpaper-john-1-5.png" target="_blank" rel="noopener"><img src="/wallpapers/black-bible-verse-wallpaper-john-1-5-preview.webp" width="440" height="956" loading="lazy" alt="Black phone wallpaper with rays of light around a small bright point and the words &quot;The Light shines in the darkness, and the darkness has not overcome it.&quot; John 1:5"></a>
+<figcaption style="margin-top:8px"><strong>John 1:5</strong><br><a href="/wallpapers/black-bible-verse-wallpaper-john-1-5.png" target="_blank" rel="noopener">Open full size</a></figcaption>
+</figure>
+<figure style="margin:0;text-align:center">
+<a href="/wallpapers/black-bible-verse-wallpaper-psalm-4-8.png" target="_blank" rel="noopener"><img src="/wallpapers/black-bible-verse-wallpaper-psalm-4-8-preview.webp" width="440" height="956" loading="lazy" alt="Black phone wallpaper with a crescent moon and small stars and the words &quot;I will lie down and sleep in peace, for You alone, O LORD, make me dwell in safety.&quot; Psalm 4:8"></a>
+<figcaption style="margin-top:8px"><strong>Psalm 4:8</strong><br><a href="/wallpapers/black-bible-verse-wallpaper-psalm-4-8.png" target="_blank" rel="noopener">Open full size</a></figcaption>
+</figure>
+<figure style="margin:0;text-align:center">
+<a href="/wallpapers/black-bible-verse-wallpaper-psalm-23-4.png" target="_blank" rel="noopener"><img src="/wallpapers/black-bible-verse-wallpaper-psalm-23-4-preview.webp" width="440" height="956" loading="lazy" alt="Black phone wallpaper with thin mountain lines around a valley and a small sun and the words &quot;I will fear no evil, for You are with me&quot; Psalm 23:4"></a>
+<figcaption style="margin-top:8px"><strong>Psalm 23:4</strong><br><a href="/wallpapers/black-bible-verse-wallpaper-psalm-23-4.png" target="_blank" rel="noopener">Open full size</a></figcaption>
+</figure>
+<figure style="margin:0;text-align:center">
+<a href="/wallpapers/black-bible-verse-wallpaper-psalm-119-105.png" target="_blank" rel="noopener"><img src="/wallpapers/black-bible-verse-wallpaper-psalm-119-105-preview.webp" width="440" height="956" loading="lazy" alt="Black phone wallpaper with a winding path that leads to a light and the words &quot;Your word is a lamp to my feet and a light to my path.&quot; Psalm 119:105"></a>
+<figcaption style="margin-top:8px"><strong>Psalm 119:105</strong><br><a href="/wallpapers/black-bible-verse-wallpaper-psalm-119-105.png" target="_blank" rel="noopener">Open full size</a></figcaption>
+</figure>
+<figure style="margin:0;text-align:center">
+<a href="/wallpapers/black-bible-verse-wallpaper-psalm-18-28.png" target="_blank" rel="noopener"><img src="/wallpapers/black-bible-verse-wallpaper-psalm-18-28-preview.webp" width="440" height="956" loading="lazy" alt="Black phone wallpaper with a candle with a gold flame and the words &quot;my God lights up my darkness.&quot; Psalm 18:28"></a>
+<figcaption style="margin-top:8px"><strong>Psalm 18:28</strong><br><a href="/wallpapers/black-bible-verse-wallpaper-psalm-18-28.png" target="_blank" rel="noopener">Open full size</a></figcaption>
+</figure>
+<figure style="margin:0;text-align:center">
+<a href="/wallpapers/black-bible-verse-wallpaper-psalm-46-10.png" target="_blank" rel="noopener"><img src="/wallpapers/black-bible-verse-wallpaper-psalm-46-10-preview.webp" width="440" height="956" loading="lazy" alt="Black phone wallpaper with ripples on still water and the words &quot;Be still and know that I am God&quot; Psalm 46:10"></a>
+<figcaption style="margin-top:8px"><strong>Psalm 46:10</strong><br><a href="/wallpapers/black-bible-verse-wallpaper-psalm-46-10.png" target="_blank" rel="noopener">Open full size</a></figcaption>
+</figure>
+<figure style="margin:0;text-align:center">
+<a href="/wallpapers/black-bible-verse-wallpaper-micah-7-8.png" target="_blank" rel="noopener"><img src="/wallpapers/black-bible-verse-wallpaper-micah-7-8-preview.webp" width="440" height="956" loading="lazy" alt="Black phone wallpaper with a sun rising over the horizon and the words &quot;though I sit in darkness, the LORD will be my light.&quot; Micah 7:8"></a>
+<figcaption style="margin-top:8px"><strong>Micah 7:8</strong><br><a href="/wallpapers/black-bible-verse-wallpaper-micah-7-8.png" target="_blank" rel="noopener">Open full size</a></figcaption>
+</figure>
+<figure style="margin:0;text-align:center">
+<a href="/wallpapers/black-bible-verse-wallpaper-matthew-5-14.png" target="_blank" rel="noopener"><img src="/wallpapers/black-bible-verse-wallpaper-matthew-5-14-preview.webp" width="440" height="956" loading="lazy" alt="Black phone wallpaper with large thin capital letters, with no drawing and the words &quot;You are the light of the world.&quot; Matthew 5:14"></a>
+<figcaption style="margin-top:8px"><strong>Matthew 5:14</strong><br><a href="/wallpapers/black-bible-verse-wallpaper-matthew-5-14.png" target="_blank" rel="noopener">Open full size</a></figcaption>
+</figure>
+</div>
 
-## Why Dark Backgrounds Suit Scripture Better Than You'd Expect
+**To save one on an iPhone:** tap the picture to open it at full size. Touch and hold it, then choose Save to Photos.
 
-If you want a Bible verse wallpaper, black is the easiest background to get right. There's no photo competing with your text, no color palette to balance, and no risk of the verse disappearing into a busy image. You have one decision left, which is the type itself.
+**To save one on Android:** open it in Chrome, touch and hold it, then tap Download image.
 
-That simplicity is also what makes the style feel deliberate rather than default. A white verse floating in black space reads as a statement. The same verse over a stock sunset reads as a greeting card.
+Each file is a PNG of 1320 by 2868 pixels, the screen size of the iPhone 17 Pro Max. On another phone, pinch to adjust it before you set it. The words come from the Berean Standard Bible, which is in the public domain. Four of the pictures show only part of the verse: Psalm 18:28, Psalm 23:4, Psalm 46:10, and Micah 7:8. Matthew 5:14 shows the first sentence.
 
-There's a second reason people go looking for this specifically, and it's practical rather than aesthetic.
+## How to Set It as Your Lock Screen
 
----
+**On an iPhone:**
 
-## Bible Verse Wallpaper: Black, True Black, and Dark Gray
+1. Open Settings and tap Wallpaper.
+2. Tap Add New Wallpaper, then Photos, and choose the picture.
+3. Move it if you need to, and tap Add.
+4. Tap Set as Wallpaper Pair, or Customize Home Screen if you want something else behind your apps.
 
-These are not the same thing, and the difference matters more than it sounds.
+Would you like a different verse each day? Put the pictures in an album. Then choose Photo Shuffle instead of Photos, pick the album, and set the frequency to Daily.
 
-**True black** is `#000000`, the absence of any light output. On an OLED or AMOLED panel, each pixel produces its own light, so a pixel told to display `#000000` simply switches off. Nothing is lit, and nothing is drawing power.
+**On Android:** the menu changes from one brand to another. Our [Android wallpaper guide](/resources/bible-verse-wallpaper-android) shows the steps. For more help on an iPhone, see our [iPhone Bible verse wallpaper guide](/resources/iphone-bible-verse-wallpaper).
 
-**Near-black**, anything from `#050505` upward, looks identical to your eye in most lighting. But those pixels are still on, still lit, still drawing power. The battery benefit is gone even though the wallpaper looks the same.
+## 15 Bible Verses for a Black Background
 
-**Dark gray** is a design choice, not a power one. Some people prefer a very dark charcoal because pure black next to a bright notification banner creates a harsh edge. That's a legitimate preference, just don't expect it to help your battery.
+Verses about light fit a black screen well, because the background is already the darkness they speak of. Choose one and make your own. Three dots mark a verse that we shortened.
 
-Whether any of this applies depends on your screen. Most iPhones released since the iPhone 12 use an OLED panel; the iPhone XR, 11, and SE models use LCD, where a backlight illuminates the entire panel regardless of what's on it. Most recent Samsung and Pixel flagships use AMOLED, while budget Android devices often ship with LCD. Apple's tech specs page lists the panel type per model if you're unsure, and on Android the display type is usually in the manufacturer's spec sheet rather than in Settings.
+### When life feels dark
 
----
+**John 1:5 (BSB)**
+> The Light shines in the darkness, and the darkness has not overcome it.
 
-## 15 Verses That Belong on a Black Background
+**Psalm 139:12 (BSB)**
+> even the darkness is not dark to You, but the night shines like the day, for darkness is as light to You.
 
-Verses about light land differently when they're literally set against darkness. Every reference includes the translation, and trimmed quotes are marked.
+**Psalm 18:28 (BSB)**
+> For You, O LORD, light my lamp; my God lights up my darkness.
 
-**John 1:5 (NIV)**
-> The light shines in the darkness, and the darkness has not overcome it.
+**2 Samuel 22:29 (BSB)**
+> For You, O LORD, are my lamp; the LORD lights up my darkness.
 
-**Psalm 139:12 (NIV)**
-> …even the darkness will not be dark to you; the night will shine like the day, for darkness is as light to you.
+**Micah 7:8 (BSB)**
+> …Though I have fallen, I will arise; though I sit in darkness, the LORD will be my light.
 
-**Psalm 18:28 (NIV)**
-> You, LORD, keep my lamp burning; my God turns my darkness into light.
-
-**2 Samuel 22:29 (NIV)**
-> You, LORD, are my lamp; the LORD turns my darkness into light.
-
-**Micah 7:8 (NIV)**
-> …Though I have fallen, I will rise. Though I sit in darkness, the LORD will be my light.
-
-**Isaiah 9:2 (NIV)**
+**Isaiah 9:2 (BSB)**
 > The people walking in darkness have seen a great light…
 
-**John 8:12 (NIV)**
-> I am the light of the world. Whoever follows me will never walk in darkness, but will have the light of life.
+**Psalm 23:4 (BSB)**
+> Even though I walk through the valley of the shadow of death, I will fear no evil, for You are with me…
 
-**Psalm 119:105 (NIV)**
-> Your word is a lamp for my feet, a light on my path.
+### When you need light for the next step
 
-**Psalm 27:1 (NIV)**
+**John 8:12 (BSB)**
+> …I am the light of the world. Whoever follows Me will never walk in the darkness, but will have the light of life.
+
+**Psalm 119:105 (BSB)**
+> Your word is a lamp to my feet and a light to my path.
+
+**Psalm 27:1 (BSB)**
 > The LORD is my light and my salvation…
 
-**Matthew 5:14 (NIV)**
-> You are the light of the world.
+**Matthew 5:14 (BSB)**
+> You are the light of the world. A city on a hill cannot be hidden.
 
-**Psalm 23:4 (NIV)**
-> Even though I walk through the darkest valley, I will fear no evil, for you are with me…
+### When you want to rest
 
-**Psalm 30:5 (NIV)**
-> …weeping may stay for the night, but rejoicing comes in the morning.
+**Psalm 4:8 (BSB)**
+> I will lie down and sleep in peace, for You alone, O LORD, make me dwell in safety.
 
-**Psalm 4:8 (NIV)**
-> In peace I will lie down and sleep, for you alone, LORD, make me dwell in safety.
+**Psalm 30:5 (BSB)**
+> …Weeping may stay the night, but joy comes in the morning.
 
-**Psalm 46:10 (NIV)**
-> Be still, and know that I am God…
+**Psalm 46:10 (BSB)**
+> Be still and know that I am God…
 
-**Psalm 62:1 (NIV)**
-> Truly my soul finds rest in God; my salvation comes from him.
+**Psalm 62:1 (BSB)**
+> In God alone my soul finds rest; my salvation comes from Him.
 
-For verses grouped by what you're facing rather than by background color, see our [full Bible verses for wallpapers guide](/resources/bible-verses-for-wallpapers).
+You will find more in our [Bible verses for wallpapers](/resources/bible-verses-for-wallpapers) and our [short Bible verse wallpaper](/resources/short-bible-verse-wallpaper) ideas.
 
----
+## How to Make Your Own
 
-## Type Rules for White Text on Black
+1. **Start with your screen size.** Open a new design in Canva or any image editor, with the width and height of your phone in pixels.
+2. **Fill the background with `#000000`.** This is true black. A dark gray such as `#0A0A0A` looks almost the same, but the screen still lights it.
+3. **Write in soft white.** Something close to `#E8E8E8` is easier on the eyes at night than pure white. Cream and pale gold work too.
+4. **Choose a thin font.** White letters look a little heavier on black than black letters do on white.
+5. **Keep the verse short, and leave the top third empty.** The clock sits there.
+6. **Save it as a PNG.** A JPG can leave faint marks in large black areas.
 
-Black backgrounds are forgiving, but they have their own failure modes.
+If you would rather use an app, we compared the [best Bible verse wallpaper apps](/resources/best-bible-verse-wallpaper-apps).
 
-**Drop the weight.** Type looks heavier on a dark background than on a light one, an effect designers call irradiation. A font weight that reads as regular on white reads as bold on black. Go one weight lighter than you would otherwise.
+## Does a Black Wallpaper Save Battery?
 
-**Add letter spacing.** Light text on dark bleeds slightly into the background at the edges. A small amount of extra tracking, especially on all-caps text, keeps the letters distinct.
+A little, and only on an OLED or AMOLED screen. On those screens each pixel makes its own light, so a pure black pixel is off. On an LCD screen, a light behind the whole panel stays on, and the color changes nothing.
 
-**Use off-white, not pure white.** `#FFFFFF` on `#000000` is the maximum contrast a screen can produce, and at night it glares. Somewhere around `#E8E8E8` keeps the verse perfectly legible and stops the screen from feeling like a flashlight.
+Don't expect much. Researchers at Purdue University measured dark mode in six Android apps on OLED phones. Changing from light to dark saved only 3% to 9% of the battery at 30% to 50% brightness, and 39% to 47% at full brightness ([Purdue, July 2021](https://www.purdue.edu/newsroom/releases/2021/Q3/dark-mode-may-not-save-your-phones-battery-life-as-much-as-you-think,-but-there-are-a-few-silver-linings.html)). They tested apps and not wallpapers, and you look at your wallpaper for a much shorter time.
 
-**Keep the verse short.** This is the real constraint. Long passages in light text on a dark field get tiring to read fast, which is why nearly every verse on the list above fits in one or two lines. Our [short Bible verse wallpaper guide](/resources/short-bible-verse-wallpaper) ranks the shortest usable verses by word count.
+To know which screen you have, look for "OLED" or "LCD" in your phone's technical specifications. The iPhone XR, the iPhone 11, and the iPhone SE have an LCD.
 
-**Leave the top third clear.** On iPhone the clock and date sit there; on most Android launchers so does the clock. Center your verse or place it in the lower half.
+## When You Stop Seeing the Verse
 
----
+After a while, any wallpaper becomes part of the background. Change the verse every week or two, or use Photo Shuffle.
 
-## Where to Get One
+If you would like the verse to meet you when you reach for an app, FaithLock can help. It is the app we make for iPhone and iPad. It locks the apps you choose, and it asks you to pray or answer a short Bible verse quiz before they open. It is free to download, and Premium costs $6.99 a week or $39.99 a year.
 
-Making a black verse wallpaper is the easiest version of this project. In Canva, start a phone wallpaper at your device's resolution, set the background to `#000000`, add the verse in a light sans-serif, and export. There is nothing else to design.
-
-If you'd rather not make one, most Bible verse wallpaper apps include dark themes, and our [Bible verse wallpaper apps comparison](/resources/best-bible-verse-wallpaper-apps) covers which ones have the best dark designs. For setup, our [iPhone Bible verse wallpaper guide](/resources/iphone-bible-verse-wallpaper) and [Android walkthrough](/resources/bible-verse-wallpaper-android) both cover applying it to the lock screen, home screen, or both.
-
----
-
-## The Limit of a Wallpaper
-
-A dark verse wallpaper is a good bedtime choice specifically because it's quiet. It doesn't flash at you when you check the time at 2am, and the verse is there whether or not you engage with it.
-
-That passivity is the tradeoff. A wallpaper you see fifty times a day becomes invisible around day ten, and no amount of contrast fixes that. [FaithLock](/) approaches the problem from the other end on iPhone: it blocks distracting apps using Apple's Screen Time technology, and when you reach for one it asks you to answer a short Bible verse quiz or pray before the app opens. Bedtime scrolling is exactly the moment that mechanism is built for.
-
-[Download FaithLock on the App Store](https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209) if a black verse wallpaper alone hasn't been changing what you do at night.
-
----
+<a href="https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209" data-store-location="black_wallpaper_cta">See FaithLock on the App Store</a>
 
 ## Frequently Asked Questions
 
-**Does a Bible verse wallpaper black background actually save battery?**
-On OLED and AMOLED screens, yes, because pixels displaying pure black are switched off entirely. On LCD screens, no, because the backlight illuminates the whole panel regardless of what's shown. The saving is modest either way, since your wallpaper is only fully visible on the lock screen and between app switches.
+**Are these black Bible verse wallpapers free?**
+Yes. You can save them for your own phone and send them to a friend. There is no account to create and no email to give.
 
-**What's the best text color for a black wallpaper?**
-Off-white around `#E8E8E8` rather than pure white. It keeps the verse fully legible while cutting the glare that pure white produces on a black field at night. Warm cream and pale gold also work well and feel less clinical.
+**How do I set a Bible verse as my lock screen?**
+On an iPhone, open Settings, tap Wallpaper, then Add New Wallpaper, and choose the picture from Photos. On Android, touch and hold an empty part of the home screen, and look for the wallpaper option.
 
-**Which Bible verses fit a dark wallpaper best?**
-Verses about light in darkness, since the background does half the work. John 1:5 ("The light shines in the darkness"), Psalm 18:28, and Psalm 119:105 are the three most requested for exactly this reason.
+**Which Bible verse is best for a black wallpaper?**
+A short verse about light reads well. John 1:5 and Psalm 18:28 speak of light in the darkness, and Psalm 4:8 is a good one to see before you sleep.
 
-**How do I make a pure black wallpaper?**
-Create a phone-sized canvas in any design tool, set the background fill to hex `#000000`, add your verse text, and export as PNG. Avoid JPG for this one: JPG compression can introduce faint blotches in large flat black areas, which shows up as banding on an OLED screen.
+**What is the best text color on a black background?**
+A soft white, close to `#E8E8E8`. Pure white on pure black can feel too bright at night.
 
-**Does a black wallpaper help with sleep?**
-It reduces the amount of light your screen throws when you check it in a dark room, which is a real if small effect. It won't do much about the scrolling itself. Our guide on [Bible verses for phone addiction](/resources/bible-verses-phone-addiction) covers that side of it.
+**How do I make a wallpaper pure black?**
+Set the background color to `#000000` in your image editor and save the picture as a PNG.
 
----
-
-## Final Thoughts
-
-Black is the cheat code of wallpaper design. You get maximum contrast for free, your verse can't get lost in a background image, and on an OLED screen you get a small battery return for the trouble.
-
-If I were setting one up tonight, I'd use `#000000`, a light-weight sans in off-white, and Psalm 4:8. It's a verse about lying down to sleep, on a screen that stops shouting when you do.
+**Does a black wallpaper help you sleep?**
+It makes the screen less bright when you check the time at night. It won't stop you from scrolling. Our [Bible verses for phone addiction](/resources/bible-verses-phone-addiction) may help with that.
 
 ---
 
-*Sources: [BibleGateway](https://www.biblegateway.com/), [Apple iPhone Tech Specs](https://support.apple.com/specs/iphone), [Canva](https://www.canva.com/)*
+*Sources: [Apple Support, change your iPhone wallpaper](https://support.apple.com/en-us/102638); [Apple, iPhone 17 Pro Max specifications](https://support.apple.com/en-us/125091); [Purdue University on dark mode and battery life](https://www.purdue.edu/newsroom/releases/2021/Q3/dark-mode-may-not-save-your-phones-battery-life-as-much-as-you-think,-but-there-are-a-few-silver-linings.html). Read in January 2027. We drew the wallpapers on this page ourselves.*
+
+*Verses are from the [Berean Standard Bible](https://berean.bible/), which is in the public domain.*

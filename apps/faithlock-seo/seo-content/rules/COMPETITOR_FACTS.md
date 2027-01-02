@@ -567,7 +567,7 @@ Accountability / parental chrétien : Covenant Eyes · Bark · Canopy · Truple 
 - name: "Accountable2You"
   owner: "Accountable2You, LLC"
   platforms: "iOS, Android, Windows, macOS, Chromebook, Linux"
-  pricingModel: "Subscription only, no permanent free tier (10-day free trial); Personal and Family tiers, monthly or annual billing with one month free on annual, group/church/business pricing not published (verified on accountable2you.com/pricing)"
+  pricingModel: "Subscription only. Read 2027-01-02 on accountable2you.com/pricing: Personal $11/month or $121/year, up to 6 active installs; Family $16/month or $176/year, up to 20. US App Store: Personal monthly $14.99 (copy of 2026-12-16), rating 3.7 from 261. 30-day money-back guarantee, not for Apple or Google subscriptions (refund policy updated 2026-12-16). No free trial on the pricing page or in the refund policy: never write the former 10-day free trial. On iPhone it works through a VPN and sees only the name of most non-browser apps. It has no filter of its own."
   blockingMethod: "Pure monitoring and reporting, explicitly described by the company itself as not a blocking tool. Logs browsing history, including private browsing, app usage, and device activity, then shares real-time reports or summaries with one or more chosen accountability partners."
   strictness: "No technical block at all: there is nothing to bypass since the content stays accessible. App Store users report it's easy to disable monitoring and ask for this to be made harder. The tool's strength depends entirely on another person seeing the activity reports."
   keyFeatures:

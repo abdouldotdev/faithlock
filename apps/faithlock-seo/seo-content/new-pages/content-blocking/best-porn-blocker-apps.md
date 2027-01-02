@@ -51,7 +51,7 @@ The premise is not blocking. On Android, Windows and macOS it takes regular scre
 
 ## 3. Accountable2You, Most Honest About Blocking Nothing
 
-**Platforms:** iOS, Android, Windows, macOS, Chromebook, Linux. **Cost:** subscription only, 10-day free trial, Personal and Family tiers.
+**Platforms:** iOS, Android, Windows, macOS, Chromebook, Linux. **Cost:** subscription only, $11 a month for Personal or $16 a month for Family, with a 30-day money-back guarantee (company pricing page, January 2, 2027).
 
 The company states plainly that this is not a blocking tool. It logs browsing including private browsing, app usage and device activity, then sends real time alerts or daily and weekly summaries to as many partners as you nominate. Unlimited partners per device is unusual and genuinely useful for anyone whose plan involves more than one person.
 
@@ -88,8 +88,8 @@ Not an app, and that is the point. On iPhone, Screen Time's Content & Privacy Re
 | App | Blocks or reports | iOS coverage | Free tier | Notable weakness |
 |---|---|---|---|---|
 | Canopy | Blocks, VPN and image filtering | Whole device | No, trial then refund window | Overblocking, slowdown |
-| Covenant Eyes | Both, VPN blocks and reports | VPN device wide, screenshots Safari only | No, 30-day trial | Reporting gap outside Safari |
-| Accountable2You | Reports only | Monitoring, no block | No, 10-day trial | False alerts, easy to disable |
+| Covenant Eyes | Both, VPN blocks and reports | VPN device wide, screenshots Safari only | No, 7-day trial | Reporting gap outside Safari |
+| Accountable2You | Reports only | Monitoring, no block | No, 30-day guarantee | False alerts, easy to disable |
 | Truple | DNS filter and screenshot reporting, sold separately | Via companion apps | No, refund window | No native iOS app |
 | Bark | Mostly monitoring, some blocking | Periodic, needs accessory | No | Periodic coverage on iOS |
 | Built-in OS filter | Blocks web content | System wide web content | Yes, free | Passcode is the whole defense |
