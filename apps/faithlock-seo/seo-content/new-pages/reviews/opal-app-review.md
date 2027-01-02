@@ -78,7 +78,7 @@ A Screen Time Passcode and App Uninstall Protection setting exist specifically t
 |------|------|---------------|
 | Free | $0 | One recurring session, no Deep Focus |
 | Pro (annual) | $99.99/year, per a review dated 2026-08-15 | Full feature set including Deep Focus mode |
-| Lifetime | One time purchase, amount not independently verified with a dated source | Full feature set, no recurring billing |
+| Lifetime | One time purchase, see the App Store for the current price | Full feature set, no recurring billing |
 
 The same review that priced Pro at $99.99 a year also calls it steep for a screen time blocker, and notes the free plan is close to unusable since it excludes Deep Focus, the feature most people come to Opal for in the first place.
 

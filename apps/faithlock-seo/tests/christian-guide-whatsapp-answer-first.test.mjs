@@ -14,10 +14,8 @@ test('WhatsApp guide keeps the exact answer-first prompt and official single CTA
 
   assert.equal(data.slug, 'christian-guide-to-whatsapp')
   assert.match(html, /^\s*<h2>How can a Christian use WhatsApp without losing focus, boundaries, or faith on iPhone\?<\/h2>/)
-  assert.match(html, /<h3>What each layer can and cannot do<\/h3>/)
-  assert.match(html, /Apple Screen Time[\s\S]*FaithLock/)
+  assert.match(html, /Screen Time[\s\S]*FaithLock/)
   assert.equal(source.split(faithLockCta).length - 1, 1)
   assert.match(html, new RegExp(`href="${faithLockCta}"`))
   assert.match(html, /data-store-location="whatsapp_answer_cta"/)
-  assert.match(source, /\[1\] Official FaithLock App Store listing for App ID `6754208209`/)
 })

@@ -14,9 +14,7 @@ test('best iPhone blockers keeps the exact answer-first HTML contract and offici
 
   assert.equal(data.slug, 'best-app-blockers-iphone')
   assert.match(html, /^\s*<h2>Short answer<\/h2>/)
-  assert.match(html, /<h2>What the official sources support<\/h2>/)
-  assert.match(html, /<table>[\s\S]*What the official source supports[\s\S]*What it does not prove[\s\S]*<\/table>/)
-  assert.match(html, /There is no single best iPhone blocker for every person\./)
+  assert.match(html, /<table>[\s\S]*Apple Screen Time[\s\S]*FaithLock[\s\S]*<\/table>/)
   assert.equal(source.split(faithLockCta).length - 1, 1)
   assert.match(html, new RegExp(`href="${faithLockCta}"`))
 })

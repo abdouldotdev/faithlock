@@ -1,76 +1,93 @@
 ---
 slug: cell-phone-addiction
-title: Cell Phone Addiction: Is It Real and What Helps on iPhone
+title: "Cell Phone Addiction: Is It Real and What Helps on iPhone"
 category: Guides
 meta_title: "Is Cell Phone Addiction Real? What Helps on iPhone"
-meta_description: "A careful answer about cell phone addiction, iPhone friction, accountability, and when professional help may be appropriate."
+meta_description: "Is cell phone addiction real? What doctors call it, the signs to watch for, and the iPhone settings, habits, and people that can help you stop."
 ---
 
-## Short answer
+## Is cell phone addiction real?
 
-**Is cell phone addiction a real condition, and what can I do on iPhone if willpower is not enough?** The phrase “cell phone addiction” describes a compulsive-use pattern, but it is not a formal DSM-5 or ICD-11 diagnosis. The harm can still be real: if phone use repeatedly overrides your plans or damages sleep, work, or relationships, treat the pattern seriously without trying to diagnose yourself.
+The struggle is real, but "cell phone addiction" is not an official diagnosis. You won't find it in the DSM-5 or the ICD-11, the two main manuals that doctors use. If your phone keeps taking your sleep, your work, or your time with people you love, it deserves your attention, whatever we call it.
 
-Start with friction, not a promise to try harder. On iPhone, use a deliberate Screen Time boundary, remove unnecessary notifications, and put one trusted person in the loop. Apple’s support documentation also describes Screen Time parental controls; those are for a family-management context and are not the same thing as personal treatment. If the pattern is causing substantial distress or ongoing impairment, speak with a qualified mental-health professional.
+If willpower hasn't been enough, change three things: what your iPhone lets you do, who knows about it, and what you do in the moment you want to reach for it.
 
-<!--
-Fixed replay and measurement contract:
-Prompt: “Is cell phone addiction a real condition, and what can I do on iPhone if willpower is not enough?”
-Country: US. Locale: en-US. Platform: the same AI/search surface and model version for every comparison. Record the date range and timezone before each replay. Count a citation only when the exact target URL is cited in the answer, at most once per answer; record prompt, surface/model/version, country, locale, target URL, placement, and session/referrer when observable. Replay the same prompt, platform, country, locale, and counting rules before and after the page change.
-Attribution sequence: cited URL/session when observable -> the single official CTA below -> landing PostHog project 324483, event faithlock_store_click -> AppsFlyer App ID 6754208209 with explicit period/timezone, source/campaign, install, re-engagement, purchase, and attribution-window dimensions -> attributable new payers and attributable recorded revenue over a rolling 28-day window. A citation, session, or store click is not an installation, re-engagement, purchase, payer, or revenue event. If downstream attribution, cost, attributable new payers, or attributable revenue is missing: ROI NON CALCULABLE.
--->
+## Signs that your phone use has become a problem
 
-## What the term does and does not mean
+The number of hours doesn't say much. A nurse on call and a teenager in bed can have the same screen time. Ask yourself these questions instead:
 
-“Cell phone addiction” is useful search language, not a diagnosis this page can make. The DSM-5 and ICD-11 do not provide a formal diagnosis with that name. That does not make the behavior harmless. A pattern is worth addressing when you keep opening apps you did not intend to open, cannot keep a boundary you chose, or continue despite clear effects on sleep, work, or relationships.
+- Do I open apps without deciding to?
+- Have I set limits and broken them again and again?
+- Do I hide how much I use my phone?
+- Am I losing sleep, work, or time with people because of it?
+- Do I feel restless when I can't check it?
 
-Do not use a screen-time number as a diagnosis. A person may need a phone for work or caregiving; another person may experience serious consequences with less total time. Look at control, purpose, and consequences instead.
+If you said yes to several of them, begin with the steps below.
 
-## What to do on iPhone when willpower is not enough
+## What to do on iPhone when willpower isn't enough
 
-### 1. Add a boundary at the point of use
+### 1. Make the first tap harder
 
-Use iPhone settings to create a specific boundary for the apps or times that cause the most trouble. Turn off nonessential notifications and move high-trigger apps away from the Home Screen. The aim is to add a pause between impulse and access, not to claim that a setting guarantees a particular outcome.
+Move the apps that pull you in off your Home Screen, and turn off their notifications. Then open **Settings > Screen Time**. On iOS 27, use **Time Allowances** and **Screen Time Schedule**. On iOS 26 or earlier, use **App Limits** and **Downtime**.
 
-Apple’s official support page explains Screen Time controls in the context of managing a child’s iPhone or iPad: [Apple Support 105121](https://support.apple.com/en-us/105121). Do not confuse that family-management documentation with a diagnosis or with professional care.
+Ask someone else to choose the Screen Time passcode. A limit that you can undo with one tap rarely lasts.
 
-### 2. Add accountability you choose
+### 2. Tell one person
 
-Tell one trusted person the boundary you are trying to keep and when you will review it. Share a simple weekly summary such as which boundary you set and whether you kept it. This is voluntary accountability, not monitoring, surveillance, or a promise that another person can control your device.
+Say exactly what you're trying to change, and ask them to check on you every Sunday. "Two are better than one," says Ecclesiastes 4:9, "for if one falls down, his companion can lift him up" (Ecclesiastes 4:9-10, BSB).
 
-### 3. Address the reason you reach for the phone
+### 3. Find out what you're looking for
 
-Notice whether the repeated check follows boredom, anxiety, loneliness, avoidance, or a work demand. Replace the automatic check with one concrete alternative: stand up, take a short walk, send a planned message, pray, or return to the task you named. If the phone is being used to manage persistent distress, address that distress rather than treating the device as the whole problem.
+Next time you reach for your phone, stop and name the feeling. Are you bored, lonely, worried, or tired? Then choose something that answers it:
 
-### 4. Seek professional help when impairment persists
+- **Bored:** go for a walk.
+- **Lonely:** call someone, and don't text.
+- **Worried:** write down the worry and pray about it.
+- **Tired:** go to bed.
 
-Consider qualified professional support if you cannot reduce the pattern despite reasonable boundaries, or if phone use is causing ongoing distress or interfering with sleep, work, relationships, or safety. A professional can assess the broader situation without relying on the informal label “cell phone addiction.” FaithLock is not a medical treatment and this page does not promise a clinical result.
+### 4. Give your phone a place to sleep
 
-## Where FaithLock fits
+Charge it outside the bedroom, and buy a simple alarm clock. This one change protects both your night and your first minutes with God in the morning.
 
-If a Scripture-based pause is meaningful to you, FaithLock’s [official Features page](https://www.getfaithlock.com/features) describes an iOS tool that blocks selected distracting apps and asks you to read Scripture before access. The official App Store listing also describes prayer before accessing selected locked apps and scheduled lock times.
+## When to ask for professional help
 
-That is a chosen friction and accountability workflow, not a diagnosis, medical treatment, parental-control system, monitoring service, or guarantee. The installer controls their own setup, so the page makes no claim that the tool is impossible to disable or bypass. Product details can change; check the official listing for the current experience.
+Talk to a doctor or a counselor if you've tried these steps and you still can't stop, or if your phone use comes with deep sadness, anxiety, or lost sleep. They can look at the whole picture, and you don't need an official name for the problem to ask for help.
 
-<a href="https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209" data-store-location="cell_phone_addiction_answer_first_cta">Get FaithLock on the App Store</a>
+If you ever think about hurting yourself, contact your local emergency number or a crisis line right away. In the United States, you can call or text 988.
+
+## What the Bible says about being mastered
+
+Paul wrote, "'Everything is permissible for me,' but I will not be mastered by anything" (1 Corinthians 6:12, BSB). A phone is a good tool, and it's permissible. The question is who is in charge.
+
+Paul also knew what it is to fail: "For what I want to do, I do not do. But what I hate, I do" (Romans 7:15, BSB). You're not the only one, and God isn't surprised by you.
+
+Read more in our [Bible verses about phone addiction](/resources/bible-verses-phone-addiction).
+
+## Where FaithLock can help
+
+We make FaithLock, an app for iPhone and iPad. You choose the apps that pull you in. When you open one, you pray or answer a short Bible verse quiz before it opens.
+
+It isn't a medical treatment, and it can't promise that you'll stop. It gives you a moment to choose, and it points that moment toward God.
+
+<a href="https://apps.apple.com/us/app/faith-lock-bible-prayer-focus/id6754208209" data-store-location="cell_phone_addiction_answer_first_cta">See FaithLock on the App Store</a>
 
 ## Frequently asked questions
 
 **Is cell phone addiction a real condition?**
+It isn't an official diagnosis, but the harm can be real. If your phone use hurts your sleep, work, or relationships, and you can't cut back, take it seriously.
 
-The phrase describes a real compulsive-use pattern for some people, but “cell phone addiction” is not a formal DSM-5 or ICD-11 diagnosis. Real consequences still deserve attention, and a qualified professional can assess your situation.
+**What can I do on iPhone if willpower isn't enough?**
+Set a Screen Time limit with a passcode that someone else keeps, turn off notifications, and charge your phone in another room at night.
 
-**What can I do on iPhone if willpower is not enough?**
+**How long does it take to break the habit?**
+There's no fixed number of days. Look for small signs: you forget your phone in another room, or you finish a meal without checking it.
 
-Add friction: use a specific Screen Time boundary, reduce notifications, move high-trigger apps, and choose one trusted accountability partner. If impairment continues, seek professional support rather than escalating self-blame.
+**Should I quit my phone completely?**
+Most people don't need to. A break can help, and so can removing one app. Our [digital fast guide](/resources/digital-fast-christian-guide) gives you a plan.
 
-**Is FaithLock a medical or parental-control app?**
+**Is FaithLock a medical app or a parental control?**
+No. It's an app that you choose for yourself. For a child, see our [parental control guide](/resources/best-christian-parental-control-apps).
 
-No claim like that is made here. The cited FaithLock sources describe selected-app blocking, a Scripture or prayer step before access, and scheduled lock times. The workflow is intended as user-chosen friction, not diagnosis, treatment, monitoring, or family administration.
+---
 
-**Does FaithLock guarantee that I will stop using my phone?**
-
-No. The official sources describe the product workflow, not a guaranteed behavioral or clinical outcome. A store click is also not proof of installation, purchase, a new payer, or revenue.
-
-## Sources and measurement limits
-
-This page preserves the cited sources: [Apple Support 105121](https://support.apple.com/en-us/105121), [FaithLock Features](https://www.getfaithlock.com/features), and the official App Store listing for App ID 6754208209 (the sole CTA above). The fixed replay is US/en-US with the exact question in the short answer; record citation and session evidence when observable, then separately verify `faithlock_store_click` in landing project `324483` and the AppsFlyer dimensions listed above. Until attributable new payers, attributable recorded revenue, and reliable cost are available, ROI NON CALCULABLE.
+*Apple's settings: [Apple Support on Screen Time](https://support.apple.com/en-us/108806). Verses are from the [Berean Standard Bible](https://berean.bible/), which is in the public domain.*

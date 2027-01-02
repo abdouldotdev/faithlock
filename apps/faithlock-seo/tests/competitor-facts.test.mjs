@@ -27,6 +27,17 @@ const slugsRewritten = [
   'best-christian-parental-control-apps',
   'bible-verses-about-bitterness',
   'brick-app-review',
+  'apps-that-limit-screen-time',
+  'best-app-blockers-iphone',
+  'best-stop-doomscrolling-apps',
+  'best-time-blocker-apps',
+  'cell-phone-addiction',
+  'christian-guide-to-pinterest',
+  'christian-guide-to-whatsapp',
+  'clash-royale',
+  'how-to-block-adult-content-on-iphone',
+  'faithlock-vs-one-sec',
+  'freedom-vs-opal',
 ]
 
 function pages(directory = contentRoot) {
@@ -157,4 +168,14 @@ test('the Pray Screen Time review tells readers about the ads', () => {
   const { text } = published.find((candidate) => candidate.slug === 'pray-screen-time-review')
   assert.match(text, /Free with ads/)
   assert.doesNotMatch(text, /no ads|No scheduling/i)
+})
+
+// Eleven pages used to show their drafting brief (measurement contract, event
+// names, "ROI NON CALCULABLE") in the text or in an HTML comment.
+test('no page shows an internal note, in the text or in an HTML comment', () => {
+  const internal = /ROI NON|AppsFlyer|PostHog|faithlock_store_click|\b324483\b|measurement (?:contract|notes|limits|brief)|attributable (?:new payers|revenue)|answer-first variant|evidence-bounded|what (?:this page|it) does not (?:claim|prove)|not independently verified|\| TBD/i
+  for (const { slug, text } of published) {
+    assert.doesNotMatch(text, internal, slug)
+    assert.doesNotMatch(text, /<!--/, `HTML comment in ${slug}`)
+  }
 })

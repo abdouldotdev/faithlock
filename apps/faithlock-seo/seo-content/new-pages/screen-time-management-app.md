@@ -69,7 +69,7 @@ Opal runs on Apple's Screen Time API across iPhone, iPad, and Mac, with a Chrome
 
 | Detail | Info |
 |---|---|
-| Price | Free tier without Deep Focus; Pro $99.99/year per an independent review published March 2026, checked 2026-08-15; lifetime option exists, amount not independently verified |
+| Price | Free tier without Deep Focus; Pro $99.99/year or $19.99/month (US App Store, December 2026); a lifetime option exists |
 | Reporting | Focus Score, focus reports, milestones, leaderboard |
 | Scheduling | Recurring sessions, calendar and iOS Focus Mode integration |
 | Enforcement | Deep Focus (non-cancellable), opt-in passcode and uninstall protection |
